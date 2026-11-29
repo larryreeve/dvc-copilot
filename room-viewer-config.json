@@ -166,9 +166,98 @@
       "roomTypeID": "room-one-bedroom-villa",
       "buildingID": null,
       "urls": [
-        "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-global-assets/aulani/post-pro/en/rooms-offers/villas/one-bedroom-villa/Aulani-1brstand1-1-16x9.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/2/20/Disney_Aulani_1-bedroom_villa_%281%29.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/f/f7/Disney_Aulani_1-bedroom_villa_%282%29.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/c/c6/Disney_Aulani_1-bedroom_villa_%283%29.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/a/a9/Disney_Aulani_1-bedroom_villa_%284%29.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/9/91/Disney_Aulani_1-bedroom_villa_%285%29.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/6/6d/Disney_Aulani_1-bedroom_villa_%286%29.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/d/d5/Disney_Aulani_1-bedroom_villa_%287%29.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/2/2f/Disney_Aulani_1-bedroom_villa_%288%29.JPG"
       ],
-      "artworkURLs": []
+      "artworkURLs": [],
+      "credits": [
+        {
+          "imageURL": "https://upload.wikimedia.org/wikipedia/commons/2/20/Disney_Aulani_1-bedroom_villa_%281%29.JPG",
+          "sourceName": "Wikimedia Commons",
+          "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%281%29.JPG",
+          "creator": "Holly Cheng",
+          "copyright": "© Holly Cheng",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modificationNote": "Displayed cropped to fit in the carousel."
+        },
+        {
+          "imageURL": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Disney_Aulani_1-bedroom_villa_%282%29.JPG",
+          "sourceName": "Wikimedia Commons",
+          "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%282%29.JPG",
+          "creator": "Holly Cheng",
+          "copyright": "© Holly Cheng",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modificationNote": "Displayed cropped to fit in the carousel."
+        },
+        {
+          "imageURL": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Disney_Aulani_1-bedroom_villa_%283%29.JPG",
+          "sourceName": "Wikimedia Commons",
+          "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%283%29.JPG",
+          "creator": "Holly Cheng",
+          "copyright": "© Holly Cheng",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modificationNote": "Displayed cropped to fit in the carousel."
+        },
+        {
+          "imageURL": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Disney_Aulani_1-bedroom_villa_%284%29.JPG",
+          "sourceName": "Wikimedia Commons",
+          "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%284%29.JPG",
+          "creator": "Holly Cheng",
+          "copyright": "© Holly Cheng",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modificationNote": "Displayed cropped to fit in the carousel."
+        },
+        {
+          "imageURL": "https://upload.wikimedia.org/wikipedia/commons/9/91/Disney_Aulani_1-bedroom_villa_%285%29.JPG",
+          "sourceName": "Wikimedia Commons",
+          "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%285%29.JPG",
+          "creator": "Holly Cheng",
+          "copyright": "© Holly Cheng",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modificationNote": "Displayed cropped to fit in the carousel."
+        },
+        {
+          "imageURL": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Disney_Aulani_1-bedroom_villa_%286%29.JPG",
+          "sourceName": "Wikimedia Commons",
+          "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%286%29.JPG",
+          "creator": "Holly Cheng",
+          "copyright": "© Holly Cheng",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modificationNote": "Displayed cropped to fit in the carousel."
+        },
+        {
+          "imageURL": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Disney_Aulani_1-bedroom_villa_%287%29.JPG",
+          "sourceName": "Wikimedia Commons",
+          "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%287%29.JPG",
+          "creator": "Holly Cheng",
+          "copyright": "© Holly Cheng",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modificationNote": "Displayed cropped to fit in the carousel."
+        },
+        {
+          "imageURL": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Disney_Aulani_1-bedroom_villa_%288%29.JPG",
+          "sourceName": "Wikimedia Commons",
+          "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%288%29.JPG",
+          "creator": "Holly Cheng",
+          "copyright": "© Holly Cheng",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modificationNote": "Displayed cropped to fit in the carousel."
+        }
+      ]
     },
     {
       "resortID": "AUL",
