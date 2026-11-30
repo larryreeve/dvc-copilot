@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "resortRoomViewerEnabled": true,
   "roomImagesEnabled": true,
   "rooms": [
@@ -656,19 +656,42 @@
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/deluxe-studio/Display-2-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/deluxe-studio/Display-3-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/deluxe-studio/Display-4-16x9.jpg",
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/deluxe-studio/Display-5-16x9.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/deluxe-studio/Display-5-16x9.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=9&crop=.74,.04,.19,.42"
       ],
-      "artworkURLs": []
+      "artworkURLs": [
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=9&crop=.74,.04,.19,.42"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=9&crop=.74,.04,.19,.42",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "Island Tower Deluxe Studio floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
+      ]
     },
     {
       "resortID": "PVB",
       "roomTypeID": "room-island-tower-duo-studio",
       "buildingID": null,
       "urls": [
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/penthouse/ProjectU_Duo-Studio-16x9.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/penthouse/ProjectU_Duo-Studio-16x9.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=8&crop=.75,.05,.19,.38"
       ],
       "artworkURLs": [
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/penthouse/ProjectU_Duo-Studio-16x9.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/penthouse/ProjectU_Duo-Studio-16x9.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=8&crop=.75,.05,.19,.38"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=8&crop=.75,.05,.19,.38",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "Island Tower Duo Studio floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
       ]
     },
     {
@@ -680,9 +703,21 @@
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/1-bedroom/Display-6-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/1-bedroom/Display-4-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/1-bedroom/Display-11-16x9.jpg",
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/1-bedroom/Display-3-16x9.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/1-bedroom/Display-3-16x9.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=10&crop=.67,.06,.26,.36"
       ],
-      "artworkURLs": []
+      "artworkURLs": [
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=10&crop=.67,.06,.26,.36"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=10&crop=.67,.06,.26,.36",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "Island Tower One-Bedroom Villa floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
+      ]
     },
     {
       "resortID": "PVB",
@@ -702,9 +737,21 @@
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/2-bedroom/Display-4-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/2-bedroom/Display-2-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/2-bedroom/Display-8-16x9.jpg",
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/2-bedroom/Display-3-16x9.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/villas/2-bedroom/Display-3-16x9.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=11&crop=.60,.06,.35,.34"
       ],
-      "artworkURLs": []
+      "artworkURLs": [
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=11&crop=.60,.06,.35,.34"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=11&crop=.60,.06,.35,.34",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "Island Tower Two-Bedroom Villa floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
+      ]
     },
     {
       "resortID": "PVB",
@@ -715,9 +762,21 @@
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/standard-rooms/polynesian-villas-and-bungalows-mw/g/room-mw-g09-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/standard-rooms/polynesian-villas-and-bungalows-mw/g/room-mw-g01-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/standard-rooms/polynesian-villas-and-bungalows-mw/g/room-mw-g02-16x9.jpg",
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/standard-rooms/polynesian-villas-and-bungalows-mw/g/room-mw-g03-16x9.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/resorts/polynesian-resort/standard-rooms/polynesian-villas-and-bungalows-mw/g/room-mw-g03-16x9.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=15&crop=.67,0,.23,.50"
       ],
-      "artworkURLs": []
+      "artworkURLs": [
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=15&crop=.67,0,.23,.50"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf#page=15&crop=.67,0,.23,.50",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_PolyDVCProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "Over-the-Water Bungalow floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
+      ]
     },
     {
       "resortID": "RIV",
@@ -726,9 +785,21 @@
       "urls": [
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-10-g00-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-10-g01-16x9.jpg",
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-10-g02-16x9.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-10-g02-16x9.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=10&crop=.53,.62,.36,.24"
       ],
-      "artworkURLs": []
+      "artworkURLs": [
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=10&crop=.53,.62,.36,.24"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=10&crop=.53,.62,.36,.24",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "Deluxe Studio floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
+      ]
     },
     {
       "resortID": "RIV",
@@ -738,9 +809,21 @@
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-A9-g00-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-A9-g01-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-A9-g02-16x9.jpg",
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-A9-g03-16x9.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-A9-g03-16x9.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=11&crop=.47,.14,.31,.29"
       ],
-      "artworkURLs": []
+      "artworkURLs": [
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=11&crop=.47,.14,.31,.29"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=11&crop=.47,.14,.31,.29",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "One-Bedroom Villa floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
+      ]
     },
     {
       "resortID": "RIV",
@@ -751,9 +834,21 @@
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-T0-g05-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-T0-g01-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-T0-g02-16x9.jpg",
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-T0-g03-16x9.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-T0-g03-16x9.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=14&crop=.10,.82,.45,.14"
       ],
-      "artworkURLs": []
+      "artworkURLs": [
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=14&crop=.10,.82,.45,.14"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=14&crop=.10,.82,.45,.14",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "Three-Bedroom Grand Villa floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
+      ]
     },
     {
       "resortID": "RIV",
@@ -761,9 +856,21 @@
       "buildingID": null,
       "urls": [
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-W0-g00-16x9.jpg",
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-W0-g01-16x9.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-W0-g01-16x9.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=9&crop=.17,.36,.24,.27"
       ],
-      "artworkURLs": []
+      "artworkURLs": [
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=9&crop=.17,.36,.24,.27"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=9&crop=.17,.36,.24,.27",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "Tower Studio floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
+      ]
     },
     {
       "resortID": "RIV",
@@ -771,9 +878,21 @@
       "buildingID": null,
       "urls": [
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-H0-g00-16x9.jpg",
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-H0-g01-16x9.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-H0-g01-16x9.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=12&crop=.19,.60,.29,.27"
       ],
-      "artworkURLs": []
+      "artworkURLs": [
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=12&crop=.19,.60,.29,.27"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=12&crop=.19,.60,.29,.27",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "Two-Bedroom Villa floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
+      ]
     },
     {
       "resortID": "SSR",
@@ -910,18 +1029,42 @@
       "roomTypeID": "room-deluxe-studio",
       "buildingID": null,
       "urls": [
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disneyland/resorts/villas-at-disneyland-hotel/experience/0925ZN_0333KP_xak-2x1.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disneyland/resorts/villas-at-disneyland-hotel/experience/0925ZN_0333KP_xak-2x1.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=8&crop=.53,.08,.20,.39"
       ],
-      "artworkURLs": []
+      "artworkURLs": [
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=8&crop=.53,.08,.20,.39"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=8&crop=.53,.08,.20,.39",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "Deluxe Studio floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
+      ]
     },
     {
       "resortID": "VDH",
       "roomTypeID": "room-duo-studio",
       "buildingID": null,
       "urls": [
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disneyland/resorts/villas-at-disneyland-hotel/experience/0917ZN_0660KP_xak-2x1.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disneyland/resorts/villas-at-disneyland-hotel/experience/0917ZN_0660KP_xak-2x1.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=7&crop=.67,.11,.24,.39"
       ],
-      "artworkURLs": []
+      "artworkURLs": [
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=7&crop=.67,.11,.24,.39"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=7&crop=.67,.11,.24,.39",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "Duo Studio floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
+      ]
     },
     {
       "resortID": "VDH",
@@ -946,27 +1089,72 @@
       "roomTypeID": "room-one-bedroom-villa",
       "buildingID": null,
       "urls": [
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disneyland/resorts/villas-at-disneyland-hotel/experience/0919ZN_0136KP_B_xak-2x1.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disneyland/resorts/villas-at-disneyland-hotel/experience/0919ZN_0136KP_B_xak-2x1.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=10&crop=.30,.10,.24,.39"
       ],
-      "artworkURLs": []
+      "artworkURLs": [
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=10&crop=.30,.10,.24,.39"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=10&crop=.30,.10,.24,.39",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "One-Bedroom Villa floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
+      ]
     },
     {
       "resortID": "VDH",
       "roomTypeID": "room-three-bedroom-grand-villa",
       "buildingID": null,
       "urls": [
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disneyland/resorts/villas-at-disneyland-hotel/experience/0926ZN_0207KP_xak-2x1.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disneyland/resorts/villas-at-disneyland-hotel/experience/0926ZN_0207KP_xak-2x1.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=12&crop=.44,.15,.29,.31",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=13&crop=.44,.16,.29,.28"
       ],
-      "artworkURLs": []
+      "artworkURLs": [
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=12&crop=.44,.15,.29,.31",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=13&crop=.44,.16,.29,.28"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=12&crop=.44,.15,.29,.31",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "Grand Villa, first floor floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        },
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=13&crop=.44,.16,.29,.28",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "Grand Villa, second floor floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
+      ]
     },
     {
       "resortID": "VDH",
       "roomTypeID": "room-two-bedroom-villa",
       "buildingID": null,
       "urls": [
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disneyland/resorts/villas-at-disneyland-hotel/experience/0924ZN_0713KP_xak-2x1.jpg"
+        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-global-assets/disneyland/resorts/villas-at-disneyland-hotel/experience/0924ZN_0713KP_xak-2x1.jpg",
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=11&crop=.28,.12,.28,.34"
       ],
-      "artworkURLs": []
+      "artworkURLs": [
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=11&crop=.28,.12,.28,.34"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf#page=11&crop=.28,.12,.28,.34",
+          "sourceName": "Disney",
+          "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/VDHProductBrochure.pdf",
+          "copyright": "Disney",
+          "modificationNote": "Two-Bedroom Villa floor plan from the official Disney Vacation Club brochure. Cropped for viewing."
+        }
+      ]
     },
     {
       "resortID": "VGC",
