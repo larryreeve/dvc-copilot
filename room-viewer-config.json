@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "resortRoomViewerEnabled": true,
-  "roomImagesEnabled": true,
+  "roomImagesEnabled": false,
   "rooms": [
     {
       "resortID": "AKV",
