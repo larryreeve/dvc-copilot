@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 1,
-  "updatedAt": "2026-11-27",
+  "dataVersion": 3,
+  "updatedAt": "2026-12-02",
   "rooms": [
     {
       "resortID": "AKV",
@@ -773,14 +773,14 @@
       "roomTypeID": "room-two-bedroom-villa",
       "buildingID": null,
       "facts": {
-        "roomDescription": "Two separate bedrooms with living space and a full kitchen.",
+        "roomDescription": "Two-bedroom lock-off villa with a full kitchen.",
         "sleepingArrangements": "King bed · queen bed · 2 queen pull-downs · single pull-down",
         "separateBedroomCount": 2,
         "bathrooms": "2 bathrooms",
         "kitchen": "Full kitchen",
         "laundry": "Washer and dryer in the villa",
         "maximumGuests": 9,
-        "layoutNote": "A lock-off combines a one-bedroom villa and an adjoining studio.",
+        "layoutNote": "Two-bedroom lock-off category. Confirm the current bed configuration and guest limit with Disney.",
         "sources": [
           {
             "title": "Disney room descriptions and amenities",
@@ -791,6 +791,16 @@
             "title": "Disney room amenities and layout information",
             "url": "https://disneyvacationclub.disney.go.com/media/dvc/en/_global/footer/Standard-Information-form-for-timeshare-contracts.pdf",
             "checkedOn": "2026-11-27"
+          },
+          {
+            "title": "Disney accommodation specifications (BoardWalk Villas)",
+            "url": "https://disneyvacationclub.disney.go.com/media/dvc/en/_global/footer/Standard-Information-form-for-timeshare-contracts.pdf",
+            "checkedOn": "2026-12-02"
+          },
+          {
+            "title": "Disney villa facilities",
+            "url": "https://disneyvacationclub.disney.go.com/destinations",
+            "checkedOn": "2026-12-02"
           }
         ]
       }
