@@ -5,6 +5,21 @@
     "resortRoomViewerEnabled": true,
     "roomImagesEnabled": false
   },
+  "upgradePolicy": {
+    "schemaVersion": 2,
+    "appStore": {
+      "enforcementEnabled": false,
+      "minimumSupportedVersion": "1.0.0",
+      "minimumSupportedBuild": 90,
+      "message": "Please update DVC Copilot to continue."
+    },
+    "testFlight": {
+      "enforcementEnabled": false,
+      "minimumSupportedVersion": "1.0.0",
+      "minimumSupportedBuild": 90,
+      "message": "Please install the latest DVC Copilot build in TestFlight to continue."
+    }
+  },
   "roomViewer": {
     "rooms": [
       {
@@ -186,7 +201,7 @@
             "sourceName": "Wikimedia Commons",
             "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%281%29.JPG",
             "creator": "Holly Cheng",
-            "copyright": "\u00a9 Holly Cheng",
+            "copyright": "© Holly Cheng",
             "licenseName": "CC BY-SA 4.0",
             "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
             "modificationNote": "Displayed cropped to fit in the carousel."
@@ -196,7 +211,7 @@
             "sourceName": "Wikimedia Commons",
             "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%282%29.JPG",
             "creator": "Holly Cheng",
-            "copyright": "\u00a9 Holly Cheng",
+            "copyright": "© Holly Cheng",
             "licenseName": "CC BY-SA 4.0",
             "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
             "modificationNote": "Displayed cropped to fit in the carousel."
@@ -206,7 +221,7 @@
             "sourceName": "Wikimedia Commons",
             "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%283%29.JPG",
             "creator": "Holly Cheng",
-            "copyright": "\u00a9 Holly Cheng",
+            "copyright": "© Holly Cheng",
             "licenseName": "CC BY-SA 4.0",
             "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
             "modificationNote": "Displayed cropped to fit in the carousel."
@@ -216,7 +231,7 @@
             "sourceName": "Wikimedia Commons",
             "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%284%29.JPG",
             "creator": "Holly Cheng",
-            "copyright": "\u00a9 Holly Cheng",
+            "copyright": "© Holly Cheng",
             "licenseName": "CC BY-SA 4.0",
             "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
             "modificationNote": "Displayed cropped to fit in the carousel."
@@ -226,7 +241,7 @@
             "sourceName": "Wikimedia Commons",
             "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%285%29.JPG",
             "creator": "Holly Cheng",
-            "copyright": "\u00a9 Holly Cheng",
+            "copyright": "© Holly Cheng",
             "licenseName": "CC BY-SA 4.0",
             "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
             "modificationNote": "Displayed cropped to fit in the carousel."
@@ -236,7 +251,7 @@
             "sourceName": "Wikimedia Commons",
             "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%286%29.JPG",
             "creator": "Holly Cheng",
-            "copyright": "\u00a9 Holly Cheng",
+            "copyright": "© Holly Cheng",
             "licenseName": "CC BY-SA 4.0",
             "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
             "modificationNote": "Displayed cropped to fit in the carousel."
@@ -246,7 +261,7 @@
             "sourceName": "Wikimedia Commons",
             "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%287%29.JPG",
             "creator": "Holly Cheng",
-            "copyright": "\u00a9 Holly Cheng",
+            "copyright": "© Holly Cheng",
             "licenseName": "CC BY-SA 4.0",
             "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
             "modificationNote": "Displayed cropped to fit in the carousel."
@@ -256,7 +271,7 @@
             "sourceName": "Wikimedia Commons",
             "sourceURL": "https://commons.wikimedia.org/wiki/File:Disney_Aulani_1-bedroom_villa_%288%29.JPG",
             "creator": "Holly Cheng",
-            "copyright": "\u00a9 Holly Cheng",
+            "copyright": "© Holly Cheng",
             "licenseName": "CC BY-SA 4.0",
             "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
             "modificationNote": "Displayed cropped to fit in the carousel."
@@ -1262,20 +1277,5 @@
         "artworkURLs": []
       }
     ]
-  },
-  "upgradePolicy": {
-    "schemaVersion": 2,
-    "appStore": {
-      "enforcementEnabled": false,
-      "minimumSupportedVersion": "1.0.0",
-      "minimumSupportedBuild": 90,
-      "message": "Please update DVC Copilot to continue."
-    },
-    "testFlight": {
-      "enforcementEnabled": false,
-      "minimumSupportedVersion": "1.0.0",
-      "minimumSupportedBuild": 90,
-      "message": "Please install the latest DVC Copilot build in TestFlight to continue."
-    }
   }
 }
