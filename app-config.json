@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "dataVersion": 2,
+  "dataVersion": 3,
   "featureFlags": {
     "resortRoomViewerEnabled": true,
     "roomImagesEnabled": false
@@ -126,5 +126,10 @@
         "Disneyland Hotel"
       ]
     }
-  ]
+  ],
+  "dataSources": {
+    "roomDetailsURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-details.json",
+    "pointChartManifestURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/point-chart-manifest.json",
+    "pointSchedulesURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/point-schedules-v2.json"
+  }
 }
