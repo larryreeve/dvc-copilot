@@ -1,0 +1,520 @@
+{
+  "charts" : [
+    {
+      "resortID" : "AUL",
+      "sourceSHA256" : "ebbf606ba7ca737882101961a120119dbc21961df7d2e63663016c25543c6fd5",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2026-AULV-Updated-2-11-26.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "AUL",
+      "sourceSHA256" : "cfe229d3383654d208393fb9929524eb05bad5d27930eb18ffb448e7d3c8dc08",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_AULV.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "BLT",
+      "sourceSHA256" : "d3573799ba716c567dd7892874aec7b56d38308822b05537e3f58b6eec5fda21",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/2026-BLT.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "BLT",
+      "sourceSHA256" : "b3bd2f1d140e68f834102b3b642a7264dc9812db96317dd0aaa62786dfa3100d",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_BLT.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "BRV",
+      "sourceSHA256" : "a1d3188fd078817ab901bb1ed4e0f2eb89dadfdffcc098bc84a3d4b7ee59d8fb",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/VWL-BRV-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "BRV",
+      "sourceSHA256" : "76be7b5c8a1dabd22ed8ff17754c6bb86572702ac8e871ee03b0654493508976",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_VWL-BRV.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "CFW",
+      "sourceSHA256" : "d6159cbc3acf8fd4c8e0fcdef69936475e90637d5c31b243ae4857171744a281",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/CFW-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "CFW",
+      "sourceSHA256" : "0e6692cf0caa6bbbd64e55cd4103835a4ce5ab404686bead34d7e05c305ea8c5",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_CFW.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "CCV",
+      "sourceSHA256" : "98606f9fe37450cf025dd84113186cb1837d123de30b2c6d9ba51aadb6cbf946",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/WCC-CCVC-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "CCV",
+      "sourceSHA256" : "7b4a4a42c3c134141c1466fd69398f892d52baa4760458e6b4fa0b7d11a59c59",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_WCC-CCVC.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "AKV",
+      "sourceSHA256" : "a3ee5b8c4d1cf70e7dba189545e3c6211e24f764496722375b618c23617d2873",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/AKV-AKV2-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "AKV",
+      "sourceSHA256" : "e9bab323be327004f5bbfa94b89e4c4946bdae42e5255eeceb49a43a1b1786e5",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_AKV_AKV2.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "BCV",
+      "sourceSHA256" : "452e0617226b7a531c951f9ac37208b75933c3cfcb9db050dc494ffe4cf21ae4",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/BCV-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "BCV",
+      "sourceSHA256" : "06ec6df4a1f0bfd1c784724af60014d5a408bef3837c8cd10b1b64d0c6719c04",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_BCV.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "BWV",
+      "sourceSHA256" : "77878c9a0a32fe01d13c24130a8ab9f156fc54d2cb50da42defb066f36acd961",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/BWALK-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "BWV",
+      "sourceSHA256" : "ee9f6b5f32c1368dfefa00e43528386c4e6a0c9d525cf375da95c9ce327aa1a6",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_BWALK.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "HHI",
+      "sourceSHA256" : "0704decfc050b5a12104f5d438df238aa0ca233b6e48e60d8d6f553b1adbe6cc",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/HH-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "HHI",
+      "sourceSHA256" : "5be9a94be68552e477a810823d61b72c8079bbff4ea72245f11f262ec7b7d3cf",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_HH.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "OKW",
+      "sourceSHA256" : "b5db2998b0425b23bf229a1bdae9f15feb0db992716169db9a21ede742de45b1",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/CLUB-OKW-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "OKW",
+      "sourceSHA256" : "bdfe62899d6b3bf6f476c74e389f22d5d59299ddc5ffb73c7dd7fa700b811312",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_CLUB-OKW.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "PVB",
+      "sourceSHA256" : "6294f3daa3a903ab0a0cad7a380bb84256813b51441418ba76fd1e88667b7df4",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/POLYV-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "PVB",
+      "sourceSHA256" : "d55fd425dbfb1dd407e89f1724e53644811ba14b25e5a98a74c18231cc16fadc",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_POLYV.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "RIV",
+      "sourceSHA256" : "6143342f14d3a02ba96b1e34c80307adf3278b6ad8684b9341a9966fc0c87f12",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/RIV-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "RIV",
+      "sourceSHA256" : "61375690a99948bea5430e5bbd923def4463de67a5db5e8aa0781ec3bbdc015a",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_RVA.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "SSR",
+      "sourceSHA256" : "24f8ed741ce5b21432da57bdc084ba52ed28a5d30b509c59f9e340c198e627c7",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/SSR-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "SSR",
+      "sourceSHA256" : "86efe39835b642283e07a1e6265e7e36ee2460487546653ddb524a8f6a6c6de1",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_SSR.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "VB",
+      "sourceSHA256" : "c0c44646c903b9c51464673431c1b9fb77b239f8381135c62981185399e99b89",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/VERO-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "VB",
+      "sourceSHA256" : "d8f34852a80765d05657a175ab3cd975ea02a8d6baa76dc53bea54096dfd90d3",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_VERO.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "VGC",
+      "sourceSHA256" : "ba1f8e48a81876252926afde93d4f5a0e9dbdd3bfd90903fee2890586af8c3fa",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/GCAL-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "VGC",
+      "sourceSHA256" : "012c733c0d50fb4524e54d1f01943945e6d0f6b4fb1ecb72294cbfe3dca96ec9",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_GCAL-VGC.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "VGF",
+      "sourceSHA256" : "e978c900ba8e40f087fc9f9d00f435797854949503ab2662a8ce0fad964c3f16",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/VGF-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "VGF",
+      "sourceSHA256" : "4621c4a25d385fdbc2f68ef9c2bfaa82b2ffbd9a631057494a3ef83fe47d5f8a",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_VGF.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "VDH",
+      "sourceSHA256" : "c6dcfa4801326f74d86d0b7f96c214a2815c948ca560d174ad527895ce0709bc",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/resorts/dvc-resorts/VDH-2026.pdf",
+      "year" : 2026
+    },
+    {
+      "resortID" : "VDH",
+      "sourceSHA256" : "d4b268b55840cae9250be437ef9eb906ae514176107e3f46d19c7e312d727de2",
+      "sourceURL" : "https://cdn1.parksmedia.wdprapps.disney.com/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/points/2027_VDH.pdf",
+      "year" : 2027
+    },
+    {
+      "resortID" : "AKV",
+      "sourceSHA256" : "302beaaeb893e2e1ebd9a3b0b0f93fbf8ff3e999629f3c151cd68a3532f424f6",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/2028-AKV_AKV2.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "AUL",
+      "sourceSHA256" : "93b8bb49cdb55eb5a00a78091a39e59be30a83969aba33f4165eced49b17e8e5",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/AUL-2028.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "BCV",
+      "sourceSHA256" : "c561eab03f0328a3fd22e345117bd8531fc189ab6a91e30debd7cd045726d081",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/2028-BCV.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "BLT",
+      "sourceSHA256" : "77e947dae953fed5894588101eb87213720c6b31f51128cc8fcf1dea6fcc9472",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/2028-BLT.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "BRV",
+      "sourceSHA256" : "33c7a5cb0e28b16bb9cb39a688194b5810a22f909a2e9314c988794ec628fa06",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/BRV-2028.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "BWV",
+      "sourceSHA256" : "e584b5be774a41dcb082cbdc34275bfeb9683f7ecc601e2587400612387b1dea",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/BWALK_2028.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "CCV",
+      "sourceSHA256" : "488296c32d06ca53bcb32596239f7262f34cb612004b0fab50637966b967dd0f",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/WCC-2028.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "CFW",
+      "sourceSHA256" : "ac6149f9dc0dd5a5e4c4aea14c82f6ec5c23a2975717ddeb47ed03f757434d18",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/CFW-2028.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "HHI",
+      "sourceSHA256" : "3512ff13dd12058bd572eb5e251181d38b2e2b643734570aabfe6f72f82eeb93",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/2028-HH.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "OKW",
+      "sourceSHA256" : "b7a3040d363a350f46d291ed7e42d447c1e71ccc811b5ca47865120fab3b71c5",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/CLUB-OKW-2028.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "PVB",
+      "sourceSHA256" : "a85662d7b439f45181d9e0fcf6461f377476a7164c2166cc6531f20c94334490",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/POLYV-2028.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "RIV",
+      "sourceSHA256" : "733b4fb169a894d58911ae80164a0b1e60b447bf012a547ce3e2e3413824cd9c",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/RVA-2028.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "SSR",
+      "sourceSHA256" : "1b3f620eeb79185cdec876a4c0b552fe5d50046714ad42975355a8d0a829c2a1",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/SSR-2028.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "VB",
+      "sourceSHA256" : "24a2dbeece31f88762814cc01639024ae7c554d7509b40ba886177c2c3585f73",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/2028-VERO.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "VDH",
+      "sourceSHA256" : "d5a3b70da6e762632ea9d2f9ad5b7ab0f7857da21c9a139106cb25cce7f465e6",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/2028-VDH.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "VGC",
+      "sourceSHA256" : "ef7b3c6ad209a5e500e239feba02443ca0975dcfb2e9d232bf56d134b10aa7dc",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/2028-GCAL.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "VGF",
+      "sourceSHA256" : "f2d479e2a1e080da2fb9a0bd664aa220fcdc0c92251e8bb4c885a886e751c563",
+      "sourceURL" : "https://documents.disneyvacationclub.com/vision-dam/digital/parks-platform/parks-global-assets/disney-vacation-club/guest-services/VGF-2028.pdf",
+      "year" : 2028
+    },
+    {
+      "resortID" : "AUL",
+      "sourceSHA256" : "fca5e7e45e54cbe20f7860a16f1b8c61843f9c8a5ac8a4d1523ab259cd5af6fb",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/AUL2024.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "BLT",
+      "sourceSHA256" : "644aa096b20a786147b367d94f452f6c56a30d42027ef0e7503719badcb81aee",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/BLT2024.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "BRV",
+      "sourceSHA256" : "067d125d87f5a0a33a1d620b5b8324bc487a57b3196237eed23f1a75c3a74acd",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/2024_BRV_DWL_Points_Chart.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "CCV",
+      "sourceSHA256" : "ba3aa0fc942a6028016361e145cf91276ecfcf752f7e11765d6029928aa81937",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/2024_CCVC_Points_Chart.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "AKV",
+      "sourceSHA256" : "2334cd45efafc055167044c08e06c83cf627e2c230c2e3ca6a17b89207032903",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/2024_DAKK_Points_Chart.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "BCV",
+      "sourceSHA256" : "68f2698b9d3db3208c45e3ee1ca01e54d6c8a4c8c90e448600e69c098b27d6ca",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/BCV_2024.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "BWV",
+      "sourceSHA256" : "9f92c9e232108f4133ee445e84b3b5977109b2b859c88b8eedc968a7dc5b4589",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/BWV_2024.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "HHI",
+      "sourceSHA256" : "0109a0ef84b1f439cc5b081eab3c12a98455bf900d10ed8a764dae98e2dc79a9",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/HH_2024.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "OKW",
+      "sourceSHA256" : "7d2a6749c6214f42872fac53f6131a0aa36263f1decb34c09045223bb9491e1d",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/OKW_2024.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "PVB",
+      "sourceSHA256" : "598333d12f93e1575a94b98d2f9c192efd97538ecf051cb0e3b94dc47d5fc9a7",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/PVB_2024.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "RIV",
+      "sourceSHA256" : "cd094aa23f60e7823ad3f5305cc6764672c5a529857986a1c8fdffbdcff20a80",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/RVA_2024.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "SSR",
+      "sourceSHA256" : "3c1d89086c4bcf9b0d6ff4aef4969aa4d5c0ed22aa80615ffc9f794938208ba8",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/SSR_2024.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "VB",
+      "sourceSHA256" : "8996b35c335b5579a445497e877105035e429381bdd1fb2cbc3ab82e974e8b3e",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/VB_2024.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "VGC",
+      "sourceSHA256" : "f2f8613a39a450a8c9f6fabef8b2e8a16caec744671599db2495379558d2f58e",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/GCV_2024.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "VGF",
+      "sourceSHA256" : "888b7777bfdfe3ccd790c7b55f88078f4f883420b272a21e7e691c14072a7116",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2022/12/VGF_2024.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "VDH",
+      "sourceSHA256" : "bb7e230a567ec991fb81238c5247d2a1e705e9ef0c69012ac718a5b69fdcb046",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/04/VDH_Points_Charts_2024_FINAL.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "CFW",
+      "sourceSHA256" : "e8f663d821e72e6121cdb896d7c52abe171d573e98ca3e175970ea6786db690f",
+      "sourceURL" : "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/en/points/CFW-2024-2025-FINAL-1_8_24.pdf",
+      "year" : 2024
+    },
+    {
+      "resortID" : "AUL",
+      "sourceSHA256" : "d28fc911af0ab98430312406259027cadfaf597d8dd8e1fc9860866f540ae05e",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-AUL-11.17.23-1.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "BLT",
+      "sourceSHA256" : "034f1beaa9af342358553b2c903f4971f6a0ff807a35dd4601028d8b90651f42",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-BLT-11.17.23.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "BRV",
+      "sourceSHA256" : "ac86c15400d54865ba74bbeb53dab3f2ad86e9c3e7d279ecc9df32742b25bf1e",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-BRV-11.17.23.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "CCV",
+      "sourceSHA256" : "55ac90008c417b80558c44a7d42a41cdee2c7fec779413f70a58dc2af54d8f4b",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-WCC-11.17.23.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "AKV",
+      "sourceSHA256" : "f7f7be5bd3225d1bc5c16781f4371b987c3d6ec216fc0dda0b95bc64ac6450cd",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-AKV-11.17.23.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "BCV",
+      "sourceSHA256" : "4f0f3db7352396ffd68e3c9cc4c0d7e2a56c72b4c3ee57e64cfb78d80ec20c1e",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-BCV-11.17.23.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "BWV",
+      "sourceSHA256" : "fecf12aa1b3832d6517a2de8af585dbdf72eafc2447ac909a36742b2d95dfb60",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-BWV-11.17.23.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "HHI",
+      "sourceSHA256" : "1c858462cd66208f256d88f57281185f27bcdc75e6785a9757f82e45c67c49bc",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-HH-11.17.23.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "OKW",
+      "sourceSHA256" : "3cacd58b1ce396cad7b4b84be0f3db79e3ba6b691282e5d0494847d256fc9322",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-OKW-11.17.23.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "PVB",
+      "sourceSHA256" : "da26d500b3cbbacbd7c0af1ef503f233fec6c3792edd099b3622253d8339670f",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2024/09/2024-2025-PVB-090324.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "RIV",
+      "sourceSHA256" : "65531876c1914aac2a7953abc60220def9c5a165d003609d1093b3eef4684adb",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-RVA-11.17.23.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "SSR",
+      "sourceSHA256" : "d9e27de09bda5dc49d0d60d59d0b5e4799386c38ab83f19e376e34718bc1d231",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-SSR-11.17.23.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "VB",
+      "sourceSHA256" : "1eb7e1816c94ffe13f9e0660deef890e449486c1814291fb9c2c9376829db112",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-VB-11.17.23.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "VGC",
+      "sourceSHA256" : "3fc2ec6aeb706fc1e60e2db7b541453dd70ffd8a955e139a02d855b86a68664e",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-GCV-11.17.23.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "VGF",
+      "sourceSHA256" : "c6fe91e2524a87f86104542aefadcfe1571f696fa44f3eced0f1a79483dddf8e",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-VGF-11.17.23-1.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "VDH",
+      "sourceSHA256" : "9e1c946ea1547858765a264954bf10e905315ff3e0b29ddfc45df7fc3a3fdbac",
+      "sourceURL" : "https://dvcfan.com/wp-content/uploads/2023/11/2025-VDH-11.22.23-1.pdf",
+      "year" : 2025
+    },
+    {
+      "resortID" : "CFW",
+      "sourceSHA256" : "e8f663d821e72e6121cdb896d7c52abe171d573e98ca3e175970ea6786db690f",
+      "sourceURL" : "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/en/points/CFW-2024-2025-FINAL-1_8_24.pdf",
+      "year" : 2025
+    }
+  ],
+  "dataVersion" : 3,
+  "schedules" : {
+    "sha256" : "a596f794a589bb5bf19c238beff0dd14dbe94238aff28e37faa03b2356180ac9",
+    "url" : "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/point-schedules-v3.json"
+  },
+  "schemaVersion" : 2
+}
