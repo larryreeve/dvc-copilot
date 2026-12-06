@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "dataVersion": 3,
+  "dataVersion": 4,
   "featureFlags": {
     "resortRoomViewerEnabled": true,
     "roomImagesEnabled": false
@@ -131,5 +131,11 @@
     "roomDetailsURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-details.json",
     "pointChartManifestURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/point-chart-manifest.json",
     "pointSchedulesURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/point-schedules-v2.json"
+  },
+  "pointDataChannels": {
+    "historical-v1": {
+      "manifestURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/point-chart-manifest-v3.json",
+      "schedulesURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/point-schedules-v3.json"
+    }
   }
 }
