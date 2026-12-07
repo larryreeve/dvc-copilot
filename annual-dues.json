@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": 1,
+  "updatedAt": "2026-12-06",
+  "rates": [
+    {
+      "resortID": "BCV",
+      "year": 2024,
+      "perPoint": "8.6256",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-BCV.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "c24254347c72fe9fd273c6640569121fd8a62dbfde4b6636b811c13fd53d3955"
+    },
+    {
+      "resortID": "BLT",
+      "year": 2024,
+      "perPoint": "7.5902",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-BLT.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "489601820da48b1554948303acecddf92b075e778cc93eed2d368533e6784dd6"
+    },
+    {
+      "resortID": "BWV",
+      "year": 2024,
+      "perPoint": "8.6711",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-BWV.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "dd1ea2ae62915a4d900447d0654e94e6c3cd43962274120f01dabee0691b0e28"
+    },
+    {
+      "resortID": "HHI",
+      "year": 2024,
+      "perPoint": "11.3140",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-HHI.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "a3c011ce80af1f957dc74a33199aa490852297b0708423196a9c5ed41d5347d9"
+    },
+    {
+      "resortID": "OKW",
+      "year": 2024,
+      "perPoint": "9.8666",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-OKW.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "4ac388346a5df903885061810aed6a64b3387f87c3820fa74b436499d5ab38d8"
+    },
+    {
+      "resortID": "RIV",
+      "year": 2024,
+      "perPoint": "8.8508",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-RVA.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "e9c1df35d8ba8b52c583ab9a360076c4af8f21f03b05871b5d53f7db65ddbb2d"
+    },
+    {
+      "resortID": "SSR",
+      "year": 2024,
+      "perPoint": "8.1388",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-SSR.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "6e186a36be050b89ce9efb0dd45d7e5ebaa18e0ac69e11e652f8f3bc6f16a4ae"
+    },
+    {
+      "resortID": "VB",
+      "year": 2024,
+      "perPoint": "13.8628",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-VBR.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "e4f330bad66196320584f1926ae2338cc54db15cf84c9eba56230ac1b2ba8c59"
+    },
+    {
+      "resortID": "VB",
+      "year": 2024,
+      "perPoint": "10.8906",
+      "subsidized": true,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-VBR.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "e4f330bad66196320584f1926ae2338cc54db15cf84c9eba56230ac1b2ba8c59"
+    },
+    {
+      "resortID": "VDH",
+      "year": 2024,
+      "perPoint": "9.5307",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-VDH.pdf",
+      "sourcePage": 8,
+      "sourceSHA256": "03989661cb3959f0a4c403ef67130fa6c54703a05de346665374299a3fab6023"
+    },
+    {
+      "resortID": "VGC",
+      "year": 2024,
+      "perPoint": "8.5544",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-VGC.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "6af61332259d156bc219ef7333a81ec7c13ed225795b56173a6b08d93dd72099"
+    },
+    {
+      "resortID": "VGF",
+      "year": 2024,
+      "perPoint": "7.5740",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-VGF.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "94a8e2556dd64f3a49efb792d781f91179ef7e3e413dcecab8de6ac11bd8a6c9"
+    },
+    {
+      "resortID": "BRV",
+      "year": 2024,
+      "perPoint": "8.6790",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-VWL.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "f1db46ff3d4c624bbbd990a9a4c60030127c3a1074358ee76e7228d7b7d5c84c"
+    },
+    {
+      "resortID": "CCV",
+      "year": 2024,
+      "perPoint": "8.0938",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-WCC.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "3712b23c29c31e1656fccea4f7ccdb7ab2514466c995429a7c3719eb47507b63"
+    },
+    {
+      "resortID": "AKV",
+      "year": 2025,
+      "perPoint": "9.6470",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918_AKV.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "d7180e7742c4bd7b3148b9df28d5e6b438e4ac51e96c4ff105d1730e4ebe1604"
+    },
+    {
+      "resortID": "BCV",
+      "year": 2025,
+      "perPoint": "9.1207",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918-WDW-Mtg-Bk_BCV.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "223ab3a32677dbbb8a49c09f58eb34bf0b9583b5d3968b48ab20c32f4eb1cece"
+    },
+    {
+      "resortID": "BLT",
+      "year": 2025,
+      "perPoint": "8.0150",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918_BLT_11-8-24.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "7e8855abd3c4dc0d68fbd0f7391f1c53754719b8cb958d167bd97bc8f3964112"
+    },
+    {
+      "resortID": "BWV",
+      "year": 2025,
+      "perPoint": "9.0570",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918-WDW-Mtg-Bk_BWV.pdf",
+      "sourcePage": 11,
+      "sourceSHA256": "721d4821acd0d43d2c6b9d449a7ee8188fa73322a036af6b3d98430581291026"
+    },
+    {
+      "resortID": "CFW",
+      "year": 2025,
+      "perPoint": "11.8769",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918_CFW.pdf",
+      "sourcePage": 8,
+      "sourceSHA256": "938df4e730ac5c6510f90b9c6b2b24aa4654345572d2c64880788cba97872515"
+    },
+    {
+      "resortID": "HHI",
+      "year": 2025,
+      "perPoint": "11.9207",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918_HHI.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "2f6d9f7215b55ec05005d57afdd6092843557d9edab3ebf6271542a574ddccb7"
+    },
+    {
+      "resortID": "OKW",
+      "year": 2025,
+      "perPoint": "10.5049",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918_OKW.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "f35ddcb2527c8fdbc2ddf883b7f9185e2fdcb99e4adf3e2a6e0fd96d93b312b6"
+    },
+    {
+      "resortID": "RIV",
+      "year": 2025,
+      "perPoint": "9.0572",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918-WDW-Mtg-Bk_RVA.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "fa665e787022f6353ecd414782b3ec051b40a06612d62c282b4ae2ab271412de"
+    },
+    {
+      "resortID": "SSR",
+      "year": 2025,
+      "perPoint": "8.5394",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918-WDW-Mtg-Bk_SSR.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "188ea6fd697e06d2bb857e28f4623d210e7881d00fee814f0564d83e78f8983a"
+    },
+    {
+      "resortID": "VB",
+      "year": 2025,
+      "perPoint": "14.3026",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918-WDW-Mtg-Bk_VBR.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "6951d9ef6f868036427f0eeb03223e004d69b108512d945465c8d33f9a168701"
+    },
+    {
+      "resortID": "VB",
+      "year": 2025,
+      "perPoint": "11.2374",
+      "subsidized": true,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918-WDW-Mtg-Bk_VBR.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "6951d9ef6f868036427f0eeb03223e004d69b108512d945465c8d33f9a168701"
+    },
+    {
+      "resortID": "VDH",
+      "year": 2025,
+      "perPoint": "9.8207",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918_VDH.pdf",
+      "sourcePage": 8,
+      "sourceSHA256": "6b3457cdb2072d561314b1f35cdea491c47047e717d3c9204eddba5377efa338"
+    },
+    {
+      "resortID": "VGF",
+      "year": 2025,
+      "perPoint": "7.9298",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918-WDW-Mtg-Bk_VGF.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "674873069118788147d3d274e587dbcd23160cef1731ee4808adbde24e804d51"
+    },
+    {
+      "resortID": "BRV",
+      "year": 2025,
+      "perPoint": "9.1885",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918-WDW-Mtg-Bk_VWL.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "57c0059a5f8fae3c0345b4795823b25836817bad0992aa4bc2a053c6294aea45"
+    },
+    {
+      "resortID": "CCV",
+      "year": 2025,
+      "perPoint": "8.4914",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/180918-WDW-Mtg-Bk_WCC.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "73747e5ae7e196398308d25a8dee074475837c401a26118ef7481fce816886c6"
+    },
+    {
+      "resortID": "AKV",
+      "year": 2026,
+      "perPoint": "10.1608",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-AKV.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "156321b295638b40b3b261a6af8a82bdbe6638454270d4df03de3a6c63fd8546"
+    },
+    {
+      "resortID": "AUL",
+      "year": 2026,
+      "perPoint": "10.9572",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2025/2025-Meeting-Notice-AULV-Domestic.pdf",
+      "sourcePage": 14,
+      "sourceSHA256": "444495a08ea6f3d8e9a004bb649a20bb5a1665e7056fd02d7b657d4da72480eb"
+    },
+    {
+      "resortID": "AUL",
+      "year": 2026,
+      "perPoint": "8.2369",
+      "subsidized": true,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2025/2025-Meeting-Notice-AULV-Domestic.pdf",
+      "sourcePage": 14,
+      "sourceSHA256": "444495a08ea6f3d8e9a004bb649a20bb5a1665e7056fd02d7b657d4da72480eb"
+    },
+    {
+      "resortID": "BCV",
+      "year": 2026,
+      "perPoint": "9.8113",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-BCV.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "31615160ec2148990a2a048fefa2a2365147e16ffe1651bebc6ca7d4a4367560"
+    },
+    {
+      "resortID": "BLT",
+      "year": 2026,
+      "perPoint": "8.7415",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-BLT.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "fc02127d3a0ab84e5ede283807bde3c678f53e7a11c8015bfdeaad5a9ca2a36c"
+    },
+    {
+      "resortID": "BWV",
+      "year": 2026,
+      "perPoint": "9.6717",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-BWV.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "53b3fd13ac2862b1576f46fdfd943eede699f3c300ba827898a19bfa5c74568b"
+    },
+    {
+      "resortID": "CFW",
+      "year": 2026,
+      "perPoint": "12.2756",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-CFW.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "5ef090ed6b981d9b4b856ed6df6e986ed947e57c055651301fc500d484dbfe11"
+    },
+    {
+      "resortID": "HHI",
+      "year": 2026,
+      "perPoint": "12.8621",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-HHI.pdf",
+      "sourcePage": 8,
+      "sourceSHA256": "65248c6628e137eb3acea4440c479ea20bb4e1a040e3187e05bcd2dcd925d68a"
+    },
+    {
+      "resortID": "OKW",
+      "year": 2026,
+      "perPoint": "11.2054",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-OKW.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "65555af20ee41b727d4fceb104dfd88793e36ac1db7d38cf21f6ba952237ac63"
+    },
+    {
+      "resortID": "RIV",
+      "year": 2026,
+      "perPoint": "9.4553",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-RVA.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "9097ba6ba436510f09587ce40279d75aa57b0acab24eca7cb93e9e3a81e7d12d"
+    },
+    {
+      "resortID": "SSR",
+      "year": 2026,
+      "perPoint": "9.1877",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-SSR.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "f778d4c5a71b590752ba2d449b28666e0be9521a49740b3b6c2481c66573be7a"
+    },
+    {
+      "resortID": "VB",
+      "year": 2026,
+      "perPoint": "14.8939",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-VBR.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "2e9e2450f85fdb85ca91899d68215e8569aaf1a98770ff19ac4a46c5737c67ee"
+    },
+    {
+      "resortID": "VB",
+      "year": 2026,
+      "perPoint": "11.6859",
+      "subsidized": true,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-VBR.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "2e9e2450f85fdb85ca91899d68215e8569aaf1a98770ff19ac4a46c5737c67ee"
+    },
+    {
+      "resortID": "VDH",
+      "year": 2026,
+      "perPoint": "10.5354",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-VDH.pdf",
+      "sourcePage": 8,
+      "sourceSHA256": "199ee35506267f11991682cc29f313f32d108247d83c978fe029f7cd8e9e00f9"
+    },
+    {
+      "resortID": "VGC",
+      "year": 2026,
+      "perPoint": "9.5203",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-VGC.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "595117bb05abe5640af94da812a90346da8c231de9b9165b222c3218196fe182"
+    },
+    {
+      "resortID": "VGF",
+      "year": 2026,
+      "perPoint": "8.3142",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-VGF.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "480b9ad2c7dc446ecc5cf326bd247ca8667430b61e02e95f675631f8568896c1"
+    },
+    {
+      "resortID": "PVB",
+      "year": 2026,
+      "perPoint": "8.3334",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-VPY.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "f82048da011c5199705377266a8518f5f5804a8b8f0ccd10514b195ca059f0f8"
+    },
+    {
+      "resortID": "BRV",
+      "year": 2026,
+      "perPoint": "9.7672",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-VWL.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "b10f3d8c862799d2d8f681fa9d193f8da96b9612f1d1e7f38712d19f78947be2"
+    },
+    {
+      "resortID": "CCV",
+      "year": 2026,
+      "perPoint": "9.0200",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2025-Meeting-Notice-WCC.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "e25532665bfe2a17f88cd419fb83bcc87b1bea1bf0a5a4875e509846c43bcc09"
+    },
+    {
+      "resortID": "AKV",
+      "year": 2027,
+      "perPoint": "10.5700",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2026-Animal-Kingdom-Villas-Meeting-Mailer.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "ff691a7f0231e4ee70831040b6b5ac4eb794dd2c624723cca10ca8e701261fad"
+    },
+    {
+      "resortID": "AUL",
+      "year": 2027,
+      "perPoint": "11.4600",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2026/2026-Meeting-Notice-AULV-Domestic.pdf",
+      "sourcePage": 14,
+      "sourceSHA256": "15baa13513cc64b200f999312c562f9218796dd85c278dbd23de8a080ba6d7d5"
+    },
+    {
+      "resortID": "AUL",
+      "year": 2027,
+      "perPoint": "8.6100",
+      "subsidized": true,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2026/2026-Meeting-Notice-AULV-Domestic.pdf",
+      "sourcePage": 14,
+      "sourceSHA256": "15baa13513cc64b200f999312c562f9218796dd85c278dbd23de8a080ba6d7d5"
+    },
+    {
+      "resortID": "BCV",
+      "year": 2027,
+      "perPoint": "10.3400",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2026-Beach-Club-Villas-Meeting-Mailer.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "4602927d83538f02a58551b8176c0a8e8152669ae870d6c1c8c83d060d784c6f"
+    },
+    {
+      "resortID": "BLT",
+      "year": 2027,
+      "perPoint": "9.1400",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2026-Bay-Lake-Tower-Meeting-Mailer.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "94a248f117e41e9659f38addd1bc6433fdc0c192fa74e1e1dfd25e64b090cbfe"
+    },
+    {
+      "resortID": "BWV",
+      "year": 2027,
+      "perPoint": "10.0100",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2026-BoardWalk-Villas-Meeting-Mailer.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "f599ec2c2751183fffccd0f9ae75f99a84e1199739a6e2171b323b50a23c09b7"
+    },
+    {
+      "resortID": "CFW",
+      "year": 2027,
+      "perPoint": "12.9900",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2026-Cabins-Fort-Wilderness-Meeting-Mailer.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "da2a577ffbcd863ad0649c4e2f585c3b82519e515e408d26097ccecdcd34e823"
+    },
+    {
+      "resortID": "HHI",
+      "year": 2027,
+      "perPoint": "13.2300",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2026-Hilton-Head-Meeting-Mailer.pdf",
+      "sourcePage": 8,
+      "sourceSHA256": "5ac748e787030e970f73fa5b7a64db60516397314b18788ed26a0d6585ccb5a1"
+    },
+    {
+      "resortID": "OKW",
+      "year": 2027,
+      "perPoint": "11.7000",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2026-Old-Key-West-Meeting-Mailer.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "61375f414f612c4df44c8b876c032c0f260ae067692c7cedcaf25ada5dac6b96"
+    },
+    {
+      "resortID": "RIV",
+      "year": 2027,
+      "perPoint": "9.8900",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2026-Riviera-Meeting-Mailer.pdf",
+      "sourcePage": 8,
+      "sourceSHA256": "f24b0f6fc5f273c991ca074bd4957e39ca93cd95454a621b64b20dc4704d546f"
+    },
+    {
+      "resortID": "SSR",
+      "year": 2027,
+      "perPoint": "9.6700",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2026-Saratoga-Springs-Meeting-Mailer.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "4e291325ec258c5cbdd3c30152d31ca17d871d8176acae68ec169a7409e18dbd"
+    },
+    {
+      "resortID": "VB",
+      "year": 2027,
+      "perPoint": "15.0900",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2026-Vero-Beach-Meeting-Mailer.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "54889e9d6e803d2a7298a2475e2a9f05f80f7a10791863bb6aae1e976bd1a4fc"
+    },
+    {
+      "resortID": "VB",
+      "year": 2027,
+      "perPoint": "11.8400",
+      "subsidized": true,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2026-Vero-Beach-Meeting-Mailer.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "54889e9d6e803d2a7298a2475e2a9f05f80f7a10791863bb6aae1e976bd1a4fc"
+    },
+    {
+      "resortID": "VGF",
+      "year": 2027,
+      "perPoint": "8.7400",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2026-Grand-Floridian-Villas-Meeting-Mailer.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "be539b7e501658f3f0ffd7c666af7c233067da31fcb153cba1786b69861d2d3c"
+    },
+    {
+      "resortID": "PVB",
+      "year": 2027,
+      "perPoint": "8.7000",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2026-Polynesian-Villas-Meeting-Mailer.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "47f95a91e1a21c94c95f41f7999f5611e436418cc493ac08a1ea7aaef8b9a012"
+    },
+    {
+      "resortID": "CCV",
+      "year": 2027,
+      "perPoint": "9.4300",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2026-Copper-Creek-Meeting-Mailer.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "d493eb4549069d747492b049760dccfb963eabe5b252aee8b30352c5fc40b6af"
+    }
+  ]
+}
