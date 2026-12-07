@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 2,
+  "dataVersion": 3,
   "updatedAt": "2026-12-06",
   "rates": [
     {
@@ -18,6 +18,16 @@
       "year": 2017,
       "perPoint": "7.0297",
       "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2016/2016%20Condo%20Notice%20AULV%20Domestic.pdf",
+      "sourcePage": 14,
+      "sourceSHA256": "595be653626bbb27108cf4bc16492211a84d6f51cd04151cda541596b5b3da61"
+    },
+    {
+      "resortID": "AUL",
+      "year": 2017,
+      "perPoint": "5.2827",
+      "subsidized": true,
       "status": "estimated",
       "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2016/2016%20Condo%20Notice%20AULV%20Domestic.pdf",
       "sourcePage": 14,
@@ -52,6 +62,16 @@
       "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2016/2016%20Condo%20Notice%20VWL.pdf",
       "sourcePage": 9,
       "sourceSHA256": "0e7d3471711b51943c3ae7761788931957004a93b36db518731d4028c8a15de2"
+    },
+    {
+      "resortID": "BWV",
+      "year": 2017,
+      "perPoint": "6.4725",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2016/2016%20Condo%20Notice%20BWALK.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "5eee4d20b520acadf12d053f9c575c62863d3eafeffa3a6978fd8742ea3a133c"
     },
     {
       "resortID": "HHI",
@@ -92,6 +112,26 @@
       "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2016/2016%20Condo%20Notice%20SSR.pdf",
       "sourcePage": 9,
       "sourceSHA256": "9700cc3e91d5c8edce9ba7549e56c0514efa8b22923061a5e397f0e59d023f8e"
+    },
+    {
+      "resortID": "VB",
+      "year": 2017,
+      "perPoint": "8.1064",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2016/2016%20Condo%20Notice%20VERO.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "29023a368b3f4c496d6cbfe20fe5ca21263a90c5bfa7e132ff84d0f5550b048b"
+    },
+    {
+      "resortID": "VB",
+      "year": 2017,
+      "perPoint": "6.3690",
+      "subsidized": true,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2016/2016%20Condo%20Notice%20VERO.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "29023a368b3f4c496d6cbfe20fe5ca21263a90c5bfa7e132ff84d0f5550b048b"
     },
     {
       "resortID": "VGC",
@@ -384,6 +424,16 @@
       "sourceSHA256": "7d668411c10e9b0a77ac0e14d51ab2dcdc7b0f48608b94cc42bd1f69f699628a"
     },
     {
+      "resortID": "RIV",
+      "year": 2019,
+      "perPoint": "8.3082",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/en/_global/footer/Standard-Information-form-for-timeshare-contracts103119.pdf",
+      "sourcePage": 11,
+      "sourceSHA256": "8f2523483a5cb78d58b10b059e6939421249753e8f3e73b1b2319b0d078744ef"
+    },
+    {
       "resortID": "SSR",
       "year": 2019,
       "perPoint": "6.4041",
@@ -522,6 +572,16 @@
       "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2019/2019_Condo_Notice_HHI.pdf",
       "sourcePage": 9,
       "sourceSHA256": "f2947a62bd9f76630f09130f3eab1da628549e63dfe29438b45f2ed742418800"
+    },
+    {
+      "resortID": "OKW",
+      "year": 2020,
+      "perPoint": "7.8363",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/en/_global/footer/Standard_Information_form_for_timeshare_contracts_01_01_2020.pdf",
+      "sourcePage": 10,
+      "sourceSHA256": "62f74c5c2f2ca08bc630abf817f4dd459a7cfe033a6f5ef38ef3acc4d86b1a9b"
     },
     {
       "resortID": "PVB",
@@ -1084,6 +1144,16 @@
       "sourceSHA256": "6e0d8bdb0fe043d1e9138e2a93840838a16e10253006c43ceb4d023a75df792c"
     },
     {
+      "resortID": "VDH",
+      "year": 2023,
+      "perPoint": "9.0533",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/en/collateral-docs/VDH_Public_Offering_Statement_Rev_05_02_2023.pdf",
+      "sourcePage": 207,
+      "sourceSHA256": "276d5ce2cbade8b016a0241432007724573c609ee07570bff67cee43e2f3db18"
+    },
+    {
       "resortID": "VGC",
       "year": 2023,
       "perPoint": "8.0409",
@@ -1182,6 +1252,16 @@
       "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/members/condo-association/2023-Condo-Notice-WCC.pdf",
       "sourcePage": 9,
       "sourceSHA256": "3712b23c29c31e1656fccea4f7ccdb7ab2514466c995429a7c3719eb47507b63"
+    },
+    {
+      "resortID": "CFW",
+      "year": 2024,
+      "perPoint": "12.1542",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/en/collateral-docs/CFW_Public_Offering_Statement_Rev-02-01-2024.pdf",
+      "sourcePage": 214,
+      "sourceSHA256": "9a84487d846a7b3dc0a066231e48863578328f8571e2b5965508612317f4fb47"
     },
     {
       "resortID": "HHI",
