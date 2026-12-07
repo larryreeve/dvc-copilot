@@ -1,8 +1,628 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 3,
+  "dataVersion": 4,
   "updatedAt": "2026-12-06",
   "rates": [
+    {
+      "resortID": "BLT",
+      "year": 2010,
+      "perPoint": "3.7756",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc_v0302/languagespecific/eng/member/sales/financing/BLT_Member_Financing2010.pdf",
+      "sourcePage": 1,
+      "sourceSHA256": "06a040ac61d394d5a38c26c27dff4a28f63000e7b959ca3a0075090c71c4390c"
+    },
+    {
+      "resortID": "VGC",
+      "year": 2010,
+      "perPoint": "3.9388",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc_v0302/languagespecific/eng/member/sales/financing/GCAL_Member_Financing2010.pdf",
+      "sourcePage": 1,
+      "sourceSHA256": "06d6bbeec650a04a08546719d1216549481477b7de3fffc345f731639fe9cd8b"
+    },
+    {
+      "resortID": "BCV",
+      "year": 2012,
+      "perPoint": "5.5043",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2011/2011_BCV%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "acfd444bf890db8256b7f1b31f5f0f7306268e1f0ffb003681e1d4b07f6a9396"
+    },
+    {
+      "resortID": "BLT",
+      "year": 2012,
+      "perPoint": "4.2219",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2011/2011_BLT%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "fceae1085d9d7c3522a429e96ad9f08cd4c36c0fa1be4b36d635b449036c58db"
+    },
+    {
+      "resortID": "BRV",
+      "year": 2012,
+      "perPoint": "5.6096",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2011/2011_VWL%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "d36285f3d84f0e6e8d2cde1797f26ae6de038c2799ff40ce8ec32dc2d401f689"
+    },
+    {
+      "resortID": "BWV",
+      "year": 2012,
+      "perPoint": "5.6160",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2011/2011_BWV%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "da280d956e9e00a68a7facff294e847f4e415056af8f870e9e5696256fcf59db"
+    },
+    {
+      "resortID": "HHI",
+      "year": 2012,
+      "perPoint": "5.9290",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2011/2011_HHI%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "5c8a30b8388e2c9b8ec1f1d5096dab1000b7836d8b75ec3f3758085ba17bd1ae"
+    },
+    {
+      "resortID": "OKW",
+      "year": 2012,
+      "perPoint": "5.2035",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2011/2011_OKW%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "b833215cb65cefe6ff232cd35be95cadbc726923a6deeeaa908e52ed0b16ec26"
+    },
+    {
+      "resortID": "SSR",
+      "year": 2012,
+      "perPoint": "4.7309",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2011/2011_SSR%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "ca3b2baa4b6c883fcb445095512d4fa1348bcb3d8cde9af51fda466af049c5ce"
+    },
+    {
+      "resortID": "VB",
+      "year": 2012,
+      "perPoint": "7.1163",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2011/2011_VERO%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "70070b00a5923aed5a12c3de49e6e659b8ed42a0da7192969b9376a193b0fb55"
+    },
+    {
+      "resortID": "VB",
+      "year": 2012,
+      "perPoint": "5.5720",
+      "subsidized": true,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2011/2011_VERO%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "70070b00a5923aed5a12c3de49e6e659b8ed42a0da7192969b9376a193b0fb55"
+    },
+    {
+      "resortID": "VGC",
+      "year": 2012,
+      "perPoint": "4.3255",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2011/2011_GCAL%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "bf65dca54608cdac25674a899342517ae37bf3c33436ec777930e615d7c85ada"
+    },
+    {
+      "resortID": "AUL",
+      "year": 2013,
+      "perPoint": "6.2529",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2012/2012_AULV%20Final.pdf",
+      "sourcePage": 14,
+      "sourceSHA256": "f16aaa48e593d0c5c212384160750a706a96af07a053f712876a8c15b034e7d2"
+    },
+    {
+      "resortID": "AUL",
+      "year": 2013,
+      "perPoint": "4.6990",
+      "subsidized": true,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2012/2012_AULV%20Final.pdf",
+      "sourcePage": 14,
+      "sourceSHA256": "f16aaa48e593d0c5c212384160750a706a96af07a053f712876a8c15b034e7d2"
+    },
+    {
+      "resortID": "BCV",
+      "year": 2013,
+      "perPoint": "5.6458",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2012/2012_BCV%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "e97c51df0bc869e23c5b7c5e192676c108f437a90d3acc585997bfcf282f5c16"
+    },
+    {
+      "resortID": "BLT",
+      "year": 2013,
+      "perPoint": "4.4972",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2012/2012_BLT%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "9f6281de33ac1deaebf71d9979d02727fb477c1f6e53228096436acb78a7a5ad"
+    },
+    {
+      "resortID": "BRV",
+      "year": 2013,
+      "perPoint": "5.7931",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2012/2012_VWL%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "4cacb77f9dcf7ac9f91ad9f72875bd5c2328ebcec33c79c69a77a60c00a5fe6a"
+    },
+    {
+      "resortID": "BWV",
+      "year": 2013,
+      "perPoint": "5.8409",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2012/2012_BWV%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "ba0e54e828df012f098edf9683ce9e5f62ace0569c2625114fe8bc22c2af75a0"
+    },
+    {
+      "resortID": "HHI",
+      "year": 2013,
+      "perPoint": "6.0213",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2012/2012_HHI%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "d5a4198671d6439bce28543e6bb2fab7e4074c616767d47fcd38d6d3e872f565"
+    },
+    {
+      "resortID": "OKW",
+      "year": 2013,
+      "perPoint": "5.3447",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2012/2012_OKW%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "0de206b0ab5df49b53efeb663db38942edb3f734e357a16f91a8915bec7b9618"
+    },
+    {
+      "resortID": "SSR",
+      "year": 2013,
+      "perPoint": "4.8129",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2012/2012_SSR%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "36d8f51afe2cfda5d36868aa6cfe04931309c491366de40f470b1946e5d5168f"
+    },
+    {
+      "resortID": "VB",
+      "year": 2013,
+      "perPoint": "7.4076",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2012/2012_VERO%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "e9feb2c141f890ee03bbf06315ad1e986fc4e66285843f18ba324d2c88fb7f52"
+    },
+    {
+      "resortID": "VB",
+      "year": 2013,
+      "perPoint": "5.7984",
+      "subsidized": true,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2012/2012_VERO%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "e9feb2c141f890ee03bbf06315ad1e986fc4e66285843f18ba324d2c88fb7f52"
+    },
+    {
+      "resortID": "VGC",
+      "year": 2013,
+      "perPoint": "4.5752",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2012/2012_GCAL%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "9b640a5d8dbda4ed4f9f058d055524f95e07c3dca2f0fc8b89c29e294e0a29bf"
+    },
+    {
+      "resortID": "AKV",
+      "year": 2014,
+      "perPoint": "5.9748",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2013/2013_AKV%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "45d2d0143ffd328321ff2413811226746caabfcc8cd3def7118007be30ddaa01"
+    },
+    {
+      "resortID": "AUL",
+      "year": 2014,
+      "perPoint": "6.4378",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2013/2013_AULV%20Final.pdf",
+      "sourcePage": 14,
+      "sourceSHA256": "296b794779e8aec6a6f95fd785763519f8f71ebf57573ed85b00e2d87f3d230e"
+    },
+    {
+      "resortID": "AUL",
+      "year": 2014,
+      "perPoint": "4.8380",
+      "subsidized": true,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2013/2013_AULV%20Final.pdf",
+      "sourcePage": 14,
+      "sourceSHA256": "296b794779e8aec6a6f95fd785763519f8f71ebf57573ed85b00e2d87f3d230e"
+    },
+    {
+      "resortID": "BCV",
+      "year": 2014,
+      "perPoint": "5.7904",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2013/2013_BCV%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "d6a650484083896e53c604cff2860a82e1d3226bf10f8c467b56b970282947b6"
+    },
+    {
+      "resortID": "BLT",
+      "year": 2014,
+      "perPoint": "4.7846",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2013/2013_BLT%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "b163012b72974cd129e69e13c7e35bc2312ecc8e4db2cedd47026e254b07a31c"
+    },
+    {
+      "resortID": "BRV",
+      "year": 2014,
+      "perPoint": "5.9265",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2013/2013_VWL%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "88e918bdd4cd6579fbaef99f4cb41bd06f78542b98f83529c49392aceace592a"
+    },
+    {
+      "resortID": "BWV",
+      "year": 2014,
+      "perPoint": "6.0067",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2013/2013_BWV%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "ba91df3a739604f4237e27230fcae3273803c581e5033cbd1f8e17a58865fbbe"
+    },
+    {
+      "resortID": "HHI",
+      "year": 2014,
+      "perPoint": "6.2837",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2013/2013_HHI%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "a78aee626ec90c4c1c184bd9bf0f224d9bdae8e6d6fc5532a35ff7e76cfa2354"
+    },
+    {
+      "resortID": "OKW",
+      "year": 2014,
+      "perPoint": "5.5411",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2013/2013_OKW%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "518c0335a9e8d15e9aac3c4604c7ab4b7ef92dcb6beee2862742c4d0b9b3b6df"
+    },
+    {
+      "resortID": "SSR",
+      "year": 2014,
+      "perPoint": "4.9148",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2013/2013_SSR%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "37dbb41206e947aece1ac8e638c7a55064798a6708cbd3cefc8c4771730ac148"
+    },
+    {
+      "resortID": "VGF",
+      "year": 2014,
+      "perPoint": "5.4143",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2013/2013_VGF%20Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "5d95a5d2f66051c288ecef96dbbeacec8356c2913237d5e1d3fa94a5eaf008d2"
+    },
+    {
+      "resortID": "AKV",
+      "year": 2015,
+      "perPoint": "6.2989",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2014/2014-AKV-final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "2b413a807741b47e4b37a142cd67e152054e86f60de5473a19ac1f3ff7fcd30c"
+    },
+    {
+      "resortID": "AUL",
+      "year": 2015,
+      "perPoint": "6.5124",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2014/2014-Aulani-domestic-final.pdf",
+      "sourcePage": 14,
+      "sourceSHA256": "4cee115e6dbffa5072ae3f95c14d798e9966ea5be256e29e25605783058fcce1"
+    },
+    {
+      "resortID": "AUL",
+      "year": 2015,
+      "perPoint": "4.8940",
+      "subsidized": true,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2014/2014-Aulani-domestic-final.pdf",
+      "sourcePage": 14,
+      "sourceSHA256": "4cee115e6dbffa5072ae3f95c14d798e9966ea5be256e29e25605783058fcce1"
+    },
+    {
+      "resortID": "BCV",
+      "year": 2015,
+      "perPoint": "5.9748",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2014/2014-BCV-final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "eec85426f05087a7036a388670365e5855aeb668c30fb6540806b78afd82ebaf"
+    },
+    {
+      "resortID": "BLT",
+      "year": 2015,
+      "perPoint": "5.0504",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2014/2014-BLT-final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "3d5212fcdb5ec3a82ed8d3f0221a115e39e94bc8be2dbfdbb665a5134d39d211"
+    },
+    {
+      "resortID": "BRV",
+      "year": 2015,
+      "perPoint": "6.0251",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2014/2014-VWL-final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "12cd39d6bb75b6994713fb2e28fa538bf369dc1abc04b44e2d108cd9ebee3f7a"
+    },
+    {
+      "resortID": "BWV",
+      "year": 2015,
+      "perPoint": "6.0735",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2014/2014-BWALK-final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "842b8b75174eb8c22d132f48f5b0f0fac4ec356d6334bb41641c688623ed2c2e"
+    },
+    {
+      "resortID": "HHI",
+      "year": 2015,
+      "perPoint": "6.5190",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2014/2014-HHI-final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "94bd043da20389ecad444bb3dfa18e3f2d188c413f4d081109b14d8e14b288dc"
+    },
+    {
+      "resortID": "OKW",
+      "year": 2015,
+      "perPoint": "5.8370",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2014/2014-OKW-final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "a6fe6fcf1bd7e6898b5d39c3e7b8b3b1ac77b7c1968f6060e4edbc17ffe7eb4a"
+    },
+    {
+      "resortID": "PVB",
+      "year": 2015,
+      "perPoint": "6.0242",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc_v0500/prospects/corecatalog/uk/Standard-Information-form-for-timeshare-contracts-02-09-2015.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "7a2bf84e87d5df727b1075170ab7a04f3edc7bea2e36b2d0bd854e1556e385dc"
+    },
+    {
+      "resortID": "SSR",
+      "year": 2015,
+      "perPoint": "5.1749",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2014/2014-SSR-final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "5cf27668e3c6d116465b323affc4770af6d88e2b5b315e4d38b04aca7a39b29c"
+    },
+    {
+      "resortID": "VB",
+      "year": 2015,
+      "perPoint": "8.0614",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc_v0500/prospects/corecatalog/uk/Standard-Information-form-for-timeshare-contracts-02-09-2015.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "7a2bf84e87d5df727b1075170ab7a04f3edc7bea2e36b2d0bd854e1556e385dc"
+    },
+    {
+      "resortID": "VB",
+      "year": 2015,
+      "perPoint": "6.3078",
+      "subsidized": true,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc_v0500/prospects/corecatalog/uk/Standard-Information-form-for-timeshare-contracts-02-09-2015.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "7a2bf84e87d5df727b1075170ab7a04f3edc7bea2e36b2d0bd854e1556e385dc"
+    },
+    {
+      "resortID": "VGC",
+      "year": 2015,
+      "perPoint": "5.1483",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc_v0500/prospects/corecatalog/uk/Standard-Information-form-for-timeshare-contracts-02-09-2015.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "7a2bf84e87d5df727b1075170ab7a04f3edc7bea2e36b2d0bd854e1556e385dc"
+    },
+    {
+      "resortID": "VGF",
+      "year": 2015,
+      "perPoint": "5.5216",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2014/2014-Grand-Floridian-Final.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "e56b5ce22cf40d1606d4604889ad7e4c23e5f739c069f101272d565609f71dcf"
+    },
+    {
+      "resortID": "AKV",
+      "year": 2016,
+      "perPoint": "6.4152",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2015/2015CAN_AKVFinal.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "9859e713af7dcd8d450937ee9ecd2aa096ee7aea1e524e705a32c081aea3fbfb"
+    },
+    {
+      "resortID": "BCV",
+      "year": 2016,
+      "perPoint": "6.1277",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2015/2015CAN_BCVFinal.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "01b90a0aaf21fc057896787481e382b97f584e206ba7a42481c842591b9112e4"
+    },
+    {
+      "resortID": "BLT",
+      "year": 2016,
+      "perPoint": "5.2830",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2015/2015CAN_BLTFinal.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "cbe4e62c70ab633002830cf166491399c6027b19a1fdea7db9a953cd0a40db67"
+    },
+    {
+      "resortID": "BRV",
+      "year": 2016,
+      "perPoint": "6.2152",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2015/2015CAN_VWLFinal.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "e5779b9399f5509df1c75ef35b17948e43def2a01af5c693af774862caa2d156"
+    },
+    {
+      "resortID": "BWV",
+      "year": 2016,
+      "perPoint": "6.1753",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2015/2015CAN_BWALKFinal.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "b69d546d7f55056709975927f73a7bdf9b578e1632403bb554d553d0e1b217d0"
+    },
+    {
+      "resortID": "HHI",
+      "year": 2016,
+      "perPoint": "6.8153",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2015/2015CAN_HHIFinal.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "86248624c5a394602dc7d6328c45cff8e4f80d1495a5cea4ad16df30294079cd"
+    },
+    {
+      "resortID": "OKW",
+      "year": 2016,
+      "perPoint": "6.0107",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2015/2015CAN_OKWFinal.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "6734cd24d38642d8d41bf3b0e0a71534b87ab43e6e89352e9e4badacca2ee1d0"
+    },
+    {
+      "resortID": "PVB",
+      "year": 2016,
+      "perPoint": "6.0937",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2015/2015CAN_POLYVFinal.pdf",
+      "sourcePage": 8,
+      "sourceSHA256": "24cf153d5ded81f5e8379b82751775560756496b5b4db1da2142d9f74db7a1db"
+    },
+    {
+      "resortID": "SSR",
+      "year": 2016,
+      "perPoint": "5.4391",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2015/2015CAN_SSRFinal.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "750759d4e37a67ba24e1dafcb6e22beab9eb71bbaf0eee5021b2c0cb17ba7579"
+    },
+    {
+      "resortID": "VB",
+      "year": 2016,
+      "perPoint": "8.0846",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2015/2015CAN_VEROFinal.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "1ea79680f8f9a923f92d5364d2bafe42330eccc289b08317c55b4676f261a413"
+    },
+    {
+      "resortID": "VB",
+      "year": 2016,
+      "perPoint": "6.3481",
+      "subsidized": true,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2015/2015CAN_VEROFinal.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "1ea79680f8f9a923f92d5364d2bafe42330eccc289b08317c55b4676f261a413"
+    },
+    {
+      "resortID": "VGC",
+      "year": 2016,
+      "perPoint": "5.3730",
+      "subsidized": false,
+      "status": "estimated",
+      "sourceURL": "https://cdn2.parksmedia.wdprapps.disney.com/media/dvc/languagespecific/eng/member/condominium-association-notices/2015/2015CAN_GCALFinal.pdf",
+      "sourcePage": 9,
+      "sourceSHA256": "e216248867b2022d18d6b28a29bbc003e5b7544248c4aebc3ff214d7eda700e2"
+    },
     {
       "resortID": "AKV",
       "year": 2017,
