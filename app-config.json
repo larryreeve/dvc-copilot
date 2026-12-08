@@ -1,10 +1,11 @@
 {
   "schemaVersion": 2,
-  "dataVersion": 7,
+  "dataVersion": 8,
   "featureFlags": {
     "resortRoomViewerEnabled": true,
     "roomImagesEnabled": false,
-    "ownershipEnabled": true
+    "ownershipEnabled": true,
+    "contractImportEnabled": false
   },
   "upgradePolicy": {
     "schemaVersion": 2,
