@@ -1,14 +1,22 @@
 # DVC Copilot Privacy Policy
 
-Effective November 25, 2026
+Effective December 13, 2026
 
 DVC Copilot is an independently developed planning app. You can use it without creating an account. It includes no advertising, tracking, or third-party analytics SDKs.
 
 ## Information stored on your device
 
-Your saved stays, notes, search details, and any entered contract, manual point-balance, dues, or ownership-reminder information are stored on your device. These details are not automatically sent to the developer.
+DVC Copilot stores your saved stays, notes, search details and reminder settings on your device. Ownership tools can also save your use-year month, resort selections, annual point amounts, dues rate choices and add-on estimates. My dues and Buying more points reuse the same resort entries. You can edit or remove them in either tool.
+
+You do not need to provide Disney credentials, membership numbers or contract documents. The app does not sign in to Disney or retrieve your account balances. Your personal planning entries are not automatically sent to the developer.
 
 Your device’s backup settings may include this information. Deleting the app removes its local data. Copies in device backups or files you exported may remain until you delete them separately.
+
+## Home Screen widgets and notifications
+
+The app shares information with its widgets through storage on your device. This includes stay identifiers, resort names, arrival dates, planning milestones, reminder labels, deadlines and alert times. If you add a widget, anyone who can see your Home Screen may see those details. Removing a widget leaves your saved stays and reminders in the app.
+
+Reminders use local notifications. You can change or remove reminders in the app and control notification permissions and previews in device Settings. Turning off notifications does not delete your saved information.
 
 ## Optional feedback
 
@@ -20,7 +28,9 @@ Formspree processes submissions under its [privacy policy](https://formspree.io/
 
 ## Connections to other services
 
-The app downloads public point-chart information from Disney and checks a public file on GitHub for app-update requirements. These requests do not include your saved stays, notes, search details, or contract information.
+DVC Copilot checks GitHub for configuration and updates to planning information, including point schedules, room details and published dues rates. The app can also request room images, Disney documents and other public resources from their hosts. The requested address may identify the resort, room or year you are viewing. These requests do not include your saved stays, notes, personal point amounts or reminder settings.
+
+If you open a booking link, Disney handles sign-in on its website. DVC Copilot does not receive your Disney password.
 
 These services receive ordinary connection information, such as your IP address and request headers. Their handling of that information is governed by their own privacy policies.
 
@@ -50,12 +60,8 @@ You can request deletion through **About DVC Copilot → Send feedback**. Includ
 
 For privacy questions or deletion requests, use **About DVC Copilot → Send feedback**.
 
-You can also use the [DVC Copilot support page](https://github.com/larryreeve/dvc-copilot/blob/main/support.md). GitHub issues are public; do not post personal or sensitive information there.
+You can also use the [DVC Copilot support page](https://github.com/larryreeve/dvc-copilot/blob/main/support.md). GitHub issues are public. Do not post personal or sensitive information there.
 
 ## Policy changes
 
 This policy may be updated when the app’s features or data practices change. The effective date above identifies the latest revision.
-
-## Ownership document import
-
-Screenshots, images, and text-based PDFs selected for ownership import are read and parsed on your device using Apple frameworks. DVC Copilot does not upload the selected file or its extracted text, send it to an AI service, or include it in diagnostics. Only the ownership fields you approve, along with optional source dates and import dates, are saved. The app does not retain the original document or extracted text after the import screen closes. Your original remains in Photos or Files and may already be stored in iCloud according to your settings. Approved records are local app data and may be included in device backups according to your backup settings.
