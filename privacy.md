@@ -28,6 +28,8 @@ The feedback form does not ask for your name or email address. Saved stays, note
 
 DVC Copilot checks remote servers for configuration and updates to planning information, including point schedules, room details and published dues rates. The app can also request room images, Disney documents and other public resources from their hosts. The requested address may identify the resort, room or year you are viewing. These requests do not include your saved stays, notes, personal point amounts or reminder settings.
 
+When room tours are enabled, the app requests video thumbnails from YouTube. YouTube receives your IP address and the video ID. Tapping a tour loads the embedded YouTube player, which receives the app identifier and may process playback activity. You can also open the video in YouTube. See [Google’s privacy policy](https://policies.google.com/privacy).
+
 If you open a booking link, Disney handles sign-in on its website. DVC Copilot does not receive your Disney password.
 
 These services receive ordinary connection information, such as your IP address and request headers. Their handling of that information is governed by their own privacy policies.
