@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 6,
-  "updatedAt": "2026-12-18",
+  "dataVersion": 7,
+  "updatedAt": "2026-12-19",
   "rooms": [
     {
       "resortID": "AKV",
@@ -4703,5 +4703,356 @@
       ],
       "artworkURLs": []
     }
-  ]
+  ],
+  "transportation": {
+    "AKV": {
+      "routes": [
+        {
+          "destination": "Magic Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "EPCOT",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Hollywood Studios",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Animal Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Disney Springs",
+          "mode": "Bus"
+        }
+      ],
+      "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
+    },
+    "BCV": {
+      "routes": [
+        {
+          "destination": "Magic Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "EPCOT",
+          "mode": "Walk or boat"
+        },
+        {
+          "destination": "Hollywood Studios",
+          "mode": "Walk or boat"
+        },
+        {
+          "destination": "Animal Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Disney Springs",
+          "mode": "Bus"
+        }
+      ],
+      "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
+    },
+    "BLT": {
+      "routes": [
+        {
+          "destination": "Magic Kingdom",
+          "mode": "Walk or monorail"
+        },
+        {
+          "destination": "EPCOT",
+          "mode": "Monorail via TTC"
+        },
+        {
+          "destination": "Hollywood Studios",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Animal Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Disney Springs",
+          "mode": "Bus"
+        }
+      ],
+      "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
+    },
+    "BRV": {
+      "routes": [
+        {
+          "destination": "Magic Kingdom",
+          "mode": "Boat from the marina"
+        },
+        {
+          "destination": "EPCOT",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Hollywood Studios",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Animal Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Disney Springs",
+          "mode": "Bus"
+        }
+      ],
+      "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
+    },
+    "BWV": {
+      "routes": [
+        {
+          "destination": "Magic Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "EPCOT",
+          "mode": "Walk or boat"
+        },
+        {
+          "destination": "Hollywood Studios",
+          "mode": "Walk or boat"
+        },
+        {
+          "destination": "Animal Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Disney Springs",
+          "mode": "Bus"
+        }
+      ],
+      "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
+    },
+    "CCV": {
+      "routes": [
+        {
+          "destination": "Magic Kingdom",
+          "mode": "Boat from the marina"
+        },
+        {
+          "destination": "EPCOT",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Hollywood Studios",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Animal Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Disney Springs",
+          "mode": "Bus"
+        }
+      ],
+      "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
+    },
+    "CFW": {
+      "routes": [
+        {
+          "destination": "Magic Kingdom",
+          "mode": "Boat from the marina"
+        },
+        {
+          "destination": "EPCOT",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Hollywood Studios",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Animal Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Disney Springs",
+          "mode": "Bus"
+        }
+      ],
+      "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
+    },
+    "OKW": {
+      "routes": [
+        {
+          "destination": "Magic Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "EPCOT",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Hollywood Studios",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Animal Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Disney Springs",
+          "mode": "Boat or bus"
+        }
+      ],
+      "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
+    },
+    "PVB": {
+      "routes": [
+        {
+          "destination": "Magic Kingdom",
+          "mode": "Monorail or boat"
+        },
+        {
+          "destination": "EPCOT",
+          "mode": "Monorail via TTC"
+        },
+        {
+          "destination": "Hollywood Studios",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Animal Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Disney Springs",
+          "mode": "Bus"
+        }
+      ],
+      "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
+    },
+    "RIV": {
+      "routes": [
+        {
+          "destination": "Magic Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "EPCOT",
+          "mode": "Skyliner"
+        },
+        {
+          "destination": "Hollywood Studios",
+          "mode": "Skyliner via Caribbean Beach"
+        },
+        {
+          "destination": "Animal Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Disney Springs",
+          "mode": "Bus"
+        }
+      ],
+      "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
+    },
+    "SSR": {
+      "routes": [
+        {
+          "destination": "Magic Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "EPCOT",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Hollywood Studios",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Animal Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Disney Springs",
+          "mode": "Boat or bus"
+        }
+      ],
+      "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
+    },
+    "VGF": {
+      "routes": [
+        {
+          "destination": "Magic Kingdom",
+          "mode": "Monorail or boat"
+        },
+        {
+          "destination": "EPCOT",
+          "mode": "Monorail via TTC"
+        },
+        {
+          "destination": "Hollywood Studios",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Animal Kingdom",
+          "mode": "Bus"
+        },
+        {
+          "destination": "Disney Springs",
+          "mode": "Bus"
+        }
+      ],
+      "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
+    },
+    "VGC": {
+      "routes": [
+        {
+          "destination": "Disneyland Park",
+          "mode": "Walk via Downtown Disney"
+        },
+        {
+          "destination": "California Adventure",
+          "mode": "Walk to hotel entrance"
+        }
+      ],
+      "source": "https://disneyland.disney.go.com/hotels/grand-californian-hotel/services-amenities/"
+    },
+    "VDH": {
+      "routes": [
+        {
+          "destination": "Both theme parks",
+          "mode": "Walk via Downtown Disney"
+        }
+      ],
+      "source": "https://disneyland.disney.go.com/hotels-overview/"
+    },
+    "AUL": {
+      "routes": [
+        {
+          "destination": "Honolulu airport",
+          "mode": "Reserve a paid shuttle or rent a car"
+        }
+      ],
+      "source": "https://www.disneyaulani.com/about-aulani/parking-transportation/"
+    },
+    "HHI": {
+      "routes": [
+        {
+          "destination": "Disney’s Beach House",
+          "mode": "Shuttle or bike path"
+        }
+      ],
+      "source": "https://hiltonhead.disney.go.com/recreation/disney-beach-house/"
+    },
+    "VB": {
+      "routes": [
+        {
+          "destination": "Melbourne or Orlando airport",
+          "mode": "Rental car"
+        }
+      ],
+      "source": "https://verobeach.disney.go.com/amenities/transportation-parking/"
+    }
+  }
 }
