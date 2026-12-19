@@ -18,4 +18,4 @@ DVC Copilot and its data, calculations, estimates, and suggestions are provided 
 
 ## Planning scope
 
-Search results compare point costs. They do not confirm whether your contracts or points qualify for a booking. Contract management and reminders are not part of this version.
+Search results compare point costs. They do not confirm whether your contracts or points qualify for a booking. Allow notifications to receive saved stay alerts and reminders for banking deadlines and point expiration. DVC Copilot cannot make reservations, bank points or borrow points for you.
