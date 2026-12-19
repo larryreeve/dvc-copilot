@@ -6,7 +6,7 @@ DVC Copilot is an independently developed planning app. You can use it without c
 
 ## Information stored on your device
 
-DVC Copilot stores your saved stays, notes, search details and reminder settings on your device. Ownership tools within the app can also save your use-year month, resort selections, annual point amounts, dues rate choices and add-on estimates. My dues and Buying more points reuse the same resort entries. You can edit or remove them in either tool.
+DVC Copilot stores your saved stays, notes, search details and reminder settings on your device. Ownership tools within the app can also save your use-year month, resort selections, annual point amounts, dues rate choices and add-on estimates. My dues and the Add-on dues calculator reuse the same resort entries. You can edit or remove them in either tool.
 
 You do not need to provide Disney credentials, membership numbers or contract documents. The app does not sign in to Disney or retrieve your account balances. Your personal planning entries are not automatically sent to the developer.
 
