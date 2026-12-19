@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 5,
-  "updatedAt": "2026-12-02",
+  "dataVersion": 6,
+  "updatedAt": "2026-12-18",
   "rooms": [
     {
       "resortID": "AKV",
@@ -33,7 +33,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "zrcScTVwh-0",
+          "title": "Jambo House tour",
+          "channel": "Disneyworld Vacationer",
+          "durationSeconds": 347,
+          "publishedOn": "2026-08-05"
+        },
+        {
+          "videoID": "07mwn10Dd-M",
+          "title": "Kidani Village walkthrough",
+          "channel": "Magical Adventures Inc.",
+          "durationSeconds": 139,
+          "publishedOn": "2026-05-23"
+        }
+      ]
     },
     {
       "resortID": "AKV",
@@ -60,7 +76,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "zrcScTVwh-0",
+          "title": "Updated Deluxe Studio tour",
+          "channel": "Disneyworld Vacationer",
+          "durationSeconds": 347,
+          "publishedOn": "2026-08-05"
+        },
+        {
+          "videoID": "BXRba42QMDQ",
+          "title": "Updated Deluxe Studio walkthrough",
+          "channel": "Disneyworld Vacationer",
+          "durationSeconds": 468,
+          "publishedOn": "2026-09-06"
+        }
+      ]
     },
     {
       "resortID": "AKV",
@@ -87,7 +119,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "07mwn10Dd-M",
+          "title": "Updated Deluxe Studio tour",
+          "channel": "Magical Adventures Inc.",
+          "durationSeconds": 139,
+          "publishedOn": "2026-05-23"
+        },
+        {
+          "videoID": "gcNgd5rFOTQ",
+          "title": "Updated Deluxe Studio walkthrough",
+          "channel": "DVCRENTAL",
+          "durationSeconds": 313,
+          "publishedOn": "2026-08-24"
+        }
+      ]
     },
     {
       "resortID": "AKV",
@@ -114,7 +162,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "BzFZxy0Jo0Y",
+          "title": "Jambo House tour",
+          "channel": "Magic with Mollie",
+          "durationSeconds": 52,
+          "publishedOn": "2026-08-26"
+        },
+        {
+          "videoID": "NsU_r4Uks5Y",
+          "title": "Kidani Village walkthrough",
+          "channel": "Disney Travel Professionals",
+          "durationSeconds": 103,
+          "publishedOn": "2026-09-29"
+        }
+      ]
     },
     {
       "resortID": "AKV",
@@ -136,7 +200,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "BzFZxy0Jo0Y",
+          "title": "One-Bedroom Villa tour",
+          "channel": "Magic with Mollie",
+          "durationSeconds": 52,
+          "publishedOn": "2026-08-26"
+        },
+        {
+          "videoID": "JCrEgz9H8CY",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "linmagination",
+          "durationSeconds": 533,
+          "publishedOn": "2025-01-16"
+        }
+      ]
     },
     {
       "resortID": "AKV",
@@ -158,7 +238,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "NsU_r4Uks5Y",
+          "title": "One-Bedroom Villa tour",
+          "channel": "Disney Travel Professionals",
+          "durationSeconds": 103,
+          "publishedOn": "2026-09-29"
+        },
+        {
+          "videoID": "YgiHJyoP0xI",
+          "title": "Updated One-Bedroom Villa walkthrough",
+          "channel": "Justin - Magical Dream Journeys",
+          "durationSeconds": 123,
+          "publishedOn": "2026-02-02"
+        }
+      ]
     },
     {
       "resortID": "AKV",
@@ -185,7 +281,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "wE6S_tBlv5s",
+          "title": "Jambo House tour",
+          "channel": "Disneyworld Vacationer",
+          "durationSeconds": 144,
+          "publishedOn": "2026-09-14"
+        },
+        {
+          "videoID": "D9dc6QyjGi0",
+          "title": "Kidani Village walkthrough",
+          "channel": "Stacey Alyson",
+          "durationSeconds": 93,
+          "publishedOn": "2026-09-12"
+        }
+      ]
     },
     {
       "resortID": "AKV",
@@ -207,7 +319,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "wE6S_tBlv5s",
+          "title": "Updated Grand Villa tour",
+          "channel": "Disneyworld Vacationer",
+          "durationSeconds": 144,
+          "publishedOn": "2026-09-14"
+        },
+        {
+          "videoID": "CPjDQv562I0",
+          "title": "Grand Villa walkthrough",
+          "channel": "Married to A Disney Addict",
+          "durationSeconds": 296,
+          "publishedOn": "2025-03-09"
+        }
+      ]
     },
     {
       "resortID": "AKV",
@@ -229,7 +357,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "D9dc6QyjGi0",
+          "title": "Grand Villa tour",
+          "channel": "Stacey Alyson",
+          "durationSeconds": 93,
+          "publishedOn": "2026-09-12"
+        },
+        {
+          "videoID": "ozvx0EaUm1E",
+          "title": "Grand Villa walkthrough",
+          "channel": "Disney Travel Professionals",
+          "durationSeconds": 151,
+          "publishedOn": "2026-09-29"
+        }
+      ]
     },
     {
       "resortID": "AKV",
@@ -261,7 +405,23 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "IjwYayObyBM",
+          "title": "Jambo House lock-off tour",
+          "channel": "abel2088",
+          "durationSeconds": 204,
+          "publishedOn": "2026-04-22"
+        },
+        {
+          "videoID": "nx24YKPtZ9M",
+          "title": "Kidani Village walkthrough",
+          "channel": "Pixie Dust Vacation Sisters and Farris Family’s Day Off",
+          "durationSeconds": 261,
+          "publishedOn": "2026-11-15"
+        }
+      ]
     },
     {
       "resortID": "AKV",
@@ -288,7 +448,23 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "IjwYayObyBM",
+          "title": "Two-Bedroom Villa lock-off tour",
+          "channel": "abel2088",
+          "durationSeconds": 204,
+          "publishedOn": "2026-04-22"
+        },
+        {
+          "videoID": "m6gCszUDzqM",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "Tink's Magical Vacations",
+          "durationSeconds": 108,
+          "publishedOn": "2025-10-22"
+        }
+      ]
     },
     {
       "resortID": "AKV",
@@ -310,7 +486,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "nx24YKPtZ9M",
+          "title": "Updated Two-Bedroom Villa tour",
+          "channel": "Pixie Dust Vacation Sisters and Farris Family’s Day Off",
+          "durationSeconds": 261,
+          "publishedOn": "2026-11-15"
+        },
+        {
+          "videoID": "0SIfUG5wqjo",
+          "title": "Updated Two-Bedroom Villa walkthrough",
+          "channel": "Many Adventures",
+          "durationSeconds": 175,
+          "publishedOn": "2026-04-14"
+        }
+      ]
     },
     {
       "resortID": "AUL",
@@ -337,7 +529,23 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "X6tGwt8mxrg",
+          "title": "Deluxe Studio tour",
+          "channel": "Becky Ginther",
+          "durationSeconds": 114,
+          "publishedOn": "2026-11-07"
+        },
+        {
+          "videoID": "sk0OXXfXkAE",
+          "title": "Deluxe Studio walkthrough",
+          "channel": "Our Z Roll",
+          "durationSeconds": 334,
+          "publishedOn": "2026-08-21"
+        }
+      ]
     },
     {
       "resortID": "AUL",
@@ -364,7 +572,15 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "HyS0a6agCWw",
+          "title": "Hotel Room tour",
+          "channel": "Small World Vacations",
+          "durationSeconds": 82
+        }
+      ]
     },
     {
       "resortID": "AUL",
@@ -386,7 +602,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "uhpq4eNbktM",
+          "title": "One-Bedroom Villa tour",
+          "channel": "LnE Travels",
+          "durationSeconds": 81,
+          "publishedOn": "2026-10-21"
+        },
+        {
+          "videoID": "Cq0eTIc9ipo",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "Wanderlust Travel Specialists",
+          "durationSeconds": 149,
+          "publishedOn": "2026-03-18"
+        }
+      ]
     },
     {
       "resortID": "AUL",
@@ -408,7 +640,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "1ebzTm1sjdI",
+          "title": "Grand Villa tour",
+          "channel": "Sandra - Travel Agent",
+          "durationSeconds": 92,
+          "publishedOn": "2026-04-26"
+        },
+        {
+          "videoID": "BewtTRZNruY",
+          "title": "Grand Villa walkthrough",
+          "channel": "AdventureBoundTravelCo",
+          "durationSeconds": 90,
+          "publishedOn": "2026-06-25"
+        }
+      ]
     },
     {
       "resortID": "AUL",
@@ -430,7 +678,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "a9y4Wj4FNnk",
+          "title": "Two-Bedroom Villa tour",
+          "channel": "RylJake",
+          "durationSeconds": 167,
+          "publishedOn": "2026-04-15"
+        },
+        {
+          "videoID": "pC0i1doIXqo",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "KMV Travel",
+          "durationSeconds": 300,
+          "publishedOn": "2026-03-11"
+        }
+      ]
     },
     {
       "resortID": "BCV",
@@ -457,7 +721,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "9c9lCXiZr4k",
+          "title": "Deluxe Studio tour",
+          "channel": "Becky Ginther",
+          "durationSeconds": 128,
+          "publishedOn": "2026-02-23"
+        },
+        {
+          "videoID": "WwESqhBAiLg",
+          "title": "Deluxe Studio walkthrough",
+          "channel": "Papa Best Nick ",
+          "durationSeconds": 53,
+          "publishedOn": "2026-01-06"
+        }
+      ]
     },
     {
       "resortID": "BCV",
@@ -479,7 +759,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "ec8_N9Itdro",
+          "title": "One-Bedroom Villa tour",
+          "channel": "Liv Gallie",
+          "durationSeconds": 120,
+          "publishedOn": "2026-09-16"
+        },
+        {
+          "videoID": "LQwJGlzOX2E",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "TheMagicForLess",
+          "durationSeconds": 187,
+          "publishedOn": "2026-09-24"
+        }
+      ]
     },
     {
       "resortID": "BCV",
@@ -501,7 +797,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "JJI_GNd4oxU",
+          "title": "Two-Bedroom Villa tour",
+          "channel": "Magic, Memories, Mayhem with Jessica Ma'ilo",
+          "durationSeconds": 102,
+          "publishedOn": "2026-07-18"
+        },
+        {
+          "videoID": "ERya-CAUhz4",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "Pixie Point Gals ",
+          "durationSeconds": 277,
+          "publishedOn": "2026-08-14"
+        }
+      ]
     },
     {
       "resortID": "BLT",
@@ -528,7 +840,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "-kZRQjMQmms",
+          "title": "Deluxe Studio tour",
+          "channel": "TheMagicForLess",
+          "durationSeconds": 142,
+          "publishedOn": "2026-12-16"
+        },
+        {
+          "videoID": "Qq2VKcwCioY",
+          "title": "Deluxe Studio walkthrough",
+          "channel": "Magic from Main Street",
+          "durationSeconds": 187,
+          "publishedOn": "2026-09-14"
+        }
+      ]
     },
     {
       "resortID": "BLT",
@@ -550,7 +878,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "pQ4ytX34ntM",
+          "title": "One-Bedroom Villa tour",
+          "channel": "Disney with Luke and Andrew",
+          "durationSeconds": 285,
+          "publishedOn": "2026-08-03"
+        },
+        {
+          "videoID": "l047VW_R8-M",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "JoyYourTravelExpert",
+          "durationSeconds": 163,
+          "publishedOn": "2026-08-26"
+        }
+      ]
     },
     {
       "resortID": "BLT",
@@ -572,7 +916,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "9IbA9kBHZnA",
+          "title": "Grand Villa tour",
+          "channel": "Disney Travel Professionals",
+          "durationSeconds": 160,
+          "publishedOn": "2025-12-17"
+        },
+        {
+          "videoID": "2UN2q_3fhqY",
+          "title": "Updated Grand Villa walkthrough",
+          "channel": "Disneyworld Vacationer",
+          "durationSeconds": 335,
+          "publishedOn": "2025-01-05"
+        }
+      ]
     },
     {
       "resortID": "BLT",
@@ -594,7 +954,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "bE6fZ43r-8s",
+          "title": "Updated Two-Bedroom Villa tour",
+          "channel": "Sami & Nolan Travels",
+          "durationSeconds": 88,
+          "publishedOn": "2025-02-27"
+        },
+        {
+          "videoID": "LoY6sVdjQzY",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "Jamie Thomas",
+          "durationSeconds": 401,
+          "publishedOn": "2026-05-10"
+        }
+      ]
     },
     {
       "resortID": "BRV",
@@ -621,7 +997,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "CBKme6utqns",
+          "title": "Deluxe Studio tour",
+          "channel": "Magic from Main Street",
+          "durationSeconds": 239,
+          "publishedOn": "2026-09-15"
+        },
+        {
+          "videoID": "l7Kg_lVSI4s",
+          "title": "Updated Deluxe Studio walkthrough",
+          "channel": "Around the World with Erin",
+          "durationSeconds": 493,
+          "publishedOn": "2026-05-27"
+        }
+      ]
     },
     {
       "resortID": "BRV",
@@ -643,7 +1035,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "RWeQxP-GWbc",
+          "title": "One-Bedroom Villa tour",
+          "channel": "DVC By Resale",
+          "durationSeconds": 283,
+          "publishedOn": "2026-08-21"
+        },
+        {
+          "videoID": "4oUkhH6TbTk",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "Theme Park Vistas",
+          "durationSeconds": 248,
+          "publishedOn": "2026-01-03"
+        }
+      ]
     },
     {
       "resortID": "BRV",
@@ -665,7 +1073,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "qqChKy9pDeo",
+          "title": "Two-Bedroom Villa tour",
+          "channel": "LenaOnTheGo",
+          "durationSeconds": 434,
+          "publishedOn": "2026-11-06"
+        },
+        {
+          "videoID": "cCiAcpDfg0A",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "Happily Everywhere",
+          "durationSeconds": 385,
+          "publishedOn": "2026-02-07"
+        }
+      ]
     },
     {
       "resortID": "BWV",
@@ -692,7 +1116,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "KmdEANRSF48",
+          "title": "Deluxe Studio tour",
+          "channel": "Magical Adventures Inc.",
+          "durationSeconds": 52,
+          "publishedOn": "2026-08-09"
+        },
+        {
+          "videoID": "scO6stslnJM",
+          "title": "Deluxe Studio walkthrough",
+          "channel": "Mouse Ears and Monorails",
+          "durationSeconds": 87,
+          "publishedOn": "2026-03-28"
+        }
+      ]
     },
     {
       "resortID": "BWV",
@@ -719,7 +1159,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "wYR1kJRkbIY",
+          "title": "One-Bedroom Villa tour",
+          "channel": "The Happily Ever Taylor Fam",
+          "durationSeconds": 280,
+          "publishedOn": "2026-09-20"
+        },
+        {
+          "videoID": "5FnTbzDQyoM",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "SN",
+          "durationSeconds": 234,
+          "publishedOn": "2026-11-28"
+        }
+      ]
     },
     {
       "resortID": "BWV",
@@ -741,7 +1197,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "3zfRL20NtQw",
+          "title": "Grand Villa tour",
+          "channel": "Disney Travel Professionals",
+          "durationSeconds": 120,
+          "publishedOn": "2025-09-10"
+        },
+        {
+          "videoID": "sc8cjXAj714",
+          "title": "Grand Villa walkthrough",
+          "channel": "DVC Fan",
+          "durationSeconds": 60,
+          "publishedOn": "2024-05-14"
+        }
+      ]
     },
     {
       "resortID": "BWV",
@@ -778,7 +1250,23 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "yzMwtmppP9c",
+          "title": "Two-Bedroom Villa lock-off tour",
+          "channel": "Dreaming through DisneyMagic",
+          "durationSeconds": 131,
+          "publishedOn": "2026-08-22"
+        },
+        {
+          "videoID": "asPItuJC8pY",
+          "title": "Updated Two-Bedroom Villa lock-off tour",
+          "channel": "The Theme Park Family",
+          "durationSeconds": 522,
+          "publishedOn": "2026-09-04"
+        }
+      ]
     },
     {
       "resortID": "CCV",
@@ -805,7 +1293,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "KvO7ALTaPGw",
+          "title": "Deluxe Studio tour",
+          "channel": "Pawpaw's Disney Reviews",
+          "durationSeconds": 250,
+          "publishedOn": "2026-10-28"
+        },
+        {
+          "videoID": "NExReAyUVYY",
+          "title": "Updated Deluxe Studio walkthrough",
+          "channel": "Magical Adventures Inc.",
+          "durationSeconds": 74,
+          "publishedOn": "2025-08-10"
+        }
+      ]
     },
     {
       "resortID": "CCV",
@@ -827,7 +1331,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "Rs0fsQIEadQ",
+          "title": "One-Bedroom Villa tour",
+          "channel": "The Disney World Dad",
+          "durationSeconds": 522,
+          "publishedOn": "2026-10-23"
+        },
+        {
+          "videoID": "RtUwYv-1gdk",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "Zach | Optimizing Life",
+          "durationSeconds": 612,
+          "publishedOn": "2026-10-10"
+        }
+      ]
     },
     {
       "resortID": "CCV",
@@ -849,7 +1369,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "zA2AslczxoU",
+          "title": "Grand Villa tour",
+          "channel": "GnS Travel",
+          "durationSeconds": 844,
+          "publishedOn": "2026-11-08"
+        },
+        {
+          "videoID": "NkjXgUQxyM0",
+          "title": "Grand Villa walkthrough",
+          "channel": "Disney Travel Professionals",
+          "durationSeconds": 169,
+          "publishedOn": "2024-03-06"
+        }
+      ]
     },
     {
       "resortID": "CCV",
@@ -871,7 +1407,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "t82h9UPGfxY",
+          "title": "Cascade Cabin tour",
+          "channel": "Stephanie Watchler",
+          "durationSeconds": 527,
+          "publishedOn": "2026-10-21"
+        },
+        {
+          "videoID": "lTagTg5SOt8",
+          "title": "Cascade Cabin walkthrough",
+          "channel": "Wizarding Wands and Mickey Ears",
+          "durationSeconds": 403,
+          "publishedOn": "2026-02-08"
+        }
+      ]
     },
     {
       "resortID": "CCV",
@@ -893,7 +1445,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "8-lFmCv-qLA",
+          "title": "Two-Bedroom Villa tour",
+          "channel": "Moms with Mouse Ears",
+          "durationSeconds": 330,
+          "publishedOn": "2026-09-03"
+        },
+        {
+          "videoID": "U7bAk0p2fhs",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "Disney Travel Professionals",
+          "durationSeconds": 164,
+          "publishedOn": "2024-03-06"
+        }
+      ]
     },
     {
       "resortID": "CFW",
@@ -925,7 +1493,23 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "6Tq3pOu3FvA",
+          "title": "Cabin tour",
+          "channel": "Travels with Mann",
+          "durationSeconds": 234,
+          "publishedOn": "2026-07-30"
+        },
+        {
+          "videoID": "E-7YdRB6kWU",
+          "title": "Cabin walkthrough",
+          "channel": "Florida Parks After Dark",
+          "durationSeconds": 550,
+          "publishedOn": "2026-08-19"
+        }
+      ]
     },
     {
       "resortID": "HHI",
@@ -952,7 +1536,21 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "BZW91UC-F20",
+          "title": "Deluxe Studio tour",
+          "channel": "Simply Perfect Vacations",
+          "durationSeconds": 100
+        },
+        {
+          "videoID": "oHxkNlWNeXw",
+          "title": "Updated Deluxe Studio walkthrough",
+          "channel": "Sarah Valley",
+          "durationSeconds": 509
+        }
+      ]
     },
     {
       "resortID": "HHI",
@@ -974,7 +1572,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "UjooAzkiVsA",
+          "title": "One-Bedroom Villa tour",
+          "channel": "Amanda and family",
+          "durationSeconds": 154,
+          "publishedOn": "2025-07-28"
+        },
+        {
+          "videoID": "1sHR8_D_YKI",
+          "title": "Updated One-Bedroom Villa walkthrough",
+          "channel": "Mickey's Golden yEARS",
+          "durationSeconds": 402,
+          "publishedOn": "2024-05-14"
+        }
+      ]
     },
     {
       "resortID": "HHI",
@@ -996,7 +1610,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "pOOF46Wjq6c",
+          "title": "Grand Villa tour",
+          "channel": "Jamie rino",
+          "durationSeconds": 248
+        },
+        {
+          "videoID": "Brwe3_mt1K4",
+          "title": "Refurbished Grand Villa tour",
+          "channel": "Monorail Central",
+          "durationSeconds": 1730
+        }
+      ]
     },
     {
       "resortID": "HHI",
@@ -1018,7 +1646,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "oWz8G6IOVNk",
+          "title": "Two-Bedroom Villa tour",
+          "channel": "Park Viewer",
+          "durationSeconds": 255,
+          "publishedOn": "2026-02-23"
+        },
+        {
+          "videoID": "zXU0Pm8PJsM",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "Liz LaRochelle - Cruising Queen 👑, Esq",
+          "durationSeconds": 218,
+          "publishedOn": "2025-04-22"
+        }
+      ]
     },
     {
       "resortID": "OKW",
@@ -1045,7 +1689,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "XGRafedn5vQ",
+          "title": "Deluxe Studio tour",
+          "channel": "Brogan and Harrison",
+          "durationSeconds": 92,
+          "publishedOn": "2026-11-29"
+        },
+        {
+          "videoID": "-2M8eNllcWQ",
+          "title": "Deluxe Studio walkthrough",
+          "channel": "Charmed Adventures Travel Co",
+          "durationSeconds": 139,
+          "publishedOn": "2026-06-28"
+        }
+      ]
     },
     {
       "resortID": "OKW",
@@ -1067,7 +1727,22 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "ZcoZw6iF_vw",
+          "title": "One-Bedroom Villa tour",
+          "channel": "Good Times with the Goodings",
+          "durationSeconds": 235
+        },
+        {
+          "videoID": "EXdmiFuKrXQ",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "Magic, Memories, Mayhem with Jessica Ma'ilo",
+          "durationSeconds": 146,
+          "publishedOn": "2026-07-14"
+        }
+      ]
     },
     {
       "resortID": "OKW",
@@ -1089,7 +1764,22 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "sPO0dIqxm7M",
+          "title": "Grand Villa tour",
+          "channel": "Tink's Magical Vacations",
+          "durationSeconds": 179,
+          "publishedOn": "2025-08-08"
+        },
+        {
+          "videoID": "FmEC5jTdjyk",
+          "title": "Grand Villa walkthrough",
+          "channel": "WDW Magazine",
+          "durationSeconds": 857
+        }
+      ]
     },
     {
       "resortID": "OKW",
@@ -1111,7 +1801,22 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "LxBSk25wvxs",
+          "title": "Two-Bedroom Villa tour",
+          "channel": "DIS Our Dream",
+          "durationSeconds": 251,
+          "publishedOn": "2026-02-18"
+        },
+        {
+          "videoID": "78YLsBoocmg",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "Debt Free To Disney",
+          "durationSeconds": 231
+        }
+      ]
     },
     {
       "resortID": "PVB",
@@ -1138,7 +1843,22 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "twjUg9DXy2o",
+          "title": "Deluxe Studio tour",
+          "channel": "Mama Cheaps",
+          "durationSeconds": 205,
+          "publishedOn": "2026-10-28"
+        },
+        {
+          "videoID": "kvc6yfRgCsc",
+          "title": "Deluxe Studio walkthrough",
+          "channel": "Wander The Bubble",
+          "durationSeconds": 98
+        }
+      ]
     },
     {
       "resortID": "PVB",
@@ -1165,7 +1885,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "jiq0WzR8ypE",
+          "title": "Deluxe Studio tour",
+          "channel": "Creating Magic Vacations with Erin",
+          "durationSeconds": 85
+        },
+        {
+          "videoID": "bgk3By_SGD4",
+          "title": "Deluxe Studio walkthrough",
+          "channel": "Vern & Jason || Magic Carpet Guides",
+          "durationSeconds": 92
+        }
+      ]
     },
     {
       "resortID": "PVB",
@@ -1192,7 +1926,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "o58eu7qBdTY",
+          "title": "Duo Studio tour",
+          "channel": "D4BGuide",
+          "durationSeconds": 390
+        },
+        {
+          "videoID": "oqz6qFOB41E",
+          "title": "Duo Studio walkthrough",
+          "channel": "Our Magic Adventures",
+          "durationSeconds": 517
+        }
+      ]
     },
     {
       "resortID": "PVB",
@@ -1214,7 +1962,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "d8AiWXKHmHY",
+          "title": "One-Bedroom Villa tour",
+          "channel": "MickeyTravelsLLC",
+          "durationSeconds": 73
+        },
+        {
+          "videoID": "Qc6LpIvzoYM",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "XploreRealTravel365",
+          "durationSeconds": 229
+        }
+      ]
     },
     {
       "resortID": "PVB",
@@ -1236,7 +1998,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "8F1olyP7z9M",
+          "title": "Penthouse Villa review",
+          "channel": "Allison Lancaster | Loving Living Lancaster",
+          "durationSeconds": 171
+        },
+        {
+          "videoID": "-yMkicLNxyM",
+          "title": "Penthouse Villa walkthrough",
+          "channel": "EYNTK • Travel, Food, Lifestyle & After Hours",
+          "durationSeconds": 207
+        }
+      ]
     },
     {
       "resortID": "PVB",
@@ -1258,7 +2034,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "CSh5qlWWckc",
+          "title": "Two-Bedroom Villa tour",
+          "channel": "Melly Poppins",
+          "durationSeconds": 119
+        },
+        {
+          "videoID": "bCFCI07H4FY",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "Plus Size Park Hoppers",
+          "durationSeconds": 436
+        }
+      ]
     },
     {
       "resortID": "PVB",
@@ -1280,7 +2070,22 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "-qJTM43ne7s",
+          "title": "Bungalow tour",
+          "channel": "Florida Parks After Dark",
+          "durationSeconds": 275
+        },
+        {
+          "videoID": "nWNUR3_E_Ng",
+          "title": "Bungalow walkthrough",
+          "channel": "Tink's Magical Vacations",
+          "durationSeconds": 169,
+          "publishedOn": "2024-01-31"
+        }
+      ]
     },
     {
       "resortID": "RIV",
@@ -1307,7 +2112,22 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "0rfInMPag5Y",
+          "title": "Deluxe Studio review",
+          "channel": "Moms with Mouse Ears",
+          "durationSeconds": 291,
+          "publishedOn": "2026-05-03"
+        },
+        {
+          "videoID": "hPC4_hwW5Ic",
+          "title": "Deluxe Studio walkthrough",
+          "channel": "The Happily Ever Taylor Fam",
+          "durationSeconds": 382
+        }
+      ]
     },
     {
       "resortID": "RIV",
@@ -1329,7 +2149,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "mMZgNiUeNcI",
+          "title": "One-Bedroom Villa tour",
+          "channel": "Jenn at Fairest Run Of All",
+          "durationSeconds": 88
+        },
+        {
+          "videoID": "9JCsQyEWAJY",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "TinkOnTheGo🧚Diabetic Disney Adult DVC Travel🏰",
+          "durationSeconds": 317
+        }
+      ]
     },
     {
       "resortID": "RIV",
@@ -1351,7 +2185,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "zFBxEKdXrQ0",
+          "title": "Grand Villa tour",
+          "channel": "These Magical Moments | Sarah Patton",
+          "durationSeconds": 292
+        },
+        {
+          "videoID": "z8FlKIHAK4c",
+          "title": "Grand Villa walkthrough",
+          "channel": "Jen Kramer",
+          "durationSeconds": 396
+        }
+      ]
     },
     {
       "resortID": "RIV",
@@ -1378,7 +2226,23 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "xuKP-gmNcqM",
+          "title": "Tower Studio tour",
+          "channel": "Mermaid and the Mouse",
+          "durationSeconds": 120,
+          "publishedOn": "2026-04-28"
+        },
+        {
+          "videoID": "fBb7KqGqEEc",
+          "title": "Tower Studio walkthrough",
+          "channel": "Rob's Small World",
+          "durationSeconds": 60,
+          "publishedOn": "2026-09-20"
+        }
+      ]
     },
     {
       "resortID": "RIV",
@@ -1400,7 +2264,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "-4q-Dw9ShG8",
+          "title": "Two-Bedroom Villa tour",
+          "channel": "Nick McFadden",
+          "durationSeconds": 57
+        },
+        {
+          "videoID": "JHUy3N5oODg",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "Debt Free To Disney",
+          "durationSeconds": 239
+        }
+      ]
     },
     {
       "resortID": "SSR",
@@ -1427,7 +2305,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "MX9d_dRyDyk",
+          "title": "Deluxe Studio tour",
+          "channel": "The Kingdom Insider",
+          "durationSeconds": 99
+        },
+        {
+          "videoID": "vNy1kilu7Tw",
+          "title": "Deluxe Studio walkthrough",
+          "channel": "Carousel of Douglas",
+          "durationSeconds": 373
+        }
+      ]
     },
     {
       "resortID": "SSR",
@@ -1449,7 +2341,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "4akN-_8dILo",
+          "title": "One-Bedroom Villa tour",
+          "channel": "Rament Media",
+          "durationSeconds": 211
+        },
+        {
+          "videoID": "qmOPsvNSgUA",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "Storybook Destinations",
+          "durationSeconds": 238
+        }
+      ]
     },
     {
       "resortID": "SSR",
@@ -1471,7 +2377,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "9y_MwTLLtWw",
+          "title": "Grand Villa tour",
+          "channel": "KMV Travel",
+          "durationSeconds": 79
+        },
+        {
+          "videoID": "EjBpmj1L3tI",
+          "title": "Grand Villa walkthrough",
+          "channel": "Travel with the Magic",
+          "durationSeconds": 154
+        }
+      ]
     },
     {
       "resortID": "SSR",
@@ -1493,7 +2413,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "eFp6y33br4c",
+          "title": "Treehouse Villa tour",
+          "channel": "Disney Travel Professionals",
+          "durationSeconds": 163
+        },
+        {
+          "videoID": "NECmX-KSDgI",
+          "title": "Updated Treehouse Villa walkthrough",
+          "channel": "Disneyworld Vacationer",
+          "durationSeconds": 414
+        }
+      ]
     },
     {
       "resortID": "SSR",
@@ -1520,7 +2454,21 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "g0Z4RLTALqY",
+          "title": "Two-Bedroom Villa tour",
+          "channel": "Our Pride Rock",
+          "durationSeconds": 265
+        },
+        {
+          "videoID": "Sb95PUgeeOg",
+          "title": "Two-Bedroom Villa review",
+          "channel": "TMR tours",
+          "durationSeconds": 322
+        }
+      ]
     },
     {
       "resortID": "VB",
@@ -1542,7 +2490,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "CcYt0mq1fKs",
+          "title": "Deluxe Inn Room tour",
+          "channel": "DreamfindingwithFrances",
+          "durationSeconds": 105
+        },
+        {
+          "videoID": "z5GpY7jv8LE",
+          "title": "Updated Deluxe Inn Room walkthrough",
+          "channel": "Go the Distance",
+          "durationSeconds": 176
+        }
+      ]
     },
     {
       "resortID": "VB",
@@ -1564,7 +2526,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "xHnVlIJhUac",
+          "title": "Deluxe Studio tour",
+          "channel": "ACG Travel Videos",
+          "durationSeconds": 167
+        },
+        {
+          "videoID": "sVWbjLLu-Ao",
+          "title": "Deluxe Studio walkthrough",
+          "channel": "Nicole McClurg | McClurg Montage ",
+          "durationSeconds": 182
+        }
+      ]
     },
     {
       "resortID": "VB",
@@ -1591,7 +2567,21 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "XKxNIAtWuoE",
+          "title": "One-Bedroom Villa review",
+          "channel": "Erin’s Travels and Beyond",
+          "durationSeconds": 405
+        },
+        {
+          "videoID": "zAVjvWGe4Fo",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "Travel with The Tackers",
+          "durationSeconds": 50
+        }
+      ]
     },
     {
       "resortID": "VB",
@@ -1618,7 +2608,21 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "EHVzkNKbD_8",
+          "title": "Beach Cottage tour",
+          "channel": "The Park Hoppers",
+          "durationSeconds": 746
+        },
+        {
+          "videoID": "8f9M5IMR_pQ",
+          "title": "Beach Cottage walkthrough",
+          "channel": "Monorail Central",
+          "durationSeconds": 1618
+        }
+      ]
     },
     {
       "resortID": "VB",
@@ -1645,7 +2649,21 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "iw5Dw5SXsB4",
+          "title": "Two-Bedroom Villa tour",
+          "channel": "Farris Family’s Day Off",
+          "durationSeconds": 217
+        },
+        {
+          "videoID": "nvQH2B_pKcA",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "Dana White",
+          "durationSeconds": 110
+        }
+      ]
     },
     {
       "resortID": "VDH",
@@ -1677,7 +2695,21 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "g9f_faTV2Ec",
+          "title": "Deluxe Studio tour",
+          "channel": "timishott",
+          "durationSeconds": 150
+        },
+        {
+          "videoID": "JHV3ZceA4Ew",
+          "title": "Deluxe Studio walkthrough",
+          "channel": "Magic Family Adventures",
+          "durationSeconds": 168
+        }
+      ]
     },
     {
       "resortID": "VDH",
@@ -1709,7 +2741,21 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "ogHiwZJvkjc",
+          "title": "Duo Studio tour",
+          "channel": "Louis and Nicole",
+          "durationSeconds": 161
+        },
+        {
+          "videoID": "Fr00nD9Fsrw",
+          "title": "Duo Studio walkthrough",
+          "channel": "Travels With Dani And Paul",
+          "durationSeconds": 277
+        }
+      ]
     },
     {
       "resortID": "VDH",
@@ -1746,7 +2792,15 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "pEdiJKBtnZk",
+          "title": "Garden Deluxe Studio tour",
+          "channel": "Luvs 2 Travel",
+          "durationSeconds": 596
+        }
+      ]
     },
     {
       "resortID": "VDH",
@@ -1783,7 +2837,21 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "J-hTOpj9EyQ",
+          "title": "Garden Duo Studio tour",
+          "channel": "JessAndJoeTravels",
+          "durationSeconds": 602
+        },
+        {
+          "videoID": "K5ZJ1zppnBI",
+          "title": "Garden Duo Studio walkthrough",
+          "channel": "DVC Clubhouse",
+          "durationSeconds": 770
+        }
+      ]
     },
     {
       "resortID": "VDH",
@@ -1810,7 +2878,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "iwz90WL_mmw",
+          "title": "One-Bedroom Villa tour",
+          "channel": "Be Our Guest Getaways Insider",
+          "durationSeconds": 231
+        },
+        {
+          "videoID": "WvFzPDxdWvY",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "Disney Travel Professionals",
+          "durationSeconds": 151
+        }
+      ]
     },
     {
       "resortID": "VDH",
@@ -1837,7 +2919,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "WhRiQj47i9U",
+          "title": "Grand Villa tour",
+          "channel": "Small World Vacations",
+          "durationSeconds": 242
+        },
+        {
+          "videoID": "ZfHAmYkbZe0",
+          "title": "Grand Villa walkthrough",
+          "channel": "Keena Kindragon",
+          "durationSeconds": 378
+        }
+      ]
     },
     {
       "resortID": "VDH",
@@ -1869,7 +2965,21 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "i4vsgSgd-b8",
+          "title": "Two-Bedroom Villa tour",
+          "channel": "Global Munchkins",
+          "durationSeconds": 59
+        },
+        {
+          "videoID": "CUGb_UMNa1U",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "Small World Vacations",
+          "durationSeconds": 180
+        }
+      ]
     },
     {
       "resortID": "VGC",
@@ -1896,7 +3006,21 @@
             "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "VotGz4UrmJM",
+          "title": "Deluxe Studio tour",
+          "channel": "Pixie Dust PhD",
+          "durationSeconds": 316
+        },
+        {
+          "videoID": "YM4oM9AIUxQ",
+          "title": "Updated Deluxe Studio walkthrough",
+          "channel": "DVC Fan",
+          "durationSeconds": 758
+        }
+      ]
     },
     {
       "resortID": "VGC",
@@ -1918,7 +3042,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "QheNaZmLaKo",
+          "title": "One-Bedroom Villa tour",
+          "channel": "We Don’t Wear Ears",
+          "durationSeconds": 200
+        },
+        {
+          "videoID": "el6sCTcZ4v8",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "Jennie M",
+          "durationSeconds": 180
+        }
+      ]
     },
     {
       "resortID": "VGC",
@@ -1940,7 +3078,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "ESKQNU8dXFA",
+          "title": "Grand Villa tour",
+          "channel": "RylJake",
+          "durationSeconds": 177
+        },
+        {
+          "videoID": "5f3o-otGSMg",
+          "title": "Grand Villa walkthrough",
+          "channel": "Disneyland Authority",
+          "durationSeconds": 273
+        }
+      ]
     },
     {
       "resortID": "VGC",
@@ -1962,7 +3114,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "eUbi38f-gKc",
+          "title": "Two-Bedroom Villa tour",
+          "channel": "Empty Nesters Traveling",
+          "durationSeconds": 306
+        },
+        {
+          "videoID": "vm11lmzGtGY",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "The Lee Crew",
+          "durationSeconds": 97
+        }
+      ]
     },
     {
       "resortID": "VGF",
@@ -1989,7 +3155,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "pk74DxOrMn4",
+          "title": "Deluxe Studio tour",
+          "channel": "Danielle Warren Travel",
+          "durationSeconds": 338
+        },
+        {
+          "videoID": "mm5-4NgMTIY",
+          "title": "Deluxe Studio walkthrough",
+          "channel": "Kaleidoscope Kristy",
+          "durationSeconds": 446
+        }
+      ]
     },
     {
       "resortID": "VGF",
@@ -2011,7 +3191,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "otznu6kmxXk",
+          "title": "One-Bedroom Villa tour",
+          "channel": "Florida Parks After Dark",
+          "durationSeconds": 214
+        },
+        {
+          "videoID": "sdHw3Cpzupc",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "Nikki Bobbidi Boo",
+          "durationSeconds": 337
+        }
+      ]
     },
     {
       "resortID": "VGF",
@@ -2038,7 +3232,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "3xGchDa_XD8",
+          "title": "Resort Studio tour",
+          "channel": "MVP Trevor",
+          "durationSeconds": 85
+        },
+        {
+          "videoID": "dh6ea2X6r2w",
+          "title": "Resort Studio walkthrough",
+          "channel": "Louis and Nicole",
+          "durationSeconds": 165
+        }
+      ]
     },
     {
       "resortID": "VGF",
@@ -2060,7 +3268,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "_-w3Dnb3QxA",
+          "title": "Grand Villa tour",
+          "channel": "Journeys With Jen",
+          "durationSeconds": 79
+        },
+        {
+          "videoID": "lmo44-uqQZI",
+          "title": "Grand Villa walkthrough",
+          "channel": "Lucas Herren",
+          "durationSeconds": 76
+        }
+      ]
     },
     {
       "resortID": "VGF",
@@ -2082,7 +3304,21 @@
             "checkedOn": "2026-11-28"
           }
         ]
-      }
+      },
+      "tours": [
+        {
+          "videoID": "DI9YXiqrQMs",
+          "title": "Two-Bedroom Villa tour",
+          "channel": "Farris Family’s Day Off",
+          "durationSeconds": 218
+        },
+        {
+          "videoID": "I25A_P3NXY4",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "Married to A Disney Addict",
+          "durationSeconds": 328
+        }
+      ]
     },
     {
       "resortID": "AKV",
@@ -2110,7 +3346,23 @@
           }
         ]
       },
-      "viewID": "view-value"
+      "viewID": "view-value",
+      "tours": [
+        {
+          "videoID": "zrcScTVwh-0",
+          "title": "Updated Deluxe Studio tour",
+          "channel": "Disneyworld Vacationer",
+          "durationSeconds": 347,
+          "publishedOn": "2026-08-05"
+        },
+        {
+          "videoID": "BXRba42QMDQ",
+          "title": "Updated Deluxe Studio walkthrough",
+          "channel": "Disneyworld Vacationer",
+          "durationSeconds": 468,
+          "publishedOn": "2026-09-06"
+        }
+      ]
     },
     {
       "resortID": "AKV",
@@ -2133,7 +3385,23 @@
           }
         ]
       },
-      "viewID": "view-value"
+      "viewID": "view-value",
+      "tours": [
+        {
+          "videoID": "BzFZxy0Jo0Y",
+          "title": "One-Bedroom Villa tour",
+          "channel": "Magic with Mollie",
+          "durationSeconds": 52,
+          "publishedOn": "2026-08-26"
+        },
+        {
+          "videoID": "JCrEgz9H8CY",
+          "title": "One-Bedroom Villa walkthrough",
+          "channel": "linmagination",
+          "durationSeconds": 533,
+          "publishedOn": "2025-01-16"
+        }
+      ]
     },
     {
       "resortID": "AKV",
@@ -2161,7 +3429,23 @@
           }
         ]
       },
-      "viewID": "view-value"
+      "viewID": "view-value",
+      "tours": [
+        {
+          "videoID": "IjwYayObyBM",
+          "title": "Two-Bedroom Villa lock-off tour",
+          "channel": "abel2088",
+          "durationSeconds": 204,
+          "publishedOn": "2026-04-22"
+        },
+        {
+          "videoID": "m6gCszUDzqM",
+          "title": "Two-Bedroom Villa walkthrough",
+          "channel": "Tink's Magical Vacations",
+          "durationSeconds": 108,
+          "publishedOn": "2025-10-22"
+        }
+      ]
     }
   ],
   "photoSets": [
