@@ -37,6 +37,11 @@ for label,index,frame,approved_hash in frames:
     ok,image=cap.read()
     cap.release()
     if not ok: raise ValueError(label)
+    if label in plan.get('crops',{}):
+        x,y,w,h=plan['crops'][label]
+        if min(x,y)<0 or min(w,h)<=0 or x+w>image.shape[1] or y+h>image.shape[0]:
+            raise ValueError('Invalid crop for '+label)
+        image=image[y:y+h,x:x+w]
     data=cv.imencode('.jpg',image,[cv.IMWRITE_JPEG_QUALITY,93])[1].tobytes()
     if hashlib.sha256(data).hexdigest()!=approved_hash:
         raise ValueError('Frame differs from reviewed JPEG: '+label)
@@ -49,7 +54,8 @@ for label,index,frame,approved_hash in frames:
     gallery['credits'].append(dict(imageURL=url,sourceName='YouTube',creator=tours[video]['channel'],sourceURL=f'https://www.youtube.com/watch?v={video}&t={seconds}s'))
 if len(set(f[3] for f in frames))!=len(frames): raise ValueError('Duplicate photos')
 if opt.publish:
-    subprocess.run(['swift',str(Path(__file__).with_name('screen.swift')),*[str(root/p) for p in files]],check=True)
+    regions={str(root/path):plan.get('wallArtRegions',{}).get(row[0],[]) for path,row in zip(files,frames)}
+    subprocess.run(['swift',str(Path(__file__).with_name('screen.swift')),json.dumps(regions)],check=True)
 old=doc.get('tourPhotoSets',[])
 new=[x for x in old if not matches(x)]+[gallery]
 if new!=old:

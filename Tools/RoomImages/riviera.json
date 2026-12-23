@@ -7,9 +7,15 @@
     "-4q-Dw9ShG8"
   ],
   "excludedVideos": {
-    "-4q-Dw9ShG8": "Persistent text overlay"
+    "-4q-Dw9ShG8": "After cropping, candidate views still had people, personal items, motion blur or insufficient room coverage."
   },
   "reviewedFrames": [
+    [
+      "kitchen-layout",
+      0,
+      238,
+      "eaea7f6cc713480524836743e5a1dc2eab016272c9977af8b0818c2c47f74fbc"
+    ],
     [
       "living-room",
       0,
@@ -29,6 +35,12 @@
       "fef7e5e633aa602ca3ae0efc600f6c50110f59aee700982ad7807dadc56334ef"
     ],
     [
+      "second-bedroom",
+      0,
+      2693,
+      "18afa4136f7b2b054ebccbe5b2622510d372048e47e3ca6b1fa1db03818cf455"
+    ],
+    [
       "bathroom",
       0,
       1736,
@@ -40,5 +52,21 @@
       6072,
       "6abeb911a0abf39951454fd1af48fb441a7df7365b60af0f86d264f967d6f9e8"
     ]
-  ]
+  ],
+  "crops": {
+    "kitchen-layout": [
+      320,
+      30,
+      1600,
+      900
+    ]
+  },
+  "wallArtRegions": {
+    "second-bedroom": [
+      0.65,
+      0.6,
+      0.13,
+      0.4
+    ]
+  }
 }

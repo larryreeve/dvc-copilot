@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 9,
+  "dataVersion": 10,
   "updatedAt": "2026-12-22",
   "rooms": [
     {
@@ -5061,13 +5061,21 @@
       "roomTypeID": "room-two-bedroom-villa",
       "buildingID": null,
       "urls": [
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/RIV/room-two-bedroom-villa/kitchen-layout-eaea7f6cc713.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/RIV/room-two-bedroom-villa/living-room-cd7ec56d9c60.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/RIV/room-two-bedroom-villa/dining-de1b513aec6b.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/RIV/room-two-bedroom-villa/primary-bedroom-fef7e5e633aa.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/RIV/room-two-bedroom-villa/second-bedroom-18afa4136f7b.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/RIV/room-two-bedroom-villa/bathroom-5a9fcfb1023a.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/RIV/room-two-bedroom-villa/window-seating-6abeb911a0ab.jpg"
       ],
       "credits": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/RIV/room-two-bedroom-villa/kitchen-layout-eaea7f6cc713.jpg",
+          "sourceName": "YouTube",
+          "creator": "Debt Free To Disney",
+          "sourceURL": "https://www.youtube.com/watch?v=JHUy3N5oODg&t=7s"
+        },
         {
           "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/RIV/room-two-bedroom-villa/living-room-cd7ec56d9c60.jpg",
           "sourceName": "YouTube",
@@ -5085,6 +5093,12 @@
           "sourceName": "YouTube",
           "creator": "Debt Free To Disney",
           "sourceURL": "https://www.youtube.com/watch?v=JHUy3N5oODg&t=159s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/RIV/room-two-bedroom-villa/second-bedroom-18afa4136f7b.jpg",
+          "sourceName": "YouTube",
+          "creator": "Debt Free To Disney",
+          "sourceURL": "https://www.youtube.com/watch?v=JHUy3N5oODg&t=89s"
         },
         {
           "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/RIV/room-two-bedroom-villa/bathroom-5a9fcfb1023a.jpg",
