@@ -22,7 +22,13 @@
     "sourceType": "resortArtTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Follow the lanterns from the water to the castle. Small changes in the colors of the glass tiles make the light appear to ripple.",
+    "artisticInspiration": null,
+    "artworkStory": "The lanterns celebrate the lost princess in Tangled. The other mosaic along this walkway takes you to Never Land.",
+    "referenceURLs": [
+      "https://www.laughingplace.com/w/news/2019/10/31/disney-shares-first-look-at-mosaics-being-installed-at-disneys-riviera-resort/"
+    ]
   },
   {
     "id": "RIV-cafe",
@@ -51,7 +57,13 @@
     "sourceType": "resortArtTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Can you spot the three geese on the cobblestones below the café lights?",
+    "artisticInspiration": "The bright yellow awning against a blue night sky recalls Van Gogh’s Café Terrace at Night.",
+    "artworkStory": "Amelia and Abigail Gabble take Uncle Waldo for a nighttime stroll, bringing The Aristocats to the Riviera.",
+    "referenceURLs": [
+      "https://www.rachaeldickzen.com/blog/2021/8/14/disneyrivierapaintings"
+    ]
   },
   {
     "id": "RIV-castle",
@@ -76,7 +88,10 @@
     "sourceType": "resortArtTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": false,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Trace the outline of the towers against the pink clouds, then look for the tiny lights in the windows.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "RIV-flight",
@@ -101,7 +116,13 @@
     "sourceType": "resortArtTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Follow the golden ship across the blue glass. Stand back to see how the scene follows the curve of the arch.",
+    "artisticInspiration": null,
+    "artworkStory": "This Peter Pan mosaic pairs a ship soaring over Never Land with the floating lanterns of Tangled across the walkway.",
+    "referenceURLs": [
+      "https://www.laughingplace.com/w/news/2019/10/31/disney-shares-first-look-at-mosaics-being-installed-at-disneys-riviera-resort/"
+    ]
   },
   {
     "id": "RIV-garden",
@@ -128,7 +149,10 @@
     "sourceType": "resortArtTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for Mickey painting outdoors among the rows of lavender. Notice the tiny landscape on his canvas.",
+    "artisticInspiration": null,
+    "artworkStory": "This view shows one part of a three-panel landscape at Topolino’s Terrace. Mickey is the painter in the lavender field."
   },
   {
     "id": "RIV-pines",
@@ -153,7 +177,10 @@
     "sourceType": "resortArtTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": false,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look through the dark trees for the pale towers in the distance.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "RIV-forest",
@@ -178,7 +205,10 @@
     "sourceType": "resortArtTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": false,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Follow the bridge across the ravine toward the tall central tower.",
+    "artisticInspiration": null,
+    "artworkStory": "This is the Beast’s castle from Beauty and the Beast in daylight. Compare its cool colors with the sunset in View Through the Clearing."
   },
   {
     "id": "RIV-clearing",
@@ -203,7 +233,10 @@
     "sourceType": "resortArtTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": false,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Compare the golden sky with the cooler light in the other castle studies.",
+    "artisticInspiration": null,
+    "artworkStory": "The same castle from Beauty and the Beast appears in daylight in The Castle Bridge."
   },
   {
     "id": "RIV-portraits",
@@ -231,7 +264,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for the red bow and the tiny café table.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "RIV-coast",
@@ -256,7 +292,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for the tiny buildings at the water’s edge.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "RIV-sun",
@@ -271,8 +310,11 @@
     "artist": null,
     "officialTitle": null,
     "artType": "poster",
-    "characters": [],
-    "inspiredBy": null,
+    "characters": [
+      "Tiana",
+      "Prince Naveen"
+    ],
+    "inspiredBy": "The Princess and the Frog",
     "description": "A band plays beside the sea as dancers cross the terrace in front of a setting sun.",
     "locationType": "guestRoom",
     "publiclyAccessible": false,
@@ -281,7 +323,13 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Follow the circles of color from the horizon to the top of the sky.",
+    "artisticInspiration": "The sweeping coastline and bold sunset colors recall vintage French Riviera travel posters.",
+    "artworkStory": "Tiana and Naveen from The Princess and the Frog trade New Orleans for a seaside dance. The French lettering echoes the song “Almost There.”",
+    "referenceURLs": [
+      "https://www.rachaeldickzen.com/blog/2021/8/14/disneyrivierapaintings"
+    ]
   },
   {
     "id": "RIV-fruit",
@@ -296,8 +344,10 @@
     "artist": null,
     "officialTitle": null,
     "artType": "still-life",
-    "characters": [],
-    "inspiredBy": null,
+    "characters": [
+      "Remy"
+    ],
+    "inspiredBy": "Ratatouille",
     "description": "A fruit arrangement brings the colors of the dining nook into the picture.",
     "locationType": "guestRoom",
     "publiclyAccessible": false,
@@ -306,7 +356,14 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Find the little gray paw reaching for a slice of apple beside the pie.",
+    "artisticInspiration": "The tilted table and clustered fruit recall the still lifes of Paul Cézanne.",
+    "artworkStory": "Remy from Ratatouille sneaks into a traditional fruit still life in the villa’s dining nook.",
+    "referenceURLs": [
+      "https://www.dvcnews.com/index.php/other-resources/feature-articles/4556-unique-disney-details-in-riviera-decor",
+      "https://www.rachaeldickzen.com/blog/2021/8/14/disneyrivierapaintings"
+    ]
   },
   {
     "id": "RIV-poster",
@@ -321,7 +378,12 @@
     "artist": null,
     "officialTitle": null,
     "artType": "poster",
-    "characters": [],
+    "characters": [
+      "Minnie Mouse",
+      "Mickey Mouse",
+      "Goofy",
+      "Donald Duck"
+    ],
     "inspiredBy": null,
     "description": "A vintage-style concert poster uses dark silhouettes and large lettering.",
     "locationType": "guestRoom",
@@ -331,7 +393,14 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look behind Mickey and Minnie. Can you pick out Goofy’s tall hat and Donald’s bill in the silhouettes?",
+    "artisticInspiration": "The bold lettering and layered silhouettes echo Henri de Toulouse-Lautrec’s Moulin Rouge poster.",
+    "artworkStory": "The poster bills Minnie as “Mademoiselle Mouse,” the star of a Parisian concert.",
+    "referenceURLs": [
+      "https://www.dvcnews.com/index.php/other-resources/feature-articles/4556-unique-disney-details-in-riviera-decor",
+      "https://www.rachaeldickzen.com/blog/2021/8/14/disneyrivierapaintings"
+    ]
   },
   {
     "id": "RIV-clock",
@@ -361,7 +430,13 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for the smiling faces on the clock and teapot.",
+    "artisticInspiration": "The overlapping shapes and broken outlines recall Pablo Picasso’s Cubist still lifes.",
+    "artworkStory": "The enchanted household from Beauty and the Beast doubles as a still life. Cogsworth and Lumière join Mrs. Potts and Chip.",
+    "referenceURLs": [
+      "https://www.rachaeldickzen.com/blog/2021/8/14/disneyrivierapaintings"
+    ]
   },
   {
     "id": "RIV-london",
@@ -391,7 +466,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:16:50Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Follow the figures above the rooftops.",
+    "artisticInspiration": null,
+    "artworkStory": "Wendy, John and Michael Darling follow Peter Pan over London on their way to Never Land."
   },
   {
     "id": "BCV-sunset-on-the-beach",
@@ -423,7 +501,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for the little beachgoers at the water’s edge.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "BLT-a-kingdom-in-color",
@@ -436,12 +517,12 @@
     "source": "https://www.youtube.com/watch?v=GaX4o0XN61Q&t=88s",
     "roomPhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-deluxe-studio/tour-5b308f95d7e8.jpg",
     "aspectRatio": 0.7910216718266254,
-    "artist": null,
+    "artist": "Joey Chou",
     "officialTitle": null,
     "artType": "illustration",
     "characters": [],
     "inspiredBy": null,
-    "description": "A riverboat, castle and storefronts overlap in a geometric view of the Magic Kingdom.",
+    "description": "The Liberty Square Riverboat passes the Haunted Mansion and colorful storefronts in Magic Kingdom.",
     "locationType": "guestRoom",
     "publiclyAccessible": false,
     "floor": null,
@@ -449,7 +530,14 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Find the Liberty Bell, then look beyond the riverboat for the Haunted Mansion.",
+    "artisticInspiration": null,
+    "artworkStory": "Joey Chou brings Magic Kingdom’s Liberty Square to Bay Lake Tower, with the riverboat sailing along the Rivers of America.",
+    "referenceURLs": [
+      "https://sites.disney.com/lifeatdisney/work-and-innovation/2025/08/06/meet-joey-chou-the-artist-behind-the-art-inside-bay-lake-tower-at-disneys-contemporary-resort/",
+      "https://wdwnt.com/2025/03/joey-chou-shares-look-at-new-art-for-bay-lake-tower-at-disneys-contemporary-resort/"
+    ]
   },
   {
     "id": "BRV-elk-in-the-valley",
@@ -475,7 +563,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for the reflection of the antlers in the water.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "BWV-swan-boats",
@@ -506,7 +597,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for the second boat reflected in the water.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "CCV-layers-of-stone",
@@ -532,7 +626,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Follow the bands of color from rust red to pale blue.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "PVB-palms-on-the-shore",
@@ -558,7 +655,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look past the leaning palms toward the mountain.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "PVB-sleeping-island",
@@ -586,7 +686,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Trace the shape of a face along the island’s edge.",
+    "artisticInspiration": null,
+    "artworkStory": "In Moana, a living island takes the form of Te Fiti. Here the flowers and waves frame her sleeping profile."
   },
   {
     "id": "PVB-sailing-by-starlight",
@@ -612,7 +715,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Follow the stars above the sails.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "PVB-colors-of-the-reef",
@@ -638,7 +744,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for the shafts of sunlight in the coral.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "VB-underwater-friends",
@@ -655,7 +764,7 @@
     "officialTitle": null,
     "artType": "illustration",
     "characters": [],
-    "inspiredBy": null,
+    "inspiredBy": "Finding Nemo",
     "description": "Small fish swim between coral formations in a shallow underwater landscape.",
     "locationType": "guestRoom",
     "publiclyAccessible": false,
@@ -664,7 +773,13 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for a flash of orange and white among the coral.",
+    "artisticInspiration": null,
+    "artworkStory": "Disney’s Vero Beach Resort brought Finding Nemo into its villas with this underwater scene on a fold-down bed.",
+    "referenceURLs": [
+      "https://www.dvcnews.com/other-resorts/vero-beach/5994-vero-beach-room-refurbishment-complete"
+    ]
   },
   {
     "id": "VDH-resting-in-the-jungle",
@@ -693,7 +808,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for the two friends resting beneath the tree.",
+    "artisticInspiration": null,
+    "artworkStory": "Baloo and Mowgli from The Jungle Book take a break together in the shade."
   },
   {
     "id": "VGC-wildflower-meadow",
@@ -719,7 +837,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Follow the blue flowers toward the mountains.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "AKV-spirals-on-the-stairs",
@@ -744,7 +865,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Follow the spirals from the center of each disc to its rim.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "AUL-island-celebration",
@@ -769,7 +893,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for the musicians beneath the palms.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "BCV-a-rainy-day-at-the-beach",
@@ -799,7 +926,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for the umbrella and the three ducklings in the waves.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "BLT-carousel-lights",
@@ -824,7 +954,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Trace the bright dots along the carousel horse.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "BRV-under-the-moon",
@@ -854,7 +987,13 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for the campers tucked inside the tent.",
+    "artisticInspiration": null,
+    "artworkStory": "While Huey, Dewey and Louie sleep, Donald gets a moonlit ride on a geyser at Geyser Point.",
+    "referenceURLs": [
+      "https://www.disneytouristblog.com/new-rooms-wilderness-lodge-boulder-ridge-villas/"
+    ]
   },
   {
     "id": "CFW-welcome-to-fort-wilderness",
@@ -882,7 +1021,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Find the tiny camper beside the cabin.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "CFW-camping-under-the-stars",
@@ -912,7 +1054,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Can you spot Chip and Dale in the branches above the campfire?",
+    "artisticInspiration": null,
+    "artworkStory": "Mickey takes the hammock and Pluto sleeps by the fire, but two campers are still awake overhead."
   },
   {
     "id": "CFW-woodland-neighbors",
@@ -937,7 +1082,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Find the face peeking around the tree trunk.",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "HHI-fishing-on-the-marsh",
@@ -967,7 +1115,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for the catch dangling over the marsh.",
+    "artisticInspiration": null,
+    "artworkStory": "Look for this dock again in Hammock Break, where Donald takes time off from fishing."
   },
   {
     "id": "HHI-hammock-break",
@@ -994,7 +1145,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Follow the ropes of the hammock toward the shore.",
+    "artisticInspiration": null,
+    "artworkStory": "The dock behind Donald also appears in Fishing on the Marsh, where his nephews join him."
   },
   {
     "id": "SSR-race-day-silhouettes",
@@ -1019,7 +1173,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Which piece of riding gear has a pair of Mickey ears?",
+    "artisticInspiration": null,
+    "artworkStory": null
   },
   {
     "id": "VDH-a-castle-at-night",
@@ -1046,7 +1203,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look for the glowing trail leading to the castle.",
+    "artisticInspiration": null,
+    "artworkStory": "The sleeping figure is Aurora from Sleeping Beauty. In the distance, a couple dances beneath the castle."
   },
   {
     "id": "VGF-a-bedtime-story",
@@ -1073,7 +1233,10 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look above the beds for the dancing penguins.",
+    "artisticInspiration": null,
+    "artworkStory": "This Mary Poppins scene turns the space above the children’s beds into a dream of dancing penguins and a carriage."
   },
   {
     "id": "OKW-beach-day",
@@ -1100,6 +1263,9 @@
     "sourceType": "roomTour",
     "dateAdded": "2026-12-23T03:29:12Z",
     "locationVerified": true,
-    "enabled": true
+    "enabled": true,
+    "lookClosely": "Look past the beach chairs to the water.",
+    "artisticInspiration": null,
+    "artworkStory": null
   }
 ]
