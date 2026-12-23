@@ -1,9 +1,10 @@
 {
   "schemaVersion": 2,
-  "dataVersion": 13,
+  "dataVersion": 14,
   "featureFlags": {
     "resortRoomViewerEnabled": true,
     "roomImagesEnabled": true,
+    "artOfDVCEnabled": true,
     "roomTourImagesEnabled": true,
     "roomPhotoCreditsEnabled": false,
     "roomToursEnabled": true,
