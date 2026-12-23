@@ -1,0 +1,55 @@
+{
+  "resortID": "RIV",
+  "roomTypeID": "room-one-bedroom-villa",
+  "buildingID": null,
+  "approvedVideos": [
+    "mMZgNiUeNcI",
+    "9JCsQyEWAJY"
+  ],
+  "reviewedFrames": [
+    [
+      "open-kitchen",
+      1,
+      6491,
+      "57b98c6c252a59cdd32c55732f25dcfe41dd76650c8b0dcbc7d4ef2296ff6892"
+    ],
+    [
+      "living-room",
+      1,
+      4751,
+      "0770d9658fa7bb25673a390121391844dd4aea5a64c3c28760d7f5960188aa54"
+    ],
+    [
+      "primary-bedroom",
+      1,
+      3097,
+      "e61aaa03eae5719c2ce40f925b3f0f39a2dd63899d400798cd1ebba5db657181"
+    ],
+    [
+      "dining-nook",
+      0,
+      1235,
+      "cfbe1961d2fe8a57c5afea278eebd38461d455a4a01d894120f0ba817582e088"
+    ],
+    [
+      "shower",
+      1,
+      1793,
+      "cde82af830214080bafafb482c6e5ee89c174bbf98810eec5739b6e9ebca7e58"
+    ],
+    [
+      "entryway",
+      1,
+      1205,
+      "040ea19e7ac32ea5c60e0d72f1efd3ca8c2041958aed5e6420f42c93d8f17a62"
+    ]
+  ],
+  "crops": {
+    "living-room": [
+      0,
+      0,
+      1240,
+      484
+    ]
+  }
+}

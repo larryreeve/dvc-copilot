@@ -1,0 +1,76 @@
+{
+  "resortID": "RIV",
+  "roomTypeID": "room-tower-studio",
+  "buildingID": null,
+  "approvedVideos": [
+    "xuKP-gmNcqM",
+    "fBb7KqGqEEc"
+  ],
+  "reviewedFrames": [
+    [
+      "sleeping-area",
+      0,
+      1415,
+      "9099c718b2ddd88c565c2331f25ca134a0660fe36600f0304736c7c52a9232ee"
+    ],
+    [
+      "daytime-layout",
+      0,
+      251,
+      "86eac510836c263e3fa20bc75707113fadcc65b9f13a6d8d7552c21c5301dca8"
+    ],
+    [
+      "balcony-access",
+      0,
+      875,
+      "088a3a6a648c4166a95c3d0d670c80ec37692b738aec4357d944a48c1a3baab0"
+    ],
+    [
+      "walk-in-shower",
+      0,
+      1714,
+      "1acdaee6eb181aeabb4b81607f76b9bfe62080e448a74cf0b293478f18fd341c"
+    ],
+    [
+      "balcony-view",
+      0,
+      2873,
+      "ed158e324aa46e7a502c82d6e87b39529b6f41520fbac21c60c6543c7aad0bcb"
+    ]
+  ],
+  "crops": {
+    "sleeping-area": [
+      550,
+      0,
+      1370,
+      875
+    ],
+    "daytime-layout": [
+      0,
+      0,
+      1150,
+      755
+    ],
+    "balcony-access": [
+      0,
+      0,
+      1920,
+      875
+    ],
+    "walk-in-shower": [
+      0,
+      0,
+      1490,
+      875
+    ],
+    "balcony-view": [
+      0,
+      0,
+      1920,
+      875
+    ]
+  },
+  "excludedVideos": {
+    "fBb7KqGqEEc": "Persistent central captions on portrait footage. Cropping lost too much of the room."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "resortID": "RIV",
+  "roomTypeID": "room-three-bedroom-grand-villa",
+  "buildingID": null,
+  "approvedVideos": [
+    "zFBxEKdXrQ0",
+    "z8FlKIHAK4c"
+  ],
+  "reviewedFrames": [
+    [
+      "living-room",
+      0,
+      9095,
+      "a1816d2d8d2b0467ce325944caa8f12e832781a846847fc8fc94c5271a415d94"
+    ],
+    [
+      "kitchen",
+      0,
+      7463,
+      "592aa5d764e8d74a9cc34a3274f97043da3271093fcb9eb0617556526d0d62c3"
+    ],
+    [
+      "dining",
+      0,
+      6707,
+      "3eed1983158ad6a5aebc76eb723e25b89804d51065f8ac88c82fcc1620bff8dd"
+    ],
+    [
+      "primary-bedroom",
+      0,
+      5747,
+      "164f5bdac357fdc65e7629fc4d808a47e1858cb0f78166cc38fb3a5ecd7f985f"
+    ],
+    [
+      "guest-bedroom",
+      0,
+      9887,
+      "0eab6dffd30a922b61ede630b193b5915c532a5f91381eb0840d93bad5f243a1"
+    ],
+    [
+      "bedroom-artwork",
+      1,
+      8927,
+      "802bd14a2ac7f8fc37e2656c963f30e5f76f03faebdb047b10a9ac49fed77180"
+    ],
+    [
+      "bathroom",
+      0,
+      4859,
+      "7e3cf7a812e9f3d2720a2a08838a81a84a21512577e0776dc2c5fcd48915fb48"
+    ],
+    [
+      "balcony",
+      0,
+      14471,
+      "4e9195bcced88cf2243dfc2319f0c5bb98a378dad41230dda508af5efddb7c92"
+    ]
+  ],
+  "crops": {
+    "living-room": [
+      660,
+      0,
+      600,
+      1080
+    ],
+    "kitchen": [
+      660,
+      0,
+      600,
+      1080
+    ],
+    "dining": [
+      660,
+      0,
+      600,
+      1080
+    ],
+    "primary-bedroom": [
+      660,
+      0,
+      600,
+      1080
+    ],
+    "guest-bedroom": [
+      660,
+      0,
+      600,
+      1080
+    ],
+    "bathroom": [
+      660,
+      0,
+      600,
+      1080
+    ],
+    "balcony": [
+      660,
+      0,
+      600,
+      548
+    ]
+  }
+}

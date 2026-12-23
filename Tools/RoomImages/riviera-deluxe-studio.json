@@ -1,0 +1,73 @@
+{
+  "resortID": "RIV",
+  "roomTypeID": "room-deluxe-studio",
+  "buildingID": null,
+  "approvedVideos": [
+    "0rfInMPag5Y",
+    "hPC4_hwW5Ic"
+  ],
+  "reviewedFrames": [
+    [
+      "studio-layout",
+      0,
+      6779,
+      "698158ec7ae10a5033c564993bf84f5adc3b5b5d969e31d78c8a8817a845751d"
+    ],
+    [
+      "bed-and-seating",
+      0,
+      1343,
+      "847db801359d1a6522bc86a97f2f9674d499fc38ebf523ec1e6ee91c44fe2861"
+    ],
+    [
+      "sofa",
+      1,
+      9311,
+      "899ffbdc0f2d40a57bb63b168aa41e75def1645fa55f1a22cf6413c93ddc7e3b"
+    ],
+    [
+      "shower",
+      0,
+      2225,
+      "b6c37cfaa42908ecfb96337a87e9af2ac6309c3d21996e347311c2ed3fad90ab"
+    ],
+    [
+      "evening-layout",
+      1,
+      5753,
+      "cc4609753813c0348bdd004861a874f9b67361322d21137ed8769475f832308d"
+    ],
+    [
+      "balcony-view",
+      0,
+      3473,
+      "20acc6df67992906ee510513bd02d543db0b53f7924842cc14184b4d5940f040"
+    ]
+  ],
+  "crops": {
+    "bed-and-seating": [
+      160,
+      0,
+      1760,
+      1080
+    ],
+    "sofa": [
+      260,
+      0,
+      1120,
+      1080
+    ],
+    "shower": [
+      350,
+      0,
+      905,
+      1080
+    ],
+    "balcony-view": [
+      0,
+      0,
+      1370,
+      860
+    ]
+  }
+}
