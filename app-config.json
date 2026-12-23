@@ -1,10 +1,11 @@
 {
   "schemaVersion": 2,
-  "dataVersion": 12,
+  "dataVersion": 13,
   "featureFlags": {
     "resortRoomViewerEnabled": true,
     "roomImagesEnabled": true,
     "roomTourImagesEnabled": true,
+    "roomPhotoCreditsEnabled": false,
     "roomToursEnabled": true,
     "ownershipEnabled": true,
     "ownershipBankingEnabled": true,
