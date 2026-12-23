@@ -8,7 +8,21 @@
     "detail": "Follow the lanterns from the water to the castle. Small changes in the colors of the glass tiles make the light appear to ripple.",
     "image": "lanterns-a1efa8c5bc.jpg",
     "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=143s",
-    "aspectRatio": 1.7769002961500493
+    "aspectRatio": 1.7769002961500493,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "mosaic",
+    "characters": [],
+    "inspiredBy": "Tangled",
+    "description": "Golden lanterns drift upward from the water in a glass mosaic that follows the curve of the walkway.",
+    "locationType": "outdoor",
+    "publiclyAccessible": true,
+    "floor": null,
+    "sourceCreator": "Disney Parks",
+    "sourceType": "resortArtTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "RIV-cafe",
@@ -19,7 +33,25 @@
     "detail": "Look for the yellow glow of the café against the deep blue sky. Can you spot the little figures in the street?",
     "image": "cafe-3cdba19dc4.jpg",
     "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=42s",
-    "aspectRatio": 1.7769002961500493
+    "aspectRatio": 1.7769002961500493,
+    "artist": null,
+    "officialTitle": "Le Petit Café at Night",
+    "artType": "painting",
+    "characters": [
+      "Abigail Gabble",
+      "Amelia Gabble",
+      "Uncle Waldo"
+    ],
+    "inspiredBy": "The Aristocats",
+    "description": "Three geese walk along a cobbled street near a brightly lit café beneath a starry sky.",
+    "locationType": "cafe",
+    "publiclyAccessible": true,
+    "floor": 2,
+    "sourceCreator": "Disney Parks",
+    "sourceType": "resortArtTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "RIV-castle",
@@ -30,7 +62,21 @@
     "detail": "Trace the outline of the towers against the pink clouds, then look for the tiny lights in the windows.",
     "image": "castle-60b63d1f33.jpg",
     "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=86s",
-    "aspectRatio": 1.7769002961500493
+    "aspectRatio": 1.7769002961500493,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "painting",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "A castle rises above a ridge against layers of pink and violet clouds.",
+    "locationType": "hallway",
+    "publiclyAccessible": null,
+    "floor": null,
+    "sourceCreator": "Disney Parks",
+    "sourceType": "resortArtTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": false,
+    "enabled": true
   },
   {
     "id": "RIV-flight",
@@ -41,7 +87,21 @@
     "detail": "Follow the golden ship across the blue glass. Stand back to see how the scene follows the curve of the arch.",
     "image": "flight-19c6e8843a.jpg",
     "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=150s",
-    "aspectRatio": 1.7769002961500493
+    "aspectRatio": 1.7769002961500493,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "mosaic",
+    "characters": [],
+    "inspiredBy": "Peter Pan",
+    "description": "A golden ship sails above a green island in a mosaic inspired by the flight to Never Land.",
+    "locationType": "outdoor",
+    "publiclyAccessible": true,
+    "floor": null,
+    "sourceCreator": "Disney Parks",
+    "sourceType": "resortArtTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "RIV-garden",
@@ -52,7 +112,23 @@
     "detail": "Look for Mickey painting outdoors among the rows of lavender. Notice the tiny landscape on his canvas.",
     "image": "garden-2cc45b1120.jpg",
     "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=125s",
-    "aspectRatio": 1.7769002961500493
+    "aspectRatio": 1.7769002961500493,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "painting",
+    "characters": [
+      "Mickey Mouse"
+    ],
+    "inspiredBy": null,
+    "description": "Mickey paints beside rows of lavender in this detail from a three-panel landscape.",
+    "locationType": "restaurant",
+    "publiclyAccessible": null,
+    "floor": 10,
+    "sourceCreator": "Disney Parks",
+    "sourceType": "resortArtTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "RIV-pines",
@@ -63,7 +139,21 @@
     "detail": "Look through the dark trees for the pale towers in the distance.",
     "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=92s",
     "image": "pines-fdbee4f269.jpg",
-    "aspectRatio": 1.7769002961500493
+    "aspectRatio": 1.7769002961500493,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "painting",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "Pine trees frame a distant castle and lead the eye toward its towers.",
+    "locationType": "hallway",
+    "publiclyAccessible": null,
+    "floor": null,
+    "sourceCreator": "Disney Parks",
+    "sourceType": "resortArtTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": false,
+    "enabled": true
   },
   {
     "id": "RIV-forest",
@@ -74,7 +164,21 @@
     "detail": "Follow the bridge across the ravine toward the tall central tower.",
     "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=97s",
     "image": "forest-2667f2fd93.jpg",
-    "aspectRatio": 1.3949394939493949
+    "aspectRatio": 1.3949394939493949,
+    "artist": null,
+    "officialTitle": "The Forest’s Edge",
+    "artType": "painting",
+    "characters": [],
+    "inspiredBy": "Beauty and the Beast",
+    "description": "Daylight falls across the bridge and towers of the Beast’s castle in this castle study.",
+    "locationType": "hallway",
+    "publiclyAccessible": null,
+    "floor": null,
+    "sourceCreator": "Disney Parks",
+    "sourceType": "resortArtTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": false,
+    "enabled": true
   },
   {
     "id": "RIV-clearing",
@@ -85,7 +189,21 @@
     "detail": "Compare the golden sky with the cooler light in the other castle studies.",
     "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=105s",
     "image": "clearing-8be49d14e5.jpg",
-    "aspectRatio": 1.7769002961500493
+    "aspectRatio": 1.7769002961500493,
+    "artist": null,
+    "officialTitle": "View Through the Clearing",
+    "artType": "painting",
+    "characters": [],
+    "inspiredBy": "Beauty and the Beast",
+    "description": "The companion study sets the castle against a golden sunset, changing the colors of the same landscape.",
+    "locationType": "hallway",
+    "publiclyAccessible": null,
+    "floor": null,
+    "sourceCreator": "Disney Parks",
+    "sourceType": "resortArtTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": false,
+    "enabled": true
   },
   {
     "id": "RIV-portraits",
@@ -96,7 +214,24 @@
     "detail": "Look for the red bow and the tiny café table.",
     "source": "https://www.youtube.com/watch?v=0rfInMPag5Y&t=13s",
     "image": "portraits-4005df4a4f.jpg",
-    "aspectRatio": 0.8047138047138047
+    "aspectRatio": 0.8047138047138047,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "illustration",
+    "characters": [
+      "Mickey Mouse",
+      "Minnie Mouse"
+    ],
+    "inspiredBy": null,
+    "description": "Mickey and Minnie sit across a small café table wearing sunglasses.",
+    "locationType": "shop",
+    "publiclyAccessible": true,
+    "floor": 2,
+    "sourceCreator": "Moms with Mouse Ears",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "RIV-coast",
@@ -107,7 +242,21 @@
     "detail": "Look for the tiny buildings at the water’s edge.",
     "source": "https://www.youtube.com/watch?v=0rfInMPag5Y&t=44s",
     "image": "coast-011dcabf2f.jpg",
-    "aspectRatio": 1.25434439178515
+    "aspectRatio": 1.25434439178515,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "landscape",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "A cluster of coastal houses sits on a rocky outcrop above blue water.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Moms with Mouse Ears",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "RIV-sun",
@@ -118,7 +267,21 @@
     "detail": "Follow the circles of color from the horizon to the top of the sky.",
     "source": "https://www.youtube.com/watch?v=9JCsQyEWAJY&t=292s",
     "image": "sun-11c4610cb0.jpg",
-    "aspectRatio": 1.7029360967184801
+    "aspectRatio": 1.7029360967184801,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "poster",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "A band plays beside the sea as dancers cross the terrace in front of a setting sun.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "TinkOnTheGo🧚Diabetic Disney Adult DVC Travel🏰",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "RIV-fruit",
@@ -129,7 +292,21 @@
     "detail": "Look for the different shapes and colors on the table.",
     "source": "https://www.youtube.com/watch?v=JHUy3N5oODg&t=216s",
     "image": "fruit-16e13e2752.jpg",
-    "aspectRatio": 1.3221476510067114
+    "aspectRatio": 1.3221476510067114,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "still-life",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "A fruit arrangement brings the colors of the dining nook into the picture.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Debt Free To Disney",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "RIV-poster",
@@ -140,7 +317,21 @@
     "detail": "Look for the dark silhouette against the pale background.",
     "source": "https://www.youtube.com/watch?v=JHUy3N5oODg&t=113s",
     "image": "poster-47ae8a3799.jpg",
-    "aspectRatio": 1.011513157894737
+    "aspectRatio": 1.011513157894737,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "poster",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "A vintage-style concert poster uses dark silhouettes and large lettering.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Debt Free To Disney",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "RIV-clock",
@@ -151,7 +342,26 @@
     "detail": "Look for the smiling faces on the clock and teapot.",
     "source": "https://www.youtube.com/watch?v=Xdasxw2wKLA&t=115s",
     "image": "clock-439cd74cf1.jpg",
-    "aspectRatio": 1.591792656587473
+    "aspectRatio": 1.591792656587473,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "illustration",
+    "characters": [
+      "Cogsworth",
+      "Lumière",
+      "Mrs. Potts",
+      "Chip"
+    ],
+    "inspiredBy": "Beauty and the Beast",
+    "description": "A clock, candlestick and tea service appear together in a geometric still life.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "WDW Magazine",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "RIV-london",
@@ -162,7 +372,26 @@
     "detail": "Follow the figures above the rooftops.",
     "source": "https://www.youtube.com/watch?v=_C1H_qMWT8w&t=329s",
     "image": "london-b3d291e0e7.jpg",
-    "aspectRatio": 1.1593264248704662
+    "aspectRatio": 1.1593264248704662,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "mural",
+    "characters": [
+      "Wendy Darling",
+      "John Darling",
+      "Michael Darling",
+      "Peter Pan"
+    ],
+    "inspiredBy": "Peter Pan",
+    "description": "The Darling children fly out of the nursery over the rooftops of London.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "4K WDW",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:16:50Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "BCV-sunset-on-the-beach",
@@ -174,7 +403,27 @@
     "image": "sunset-on-the-beach-9200ac2453.jpg",
     "source": "https://www.youtube.com/watch?v=LQwJGlzOX2E&t=149s",
     "roomPhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-one-bedroom-villa/tour-c1993f885924.jpg",
-    "aspectRatio": 1.2877697841726619
+    "aspectRatio": 1.2877697841726619,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "illustration",
+    "characters": [
+      "Donald Duck",
+      "Daisy Duck",
+      "Huey",
+      "Dewey",
+      "Louie"
+    ],
+    "inspiredBy": null,
+    "description": "Donald and Daisy watch the sunset from beach chairs while three ducklings play in the sand.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "TheMagicForLess",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "BLT-a-kingdom-in-color",
@@ -186,7 +435,21 @@
     "image": "a-kingdom-in-color-c24d977f35.jpg",
     "source": "https://www.youtube.com/watch?v=GaX4o0XN61Q&t=88s",
     "roomPhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-deluxe-studio/tour-5b308f95d7e8.jpg",
-    "aspectRatio": 0.7910216718266254
+    "aspectRatio": 0.7910216718266254,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "illustration",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "A riverboat, castle and storefronts overlap in a geometric view of the Magic Kingdom.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "DVC Fan",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "BRV-elk-in-the-valley",
@@ -198,7 +461,21 @@
     "image": "elk-in-the-valley-06665d6b0f.jpg",
     "source": "https://www.youtube.com/watch?v=KdM4Rb1URgU&t=20s",
     "roomPhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-deluxe-studio/tour-2f067907dceb.jpg",
-    "aspectRatio": 0.939120631341601
+    "aspectRatio": 0.939120631341601,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "landscape",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "An antlered animal stands in shallow water below steep mountain walls.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Kaleidoscope Kristy",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "BWV-swan-boats",
@@ -210,7 +487,26 @@
     "image": "swan-boats-88ccc1f445.jpg",
     "source": "https://www.youtube.com/watch?v=XFntjOR3ins&t=96s",
     "roomPhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-one-bedroom-villa/tour-5b18d8be6a86.jpg",
-    "aspectRatio": 2.551282051282051
+    "aspectRatio": 2.551282051282051,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "illustration",
+    "characters": [
+      "Mickey Mouse",
+      "Minnie Mouse",
+      "Donald Duck",
+      "Daisy Duck"
+    ],
+    "inspiredBy": null,
+    "description": "Two swan boats glide past the BoardWalk, their passengers reflected in the water.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "DVC Fan",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "CCV-layers-of-stone",
@@ -222,7 +518,21 @@
     "image": "layers-of-stone-6c1dadb5bb.jpg",
     "source": "https://www.youtube.com/watch?v=HuMensXiSIk&t=93s",
     "roomPhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-villa/tour-378a5efc51cf.jpg",
-    "aspectRatio": 1.1245353159851301
+    "aspectRatio": 1.1245353159851301,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "abstract",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "Bands of red, cream and blue resemble a cross section of polished stone.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Bob & Kelly Go",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "PVB-palms-on-the-shore",
@@ -234,7 +544,21 @@
     "image": "palms-on-the-shore-22a46032f9.jpg",
     "source": "https://www.youtube.com/watch?v=twjUg9DXy2o&t=130s",
     "roomPhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-deluxe-studio/tour-8b94b3bb6247.jpg",
-    "aspectRatio": 0.9308855291576674
+    "aspectRatio": 0.9308855291576674,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "landscape",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "A pair of palms leans over a sheltered beach with mountains beyond.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Mama Cheaps",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "PVB-sleeping-island",
@@ -246,7 +570,23 @@
     "image": "sleeping-island-fe9dc592fc.jpg",
     "source": "https://www.youtube.com/watch?v=koArnrzlYPU&t=688s",
     "roomPhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-deluxe-studio/tour-932db0769ffc.jpg",
-    "aspectRatio": 1.704225352112676
+    "aspectRatio": 1.704225352112676,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "mural",
+    "characters": [
+      "Te Fiti"
+    ],
+    "inspiredBy": "Moana",
+    "description": "The sleeping profile of Te Fiti forms an island surrounded by waves and flowers.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Monorail Central",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "PVB-sailing-by-starlight",
@@ -258,7 +598,21 @@
     "image": "sailing-by-starlight-4bb2c13f56.jpg",
     "source": "https://www.youtube.com/watch?v=Z7__DBLmU5U&t=121s",
     "roomPhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-duo-studio/tour-7c2dafc737ff.jpg",
-    "aspectRatio": 1.5407319952774499
+    "aspectRatio": 1.5407319952774499,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "mural",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "A fleet of sailing canoes crosses a moonlit sea beneath constellations.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "MouseSteps / JWL Media",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "PVB-colors-of-the-reef",
@@ -270,7 +624,21 @@
     "image": "colors-of-the-reef-caa993aa37.jpg",
     "source": "https://www.youtube.com/watch?v=E5sh8bCiHQM&t=82s",
     "roomPhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-one-bedroom-villa/tour-2b8af193c60b.jpg",
-    "aspectRatio": 3.8898071625344355
+    "aspectRatio": 3.8898071625344355,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "mural",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "Shafts of sunlight reach through the water to a reef of branching coral.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "DVC Fan",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "VB-underwater-friends",
@@ -282,7 +650,21 @@
     "image": "underwater-friends-52a1105929.jpg",
     "source": "https://www.youtube.com/watch?v=d70YfXxs_50&t=188s",
     "roomPhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-one-bedroom-villa/tour-0e1a1e24ec5d.jpg",
-    "aspectRatio": 1.197560975609756
+    "aspectRatio": 1.197560975609756,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "illustration",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "Small fish swim between coral formations in a shallow underwater landscape.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "DVC Fan",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "VDH-resting-in-the-jungle",
@@ -294,7 +676,24 @@
     "image": "resting-in-the-jungle-b71df7f264.jpg",
     "source": "https://www.youtube.com/watch?v=Bpiom8ns6co&t=84s",
     "roomPhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-duo-studio/tour-36720242f794.jpg",
-    "aspectRatio": 1.5297029702970297
+    "aspectRatio": 1.5297029702970297,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "mural",
+    "characters": [
+      "Baloo",
+      "Mowgli"
+    ],
+    "inspiredBy": "The Jungle Book",
+    "description": "Baloo and Mowgli rest in the shade at the base of a jungle tree.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "The Neverland Nurse",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "VGC-wildflower-meadow",
@@ -306,7 +705,21 @@
     "image": "wildflower-meadow-bbc67f9fe3.jpg",
     "source": "https://www.youtube.com/watch?v=YM4oM9AIUxQ&t=104s",
     "roomPhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-deluxe-studio/tour-a016c92f0792.jpg",
-    "aspectRatio": 1.3451612903225807
+    "aspectRatio": 1.3451612903225807,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "landscape",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "Blue wildflowers cover a sunlit meadow beneath distant mountains.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "DVC Fan",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "AKV-spirals-on-the-stairs",
@@ -317,7 +730,21 @@
     "detail": "Follow the spirals from the center of each disc to its rim.",
     "image": "spirals-on-the-stairs-93d08e9b16.jpg",
     "source": "https://www.youtube.com/watch?v=-3lg5tfVj2Y&t=345s",
-    "aspectRatio": 0.4426229508196721
+    "aspectRatio": 0.4426229508196721,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "wall-decor",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "Three circular wall pieces repeat a spiral pattern in contrasting colors.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "WDW Magazine",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "AUL-island-celebration",
@@ -328,7 +755,21 @@
     "detail": "Look for the musicians beneath the palms.",
     "image": "island-celebration-e056b9c1fc.jpg",
     "source": "https://www.youtube.com/watch?v=9iCXGtzROsE&t=147s",
-    "aspectRatio": 1.43
+    "aspectRatio": 1.43,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "painting",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "Musicians and dancers gather beneath palm trees in a seaside celebration.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Destination Happy",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "BCV-a-rainy-day-at-the-beach",
@@ -339,7 +780,26 @@
     "detail": "Look for the umbrella and the three ducklings in the waves.",
     "image": "a-rainy-day-at-the-beach-d24581ce96.jpg",
     "source": "https://www.youtube.com/watch?v=wGPuAnTQ9VI&t=439s",
-    "aspectRatio": 1.3676470588235294
+    "aspectRatio": 1.3676470588235294,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "illustration",
+    "characters": [
+      "Donald Duck",
+      "Huey",
+      "Dewey",
+      "Louie"
+    ],
+    "inspiredBy": null,
+    "description": "Donald floats beneath an umbrella while three ducklings swim around him.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Theme Park Tribune",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "BLT-carousel-lights",
@@ -350,7 +810,21 @@
     "detail": "Trace the bright dots along the carousel horse.",
     "image": "carousel-lights-68f05aabb2.jpg",
     "source": "https://www.youtube.com/watch?v=3FV0e8D2ZDg&t=59s",
-    "aspectRatio": 1.9669421487603307
+    "aspectRatio": 1.9669421487603307,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "mural",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "Bright dots trace the outline of a carousel horse against a geometric backdrop.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Disney Travel Professionals",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "BRV-under-the-moon",
@@ -361,7 +835,26 @@
     "detail": "Look for the campers tucked inside the tent.",
     "image": "under-the-moon-4ba37e7ffa.jpg",
     "source": "https://www.youtube.com/watch?v=3N9vaih7WpQ&t=576s",
-    "aspectRatio": 1.608695652173913
+    "aspectRatio": 1.608695652173913,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "mural",
+    "characters": [
+      "Donald Duck",
+      "Huey",
+      "Dewey",
+      "Louie"
+    ],
+    "inspiredBy": null,
+    "description": "Donald rides a geyser in the moonlight while his nephews sleep in their tent.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Nancy and Dan Travel",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "CFW-welcome-to-fort-wilderness",
@@ -372,7 +865,24 @@
     "detail": "Find the tiny camper beside the cabin.",
     "image": "welcome-to-fort-wilderness-4786d60fd5.jpg",
     "source": "https://www.youtube.com/watch?v=E-7YdRB6kWU&t=212s",
-    "aspectRatio": 1.2644628099173554
+    "aspectRatio": 1.2644628099173554,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "poster",
+    "characters": [
+      "Mickey Mouse",
+      "Pluto"
+    ],
+    "inspiredBy": null,
+    "description": "A car tows a camper past a log cabin in a postcard-style woodland scene.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Florida Parks After Dark",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "CFW-camping-under-the-stars",
@@ -383,7 +893,26 @@
     "detail": "Look up into the branches above the campfire.",
     "image": "camping-under-the-stars-80dc191f28.jpg",
     "source": "https://www.youtube.com/watch?v=E-7YdRB6kWU&t=266s",
-    "aspectRatio": 1.6929637526652452
+    "aspectRatio": 1.6929637526652452,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "mural",
+    "characters": [
+      "Mickey Mouse",
+      "Pluto",
+      "Chip",
+      "Dale"
+    ],
+    "inspiredBy": null,
+    "description": "Mickey rests in a hammock while Pluto sleeps beside the campfire.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Florida Parks After Dark",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "CFW-woodland-neighbors",
@@ -394,7 +923,21 @@
     "detail": "Find the face peeking around the tree trunk.",
     "image": "woodland-neighbors-7884379bbb.jpg",
     "source": "https://www.youtube.com/watch?v=E-7YdRB6kWU&t=336s",
-    "aspectRatio": 1.3333333333333333
+    "aspectRatio": 1.3333333333333333,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "mural",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "A woodland animal peers around a tree trunk in a moonlit forest.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Florida Parks After Dark",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "HHI-fishing-on-the-marsh",
@@ -405,7 +948,26 @@
     "detail": "Look for the catch dangling over the marsh.",
     "image": "fishing-on-the-marsh-0a11c3f594.jpg",
     "source": "https://www.youtube.com/watch?v=VNNbxj3H8fo&t=239s",
-    "aspectRatio": 1.9834710743801653
+    "aspectRatio": 1.9834710743801653,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "illustration",
+    "characters": [
+      "Donald Duck",
+      "Huey",
+      "Dewey",
+      "Louie"
+    ],
+    "inspiredBy": null,
+    "description": "Donald and his nephews fish from a covered dock in the salt marsh.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "The Disney World Dad",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "HHI-hammock-break",
@@ -416,7 +978,23 @@
     "detail": "Follow the ropes of the hammock toward the shore.",
     "image": "hammock-break-5001d46b10.jpg",
     "source": "https://www.youtube.com/watch?v=VNNbxj3H8fo&t=264s",
-    "aspectRatio": 1.936842105263158
+    "aspectRatio": 1.936842105263158,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "mural",
+    "characters": [
+      "Donald Duck"
+    ],
+    "inspiredBy": null,
+    "description": "Donald naps in a hammock beside the same marsh and dock seen above the sofa.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "The Disney World Dad",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "SSR-race-day-silhouettes",
@@ -427,7 +1005,21 @@
     "detail": "Compare the horse, jockey cap and ribbon above the bed.",
     "image": "race-day-silhouettes-69f6dbaf54.jpg",
     "source": "https://www.youtube.com/watch?v=dPXG4VdtfjM&t=121s",
-    "aspectRatio": 2.28125
+    "aspectRatio": 2.28125,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "silhouettes",
+    "characters": [],
+    "inspiredBy": null,
+    "description": "Three silhouettes depict a horse, a riding helmet with mouse ears and a prize ribbon.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "WDW Magazine",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "VDH-a-castle-at-night",
@@ -438,7 +1030,23 @@
     "detail": "Look for the glowing trail leading to the castle.",
     "image": "a-castle-at-night-8a8245dcb7.jpg",
     "source": "https://www.youtube.com/watch?v=Mj4DIw4KpD4&t=206s",
-    "aspectRatio": 1.5257731958762886
+    "aspectRatio": 1.5257731958762886,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "mural",
+    "characters": [
+      "Aurora"
+    ],
+    "inspiredBy": "Sleeping Beauty",
+    "description": "Aurora sleeps beneath a cool blue scene with a dancing couple in the distance.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "Magic Family Adventures",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "VGF-a-bedtime-story",
@@ -449,7 +1057,23 @@
     "detail": "Follow the scene from the fireplace up into the clouds.",
     "image": "a-bedtime-story-d51d036c4b.jpg",
     "source": "https://www.youtube.com/watch?v=OEPLmsyrG4g&t=485s",
-    "aspectRatio": 1.5344827586206897
+    "aspectRatio": 1.5344827586206897,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "mural",
+    "characters": [
+      "Mary Poppins"
+    ],
+    "inspiredBy": "Mary Poppins",
+    "description": "A dream above the children’s beds brings together dancing penguins, a carriage and Mary Poppins.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "A Little More Adventure",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   },
   {
     "id": "OKW-beach-day",
@@ -460,6 +1084,22 @@
     "detail": "Look past the beach chairs to the water.",
     "image": "beach-day-7e1382b4b1.jpg",
     "source": "https://www.youtube.com/watch?v=lHaQ-t57Llg&t=35s",
-    "aspectRatio": 0.7432432432432432
+    "aspectRatio": 0.7432432432432432,
+    "artist": null,
+    "officialTitle": null,
+    "artType": "illustration",
+    "characters": [
+      "Mickey Mouse"
+    ],
+    "inspiredBy": null,
+    "description": "Mickey rests on a towel in front of a row of colorful beach chairs.",
+    "locationType": "guestRoom",
+    "publiclyAccessible": false,
+    "floor": null,
+    "sourceCreator": "WDW Magazine",
+    "sourceType": "roomTour",
+    "dateAdded": "2026-12-23T03:29:12Z",
+    "locationVerified": true,
+    "enabled": true
   }
 ]
