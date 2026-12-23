@@ -19,20 +19,27 @@ def matches(row):
 room,=[r for r in doc['rooms'] if matches(r)]
 tours={t['videoID']:t for t in room['tours']}
 ids=plan['approvedVideos']
-if set(ids)!=set(tours) or not 5<=len(plan['frames'])<=10 or set(f[1] for f in plan['frames'])!=set(range(len(ids))):
+frames=plan['reviewedFrames']
+excluded=plan.get('excludedVideos',{})
+if not set(excluded)<=set(ids) or not all(excluded.values()):
+    raise ValueError('Record a reason for each excluded source')
+if set(ids)!=set(tours) or not 5<=len(frames)<=10 or {f[1] for f in frames}!={i for i,v in enumerate(ids) if v not in excluded}:
     raise ValueError('Review both source videos and select 5–10 images')
 gallery=dict(keys,urls=[],credits=[])
 files=[]
-for label,index,seconds in plan['frames']:
+for label,index,frame,approved_hash in frames:
     video=ids[index]
     if not re.fullmatch('[a-z0-9-]+',label) or not re.fullmatch('[A-Za-z0-9_-]{11}',video):
         raise ValueError('Invalid frame or source')
     cap=cv.VideoCapture(f'work/{video}.mp4')
-    cap.set(cv.CAP_PROP_POS_MSEC,seconds*1000)
+    seconds=int(frame/cap.get(cv.CAP_PROP_FPS))
+    cap.set(cv.CAP_PROP_POS_FRAMES,frame)
     ok,image=cap.read()
     cap.release()
     if not ok: raise ValueError(label)
     data=cv.imencode('.jpg',image,[cv.IMWRITE_JPEG_QUALITY,93])[1].tobytes()
+    if hashlib.sha256(data).hexdigest()!=approved_hash:
+        raise ValueError('Frame differs from reviewed JPEG: '+label)
     path=Path('room-images',keys['resortID'],keys['roomTypeID'],label+'-'+hashlib.sha256(data).hexdigest()[:12]+'.jpg')
     (root/path).parent.mkdir(parents=True,exist_ok=True)
     (root/path).write_bytes(data)
@@ -40,6 +47,9 @@ for label,index,seconds in plan['frames']:
     url=f'https://raw.githubusercontent.com/{repo}/main/{path}'
     gallery['urls'].append(url)
     gallery['credits'].append(dict(imageURL=url,sourceName='YouTube',creator=tours[video]['channel'],sourceURL=f'https://www.youtube.com/watch?v={video}&t={seconds}s'))
+if len(set(f[3] for f in frames))!=len(frames): raise ValueError('Duplicate photos')
+if opt.publish:
+    subprocess.run(['swift',str(Path(__file__).with_name('screen.swift')),*[str(root/p) for p in files]],check=True)
 old=doc.get('tourPhotoSets',[])
 new=[x for x in old if not matches(x)]+[gallery]
 if new!=old:
@@ -53,7 +63,7 @@ if new!=old:
     if bundle.exists(): (bundle/details.name).write_text(payload)
 files.append(Path(details.name))
 if opt.include_config: files.append(Path('app-config.json'))
-files.extend(Path('Tools/RoomImages')/p for p in ['extract.py','publish.py',opt.plan.name,'README.md'])
+files.extend(Path('Tools/RoomImages')/p for p in ['extract.py','screen.swift','publish.py',opt.plan.name,'README.md'])
 if opt.publish:
     def api(path,*args):
         return subprocess.check_output(['gh','api',f'repos/{repo}/'+path,*args]).decode().strip()

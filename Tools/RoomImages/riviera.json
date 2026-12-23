@@ -1,15 +1,44 @@
 {
- "resortID":"RIV","roomTypeID":"room-two-bedroom-villa","buildingID":null,
- "approvedVideos":["JHUy3N5oODg","-4q-Dw9ShG8"],
- "frames":[
- ["living-room",0,200],
- ["kitchen",0,6],
- ["dining",0,209],
- ["primary-bedroom",0,159],
- ["second-bedroom",0,87],
- ["vanity",0,153],
- ["bathtub",0,148],
- ["shower",0,57],
- ["balcony",1,42]
- ]
+  "resortID": "RIV",
+  "roomTypeID": "room-two-bedroom-villa",
+  "buildingID": null,
+  "approvedVideos": [
+    "JHUy3N5oODg",
+    "-4q-Dw9ShG8"
+  ],
+  "excludedVideos": {
+    "-4q-Dw9ShG8": "Persistent text overlay"
+  },
+  "reviewedFrames": [
+    [
+      "living-room",
+      0,
+      5970,
+      "cd7ec56d9c60baa322d1e7dc93c8b3dad029d320eeab6904b5d0b0553a57a5e3"
+    ],
+    [
+      "dining",
+      0,
+      6499,
+      "de1b513aec6b9f8419ad81cca0b2b81e9ee22dc7a68fe1cfcf617b3c8b7888fa"
+    ],
+    [
+      "primary-bedroom",
+      0,
+      4774,
+      "fef7e5e633aa602ca3ae0efc600f6c50110f59aee700982ad7807dadc56334ef"
+    ],
+    [
+      "bathroom",
+      0,
+      1736,
+      "5a9fcfb1023aac0972f8c946c336a2465da2384cdf06ec1a8216b4bf96035e84"
+    ],
+    [
+      "window-seating",
+      0,
+      6072,
+      "6abeb911a0abf39951454fd1af48fb441a7df7365b60af0f86d264f967d6f9e8"
+    ]
+  ]
 }
