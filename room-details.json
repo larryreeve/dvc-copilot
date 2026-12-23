@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 13,
+  "dataVersion": 14,
   "updatedAt": "2026-12-22",
   "rooms": [
     {
@@ -5542,25 +5542,11 @@
       "roomTypeID": "room-two-bedroom-villa",
       "buildingID": "jambo",
       "urls": [
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-1318c3beb831.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-0293d2c41aab.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-6a50e7b90ed1.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-aa2a12e7e5d3.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-192159136e42.jpg"
       ],
       "credits": [
-        {
-          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-1318c3beb831.jpg",
-          "sourceName": "YouTube",
-          "creator": "Tink's Magical Vacations",
-          "sourceURL": "https://www.youtube.com/watch?v=m6gCszUDzqM&t=74s"
-        },
-        {
-          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-0293d2c41aab.jpg",
-          "sourceName": "YouTube",
-          "creator": "Tink's Magical Vacations",
-          "sourceURL": "https://www.youtube.com/watch?v=m6gCszUDzqM&t=21s"
-        },
         {
           "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-6a50e7b90ed1.jpg",
           "sourceName": "YouTube",
@@ -5916,12 +5902,37 @@
     },
     {
       "resortID": "BWV",
+      "roomTypeID": "room-one-bedroom-villa",
+      "buildingID": null,
+      "urls": [
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-one-bedroom-villa/tour-17db78e18cab.jpg"
+      ],
+      "credits": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-one-bedroom-villa/tour-17db78e18cab.jpg",
+          "sourceName": "YouTube",
+          "creator": "The Happily Ever Taylor Fam",
+          "sourceURL": "https://www.youtube.com/watch?v=wYR1kJRkbIY&t=67s",
+          "modificationNote": "Cropped for display."
+        }
+      ]
+    },
+    {
+      "resortID": "BWV",
       "roomTypeID": "room-three-bedroom-grand-villa",
       "buildingID": null,
       "urls": [
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-three-bedroom-grand-villa/tour-9e90a4bca045.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-three-bedroom-grand-villa/tour-d3fd7b02cfb2.jpg"
       ],
       "credits": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-three-bedroom-grand-villa/tour-9e90a4bca045.jpg",
+          "sourceName": "YouTube",
+          "creator": "Disney Travel Professionals",
+          "sourceURL": "https://www.youtube.com/watch?v=3zfRL20NtQw&t=6s",
+          "modificationNote": "Cropped for display."
+        },
         {
           "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-three-bedroom-grand-villa/tour-d3fd7b02cfb2.jpg",
           "sourceName": "YouTube",
@@ -6049,7 +6060,8 @@
       "roomTypeID": "room-two-bedroom-cabin",
       "buildingID": null,
       "urls": [
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-cabin/tour-0ac469ed565f.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-cabin/tour-0ac469ed565f.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-cabin/tour-a092e27e50bf.jpg"
       ],
       "credits": [
         {
@@ -6057,6 +6069,13 @@
           "sourceName": "YouTube",
           "creator": "Stephanie Watchler",
           "sourceURL": "https://www.youtube.com/watch?v=t82h9UPGfxY&t=252s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-cabin/tour-a092e27e50bf.jpg",
+          "sourceName": "YouTube",
+          "creator": "Stephanie Watchler",
+          "sourceURL": "https://www.youtube.com/watch?v=t82h9UPGfxY&t=178s",
+          "modificationNote": "Cropped for display."
         }
       ]
     },
