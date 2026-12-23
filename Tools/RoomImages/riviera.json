@@ -1,0 +1,15 @@
+{
+ "resortID":"RIV","roomTypeID":"room-two-bedroom-villa","buildingID":null,
+ "approvedVideos":["JHUy3N5oODg","-4q-Dw9ShG8"],
+ "frames":[
+ ["living-room",0,200],
+ ["kitchen",0,6],
+ ["dining",0,209],
+ ["primary-bedroom",0,159],
+ ["second-bedroom",0,87],
+ ["vanity",0,153],
+ ["bathtub",0,148],
+ ["shower",0,57],
+ ["balcony",1,42]
+ ]
+}
