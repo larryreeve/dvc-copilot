@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 15,
+  "dataVersion": 16,
   "updatedAt": "2026-12-22",
   "rooms": [
     {
@@ -5427,7 +5427,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-deluxe-studio/kidani/tour-768835c21ec4.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-deluxe-studio/kidani/tour-3e7af38826da.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-deluxe-studio/kidani/tour-7704fdead668.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-deluxe-studio/kidani/tour-2f3bc8fcdce1.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-deluxe-studio/kidani/tour-2f3bc8fcdce1.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-deluxe-studio/kidani/tour-6b2ddd80299a.jpg"
       ],
       "credits": [
         {
@@ -5453,6 +5454,12 @@
           "sourceName": "YouTube",
           "creator": "DVCRENTAL",
           "sourceURL": "https://www.youtube.com/watch?v=gcNgd5rFOTQ&t=246s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-deluxe-studio/kidani/tour-6b2ddd80299a.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=wI3UQiS-2JA&t=76s"
         }
       ]
     },
@@ -5463,7 +5470,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/kidani/tour-362cabd16228.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/kidani/tour-a764885910cc.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/kidani/tour-e070b6fbe45f.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/kidani/tour-e070b6fbe45f.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/kidani/tour-6385f854fb87.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/kidani/tour-fdf11fa25039.jpg"
       ],
       "credits": [
         {
@@ -5483,6 +5492,18 @@
           "sourceName": "YouTube",
           "creator": "Disney Travel Professionals",
           "sourceURL": "https://www.youtube.com/watch?v=NsU_r4Uks5Y&t=86s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/kidani/tour-6385f854fb87.jpg",
+          "sourceName": "YouTube",
+          "creator": "Around the World with Erin",
+          "sourceURL": "https://www.youtube.com/watch?v=qOBO5zAWKsg&t=11s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/kidani/tour-fdf11fa25039.jpg",
+          "sourceName": "YouTube",
+          "creator": "Around the World with Erin",
+          "sourceURL": "https://www.youtube.com/watch?v=qOBO5zAWKsg&t=491s"
         }
       ]
     },
@@ -5544,7 +5565,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-6a50e7b90ed1.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-aa2a12e7e5d3.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-192159136e42.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-192159136e42.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-27cf3048b869.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-24adfb51a79c.jpg"
       ],
       "credits": [
         {
@@ -5564,6 +5587,18 @@
           "sourceName": "YouTube",
           "creator": "abel2088",
           "sourceURL": "https://www.youtube.com/watch?v=IjwYayObyBM&t=45s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-27cf3048b869.jpg",
+          "sourceName": "YouTube",
+          "creator": "WDW Magazine",
+          "sourceURL": "https://www.youtube.com/watch?v=xTgU5zzlQXs&t=229s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/jambo/tour-24adfb51a79c.jpg",
+          "sourceName": "YouTube",
+          "creator": "WDW Magazine",
+          "sourceURL": "https://www.youtube.com/watch?v=xTgU5zzlQXs&t=213s"
         }
       ]
     },
@@ -5575,7 +5610,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/kidani/tour-ea74be26fdc7.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/kidani/tour-c55d1f960ea6.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/kidani/tour-4d2dfb402657.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/kidani/tour-dbb77527c4f4.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/kidani/tour-dbb77527c4f4.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/kidani/tour-ffa0f71ed549.jpg"
       ],
       "credits": [
         {
@@ -5605,6 +5641,12 @@
           "creator": "Pixie Dust Vacation Sisters",
           "sourceURL": "https://www.youtube.com/watch?v=nx24YKPtZ9M&t=94s",
           "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-two-bedroom-villa/kidani/tour-ffa0f71ed549.jpg",
+          "sourceName": "YouTube",
+          "creator": "A Little More Adventure",
+          "sourceURL": "https://www.youtube.com/watch?v=usidghLD2GE&t=632s"
         }
       ]
     },
@@ -5614,7 +5656,10 @@
       "buildingID": null,
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-hotel-room/tour-e81be831830a.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-hotel-room/tour-46dbafd7123e.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-hotel-room/tour-46dbafd7123e.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-hotel-room/tour-c21cda980fae.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-hotel-room/tour-4408e9c913d4.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-hotel-room/tour-f642dada107c.jpg"
       ],
       "credits": [
         {
@@ -5628,6 +5673,24 @@
           "sourceName": "YouTube",
           "creator": "Small World Vacations",
           "sourceURL": "https://www.youtube.com/watch?v=HyS0a6agCWw&t=49s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-hotel-room/tour-c21cda980fae.jpg",
+          "sourceName": "YouTube",
+          "creator": "Kidder",
+          "sourceURL": "https://www.youtube.com/watch?v=605cb3JT16I&t=101s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-hotel-room/tour-4408e9c913d4.jpg",
+          "sourceName": "YouTube",
+          "creator": "Kidder",
+          "sourceURL": "https://www.youtube.com/watch?v=605cb3JT16I&t=167s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-hotel-room/tour-f642dada107c.jpg",
+          "sourceName": "YouTube",
+          "creator": "Kidder",
+          "sourceURL": "https://www.youtube.com/watch?v=605cb3JT16I&t=50s"
         }
       ]
     },
@@ -5682,7 +5745,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-two-bedroom-villa/tour-d97fc5567572.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-two-bedroom-villa/tour-1a6677453ee8.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-two-bedroom-villa/tour-20c1ee39860a.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-two-bedroom-villa/tour-20c1ee39860a.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-two-bedroom-villa/tour-dd51aac696fa.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-two-bedroom-villa/tour-b5b8aacad680.jpg"
       ],
       "credits": [
         {
@@ -5702,6 +5767,18 @@
           "sourceName": "YouTube",
           "creator": "KMV Travel",
           "sourceURL": "https://www.youtube.com/watch?v=pC0i1doIXqo&t=264s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-two-bedroom-villa/tour-dd51aac696fa.jpg",
+          "sourceName": "YouTube",
+          "creator": "Adventure Is Out There",
+          "sourceURL": "https://www.youtube.com/watch?v=ePCovLIVFW4&t=104s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-two-bedroom-villa/tour-b5b8aacad680.jpg",
+          "sourceName": "YouTube",
+          "creator": "Adventure Is Out There",
+          "sourceURL": "https://www.youtube.com/watch?v=ePCovLIVFW4&t=225s"
         }
       ]
     },
@@ -5712,7 +5789,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-two-bedroom-villa/tour-0d00fcbaa8f9.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-two-bedroom-villa/tour-0406995e23ad.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-two-bedroom-villa/tour-991d898f34b4.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-two-bedroom-villa/tour-991d898f34b4.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-two-bedroom-villa/tour-4baa843a8311.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-two-bedroom-villa/tour-7e539d0620ba.jpg"
       ],
       "credits": [
         {
@@ -5732,6 +5811,18 @@
           "sourceName": "YouTube",
           "creator": "Magic, Memories, Mayhem with Jessica Ma'ilo",
           "sourceURL": "https://www.youtube.com/watch?v=JJI_GNd4oxU&t=40s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-two-bedroom-villa/tour-4baa843a8311.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=s5K-KqIicMQ&t=141s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-two-bedroom-villa/tour-7e539d0620ba.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=s5K-KqIicMQ&t=65s"
         }
       ]
     },
@@ -5742,7 +5833,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-deluxe-studio/tour-bb55febc7099.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-deluxe-studio/tour-2be66f54ee22.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-deluxe-studio/tour-acfc034c23b6.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-deluxe-studio/tour-acfc034c23b6.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-deluxe-studio/tour-5b308f95d7e8.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-deluxe-studio/tour-c37ca6303a79.jpg"
       ],
       "credits": [
         {
@@ -5765,6 +5858,18 @@
           "creator": "TheMagicForLess",
           "sourceURL": "https://www.youtube.com/watch?v=-kZRQjMQmms&t=51s",
           "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-deluxe-studio/tour-5b308f95d7e8.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=GaX4o0XN61Q&t=88s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-deluxe-studio/tour-c37ca6303a79.jpg",
+          "sourceName": "YouTube",
+          "creator": "Monorail Central",
+          "sourceURL": "https://www.youtube.com/watch?v=Ev7ua6pRa-o&t=636s"
         }
       ]
     },
@@ -5773,7 +5878,11 @@
       "roomTypeID": "room-one-bedroom-villa",
       "buildingID": null,
       "urls": [
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-one-bedroom-villa/tour-211cb0851554.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-one-bedroom-villa/tour-211cb0851554.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-one-bedroom-villa/tour-1d7e4154a8fc.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-one-bedroom-villa/tour-aeb68bc7ad2c.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-one-bedroom-villa/tour-a0f1591a9f41.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-one-bedroom-villa/tour-37edb01bea89.jpg"
       ],
       "credits": [
         {
@@ -5782,6 +5891,30 @@
           "creator": "Disney with Luke and Andrew",
           "sourceURL": "https://www.youtube.com/watch?v=pQ4ytX34ntM&t=39s",
           "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-one-bedroom-villa/tour-1d7e4154a8fc.jpg",
+          "sourceName": "YouTube",
+          "creator": "LuxeTravelPro",
+          "sourceURL": "https://www.youtube.com/watch?v=0ebUUqRxOfM&t=33s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-one-bedroom-villa/tour-aeb68bc7ad2c.jpg",
+          "sourceName": "YouTube",
+          "creator": "LuxeTravelPro",
+          "sourceURL": "https://www.youtube.com/watch?v=0ebUUqRxOfM&t=61s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-one-bedroom-villa/tour-a0f1591a9f41.jpg",
+          "sourceName": "YouTube",
+          "creator": "LuxeTravelPro",
+          "sourceURL": "https://www.youtube.com/watch?v=0ebUUqRxOfM&t=78s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-one-bedroom-villa/tour-37edb01bea89.jpg",
+          "sourceName": "YouTube",
+          "creator": "LuxeTravelPro",
+          "sourceURL": "https://www.youtube.com/watch?v=0ebUUqRxOfM&t=11s"
         }
       ]
     },
@@ -5792,7 +5925,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-three-bedroom-grand-villa/tour-2673e746c101.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-three-bedroom-grand-villa/tour-aeab7b3ecb11.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-three-bedroom-grand-villa/tour-8a9b3fa5bef2.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-three-bedroom-grand-villa/tour-8a9b3fa5bef2.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-three-bedroom-grand-villa/tour-83e5cff08d7f.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-three-bedroom-grand-villa/tour-d63592b73aef.jpg"
       ],
       "credits": [
         {
@@ -5812,6 +5947,18 @@
           "sourceName": "YouTube",
           "creator": "Disney Travel Professionals",
           "sourceURL": "https://www.youtube.com/watch?v=9IbA9kBHZnA&t=57s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-three-bedroom-grand-villa/tour-83e5cff08d7f.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=WOmxVUEzjck&t=596s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-three-bedroom-grand-villa/tour-d63592b73aef.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=WOmxVUEzjck&t=712s"
         }
       ]
     },
@@ -5821,7 +5968,10 @@
       "buildingID": null,
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-two-bedroom-villa/tour-5c1c5ee438b8.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-two-bedroom-villa/tour-1e08f3dc97a7.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-two-bedroom-villa/tour-1e08f3dc97a7.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-two-bedroom-villa/tour-cc8048c2a98b.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-two-bedroom-villa/tour-d8cfa4857662.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-two-bedroom-villa/tour-4d8ea4ad49f2.jpg"
       ],
       "credits": [
         {
@@ -5837,6 +5987,24 @@
           "creator": "Sami & Nolan Travels",
           "sourceURL": "https://www.youtube.com/watch?v=bE6fZ43r-8s&t=57s",
           "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-two-bedroom-villa/tour-cc8048c2a98b.jpg",
+          "sourceName": "YouTube",
+          "creator": "Ryan \"Ryno\" Clavin",
+          "sourceURL": "https://www.youtube.com/watch?v=pOOUT_uFFsc&t=417s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-two-bedroom-villa/tour-d8cfa4857662.jpg",
+          "sourceName": "YouTube",
+          "creator": "Ryan \"Ryno\" Clavin",
+          "sourceURL": "https://www.youtube.com/watch?v=pOOUT_uFFsc&t=48s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BLT/room-two-bedroom-villa/tour-4d8ea4ad49f2.jpg",
+          "sourceName": "YouTube",
+          "creator": "Jamie Thomas",
+          "sourceURL": "https://www.youtube.com/watch?v=LoY6sVdjQzY&t=10s"
         }
       ]
     },
@@ -5848,7 +6016,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-deluxe-studio/tour-027cba7a0a35.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-deluxe-studio/tour-cedde5ae49be.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-deluxe-studio/tour-2fbf41cdd989.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-deluxe-studio/tour-7090790ef488.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-deluxe-studio/tour-7090790ef488.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-deluxe-studio/tour-2f067907dceb.jpg"
       ],
       "credits": [
         {
@@ -5874,6 +6043,12 @@
           "sourceName": "YouTube",
           "creator": "Around the World with Erin",
           "sourceURL": "https://www.youtube.com/watch?v=l7Kg_lVSI4s&t=363s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-deluxe-studio/tour-2f067907dceb.jpg",
+          "sourceName": "YouTube",
+          "creator": "Kaleidoscope Kristy",
+          "sourceURL": "https://www.youtube.com/watch?v=KdM4Rb1URgU&t=20s"
         }
       ]
     },
@@ -5883,7 +6058,10 @@
       "buildingID": null,
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-two-bedroom-villa/tour-fc8c81822305.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-two-bedroom-villa/tour-78bb80c8a001.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-two-bedroom-villa/tour-78bb80c8a001.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-two-bedroom-villa/tour-8eb718c3c0ab.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-two-bedroom-villa/tour-ab7e0d1b04df.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-two-bedroom-villa/tour-930afa8a0df6.jpg"
       ],
       "credits": [
         {
@@ -5897,6 +6075,24 @@
           "sourceName": "YouTube",
           "creator": "LenaOnTheGo",
           "sourceURL": "https://www.youtube.com/watch?v=qqChKy9pDeo&t=414s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-two-bedroom-villa/tour-8eb718c3c0ab.jpg",
+          "sourceName": "YouTube",
+          "creator": "WDW Magazine",
+          "sourceURL": "https://www.youtube.com/watch?v=yTai69RocE4&t=34s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-two-bedroom-villa/tour-ab7e0d1b04df.jpg",
+          "sourceName": "YouTube",
+          "creator": "WDW Magazine",
+          "sourceURL": "https://www.youtube.com/watch?v=yTai69RocE4&t=405s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-two-bedroom-villa/tour-930afa8a0df6.jpg",
+          "sourceName": "YouTube",
+          "creator": "WDW Magazine",
+          "sourceURL": "https://www.youtube.com/watch?v=yTai69RocE4&t=376s"
         }
       ]
     },
@@ -5905,7 +6101,11 @@
       "roomTypeID": "room-one-bedroom-villa",
       "buildingID": null,
       "urls": [
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-one-bedroom-villa/tour-17db78e18cab.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-one-bedroom-villa/tour-17db78e18cab.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-one-bedroom-villa/tour-3ceca411a4e3.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-one-bedroom-villa/tour-5b18d8be6a86.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-one-bedroom-villa/tour-315bd8d8de5f.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-one-bedroom-villa/tour-47c4ec35626c.jpg"
       ],
       "credits": [
         {
@@ -5914,6 +6114,30 @@
           "creator": "The Happily Ever Taylor Fam",
           "sourceURL": "https://www.youtube.com/watch?v=wYR1kJRkbIY&t=67s",
           "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-one-bedroom-villa/tour-3ceca411a4e3.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=XFntjOR3ins&t=11s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-one-bedroom-villa/tour-5b18d8be6a86.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=XFntjOR3ins&t=96s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-one-bedroom-villa/tour-315bd8d8de5f.jpg",
+          "sourceName": "YouTube",
+          "creator": "Jolly Darling Travel",
+          "sourceURL": "https://www.youtube.com/watch?v=Vp47YnucUI8&t=435s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-one-bedroom-villa/tour-47c4ec35626c.jpg",
+          "sourceName": "YouTube",
+          "creator": "Jolly Darling Travel",
+          "sourceURL": "https://www.youtube.com/watch?v=Vp47YnucUI8&t=295s"
         }
       ]
     },
@@ -5923,7 +6147,10 @@
       "buildingID": null,
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-three-bedroom-grand-villa/tour-9e90a4bca045.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-three-bedroom-grand-villa/tour-d3fd7b02cfb2.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-three-bedroom-grand-villa/tour-d3fd7b02cfb2.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-three-bedroom-grand-villa/tour-d15f0b0a818b.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-three-bedroom-grand-villa/tour-aec11fc826d2.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-three-bedroom-grand-villa/tour-9e5496948fd6.jpg"
       ],
       "credits": [
         {
@@ -5938,6 +6165,24 @@
           "sourceName": "YouTube",
           "creator": "Disney Travel Professionals",
           "sourceURL": "https://www.youtube.com/watch?v=3zfRL20NtQw&t=36s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-three-bedroom-grand-villa/tour-d15f0b0a818b.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Clubhouse",
+          "sourceURL": "https://www.youtube.com/watch?v=jNDWslUMYj8&t=556s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-three-bedroom-grand-villa/tour-aec11fc826d2.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Clubhouse",
+          "sourceURL": "https://www.youtube.com/watch?v=jNDWslUMYj8&t=362s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-three-bedroom-grand-villa/tour-9e5496948fd6.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Clubhouse",
+          "sourceURL": "https://www.youtube.com/watch?v=jNDWslUMYj8&t=725s"
         }
       ]
     },
@@ -5946,7 +6191,11 @@
       "roomTypeID": "room-two-bedroom-villa",
       "buildingID": null,
       "urls": [
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-two-bedroom-villa/tour-90f267affcc7.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-two-bedroom-villa/tour-90f267affcc7.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-two-bedroom-villa/tour-d4438f6bb436.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-two-bedroom-villa/tour-f6140fd9d827.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-two-bedroom-villa/tour-5b91dfd415aa.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-two-bedroom-villa/tour-a68161f814c3.jpg"
       ],
       "credits": [
         {
@@ -5955,6 +6204,30 @@
           "creator": "Dreaming through DisneyMagic",
           "sourceURL": "https://www.youtube.com/watch?v=yzMwtmppP9c&t=48s",
           "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-two-bedroom-villa/tour-d4438f6bb436.jpg",
+          "sourceName": "YouTube",
+          "creator": "WDW Magazine",
+          "sourceURL": "https://www.youtube.com/watch?v=qvwJTuDHqkY&t=227s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-two-bedroom-villa/tour-f6140fd9d827.jpg",
+          "sourceName": "YouTube",
+          "creator": "WDW Magazine",
+          "sourceURL": "https://www.youtube.com/watch?v=qvwJTuDHqkY&t=390s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-two-bedroom-villa/tour-5b91dfd415aa.jpg",
+          "sourceName": "YouTube",
+          "creator": "WDW Magazine",
+          "sourceURL": "https://www.youtube.com/watch?v=qvwJTuDHqkY&t=489s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-two-bedroom-villa/tour-a68161f814c3.jpg",
+          "sourceName": "YouTube",
+          "creator": "WDW Magazine",
+          "sourceURL": "https://www.youtube.com/watch?v=qvwJTuDHqkY&t=161s"
         }
       ]
     },
@@ -5966,7 +6239,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-deluxe-studio/tour-1ddc5609cf70.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-deluxe-studio/tour-0cc3e7c34a1b.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-deluxe-studio/tour-f95df2137f8e.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-deluxe-studio/tour-1c40c31b680c.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-deluxe-studio/tour-1c40c31b680c.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-deluxe-studio/tour-ff4214205def.jpg"
       ],
       "credits": [
         {
@@ -5992,6 +6266,12 @@
           "sourceName": "YouTube",
           "creator": "Pawpaw's Disney Reviews",
           "sourceURL": "https://www.youtube.com/watch?v=KvO7ALTaPGw&t=170s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-deluxe-studio/tour-ff4214205def.jpg",
+          "sourceName": "YouTube",
+          "creator": "Kaleidoscope Kristy",
+          "sourceURL": "https://www.youtube.com/watch?v=IzeDJBQapjc&t=30s"
         }
       ]
     },
@@ -6000,7 +6280,11 @@
       "roomTypeID": "room-one-bedroom-villa",
       "buildingID": null,
       "urls": [
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-one-bedroom-villa/tour-7480d419a16e.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-one-bedroom-villa/tour-7480d419a16e.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-one-bedroom-villa/tour-f319b40d2a98.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-one-bedroom-villa/tour-acf1055087fa.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-one-bedroom-villa/tour-8f3d85af3c5b.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-one-bedroom-villa/tour-b17348d96e99.jpg"
       ],
       "credits": [
         {
@@ -6008,6 +6292,30 @@
           "sourceName": "YouTube",
           "creator": "The Disney World Dad",
           "sourceURL": "https://www.youtube.com/watch?v=Rs0fsQIEadQ&t=359s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-one-bedroom-villa/tour-f319b40d2a98.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=lcOXtjqqdO4&t=320s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-one-bedroom-villa/tour-acf1055087fa.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=lcOXtjqqdO4&t=161s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-one-bedroom-villa/tour-8f3d85af3c5b.jpg",
+          "sourceName": "YouTube",
+          "creator": "Walt Disney Ohana",
+          "sourceURL": "https://www.youtube.com/watch?v=3UKIa9CAZyI&t=470s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-one-bedroom-villa/tour-b17348d96e99.jpg",
+          "sourceName": "YouTube",
+          "creator": "Main Street Mayhem",
+          "sourceURL": "https://www.youtube.com/watch?v=3sn39oO691c&t=906s"
         }
       ]
     },
@@ -6061,7 +6369,10 @@
       "buildingID": null,
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-cabin/tour-0ac469ed565f.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-cabin/tour-a092e27e50bf.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-cabin/tour-a092e27e50bf.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-cabin/tour-393907b1771b.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-cabin/tour-4fb19e31acf4.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-cabin/tour-f5715155a9ab.jpg"
       ],
       "credits": [
         {
@@ -6076,6 +6387,24 @@
           "creator": "Stephanie Watchler",
           "sourceURL": "https://www.youtube.com/watch?v=t82h9UPGfxY&t=178s",
           "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-cabin/tour-393907b1771b.jpg",
+          "sourceName": "YouTube",
+          "creator": "Wizarding Wands and Mickey Ears",
+          "sourceURL": "https://www.youtube.com/watch?v=lTagTg5SOt8&t=326s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-cabin/tour-4fb19e31acf4.jpg",
+          "sourceName": "YouTube",
+          "creator": "Wizarding Wands and Mickey Ears",
+          "sourceURL": "https://www.youtube.com/watch?v=lTagTg5SOt8&t=358s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-cabin/tour-f5715155a9ab.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=cT2BbmNn5tY&t=322s"
         }
       ]
     },
@@ -6087,7 +6416,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-villa/tour-2e5856b29422.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-villa/tour-5f07763081b0.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-villa/tour-45d57d9ed270.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-villa/tour-36c6f4a7a446.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-villa/tour-36c6f4a7a446.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-villa/tour-378a5efc51cf.jpg"
       ],
       "credits": [
         {
@@ -6113,6 +6443,12 @@
           "sourceName": "YouTube",
           "creator": "Moms with Mouse Ears",
           "sourceURL": "https://www.youtube.com/watch?v=8-lFmCv-qLA&t=120s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CCV/room-two-bedroom-villa/tour-378a5efc51cf.jpg",
+          "sourceName": "YouTube",
+          "creator": "Bob & Kelly Go",
+          "sourceURL": "https://www.youtube.com/watch?v=HuMensXiSIk&t=93s"
         }
       ]
     },
@@ -6123,7 +6459,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CFW/room-cabin/tour-0db00403c4b3.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CFW/room-cabin/tour-41452305fad3.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CFW/room-cabin/tour-528837e982ca.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CFW/room-cabin/tour-528837e982ca.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CFW/room-cabin/tour-01ae0f1a696c.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CFW/room-cabin/tour-9ef4a2e739da.jpg"
       ],
       "credits": [
         {
@@ -6143,6 +6481,18 @@
           "sourceName": "YouTube",
           "creator": "Travels with Mann",
           "sourceURL": "https://www.youtube.com/watch?v=6Tq3pOu3FvA&t=50s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CFW/room-cabin/tour-01ae0f1a696c.jpg",
+          "sourceName": "YouTube",
+          "creator": "Florida Parks After Dark",
+          "sourceURL": "https://www.youtube.com/watch?v=E-7YdRB6kWU&t=52s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/CFW/room-cabin/tour-9ef4a2e739da.jpg",
+          "sourceName": "YouTube",
+          "creator": "Florida Parks After Dark",
+          "sourceURL": "https://www.youtube.com/watch?v=E-7YdRB6kWU&t=539s"
         }
       ]
     },
@@ -6195,7 +6545,11 @@
       "roomTypeID": "room-one-bedroom-villa",
       "buildingID": null,
       "urls": [
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-one-bedroom-villa/tour-635e55d2ebb6.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-one-bedroom-villa/tour-635e55d2ebb6.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-one-bedroom-villa/tour-2bd759bad7b8.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-one-bedroom-villa/tour-fd8ed3063465.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-one-bedroom-villa/tour-66ca8e3e2c17.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-one-bedroom-villa/tour-bf2ce53964dc.jpg"
       ],
       "credits": [
         {
@@ -6203,6 +6557,31 @@
           "sourceName": "YouTube",
           "creator": "Good Times with the Goodings",
           "sourceURL": "https://www.youtube.com/watch?v=ZcoZw6iF_vw&t=211s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-one-bedroom-villa/tour-2bd759bad7b8.jpg",
+          "sourceName": "YouTube",
+          "creator": "The Magical McDs",
+          "sourceURL": "https://www.youtube.com/watch?v=d5JPAFM0msk&t=108s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-one-bedroom-villa/tour-fd8ed3063465.jpg",
+          "sourceName": "YouTube",
+          "creator": "The Magical McDs",
+          "sourceURL": "https://www.youtube.com/watch?v=d5JPAFM0msk&t=192s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-one-bedroom-villa/tour-66ca8e3e2c17.jpg",
+          "sourceName": "YouTube",
+          "creator": "LottoViews",
+          "sourceURL": "https://www.youtube.com/watch?v=hdJDgtHT5no&t=76s",
+          "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-one-bedroom-villa/tour-bf2ce53964dc.jpg",
+          "sourceName": "YouTube",
+          "creator": "RON ON THE GO",
+          "sourceURL": "https://www.youtube.com/watch?v=RzcoRC8gWLI&t=182s"
         }
       ]
     },
@@ -6264,7 +6643,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-two-bedroom-villa/tour-f6c5d5f75116.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-two-bedroom-villa/tour-5ae2c88704e1.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-two-bedroom-villa/tour-173b94876b2f.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-two-bedroom-villa/tour-173b94876b2f.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-two-bedroom-villa/tour-70eec29f9d56.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-two-bedroom-villa/tour-6e3a654e91eb.jpg"
       ],
       "credits": [
         {
@@ -6284,6 +6665,18 @@
           "sourceName": "YouTube",
           "creator": "DIS Our Dream",
           "sourceURL": "https://www.youtube.com/watch?v=LxBSk25wvxs&t=67s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-two-bedroom-villa/tour-70eec29f9d56.jpg",
+          "sourceName": "YouTube",
+          "creator": "The Lee Crew",
+          "sourceURL": "https://www.youtube.com/watch?v=sUuBaPrkabo&t=165s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/OKW/room-two-bedroom-villa/tour-6e3a654e91eb.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Clubhouse",
+          "sourceURL": "https://www.youtube.com/watch?v=Nvg5clzjv9w&t=850s"
         }
       ]
     },
@@ -6293,7 +6686,10 @@
       "buildingID": null,
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-deluxe-studio/tour-8b94b3bb6247.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-deluxe-studio/tour-0cc2702aaad7.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-deluxe-studio/tour-0cc2702aaad7.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-deluxe-studio/tour-b026c563f1b1.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-deluxe-studio/tour-c7908fa716dd.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-deluxe-studio/tour-d23238d3b2f9.jpg"
       ],
       "credits": [
         {
@@ -6307,6 +6703,24 @@
           "sourceName": "YouTube",
           "creator": "Mama Cheaps",
           "sourceURL": "https://www.youtube.com/watch?v=twjUg9DXy2o&t=170s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-deluxe-studio/tour-b026c563f1b1.jpg",
+          "sourceName": "YouTube",
+          "creator": "Wander The Bubble",
+          "sourceURL": "https://www.youtube.com/watch?v=kvc6yfRgCsc&t=38s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-deluxe-studio/tour-c7908fa716dd.jpg",
+          "sourceName": "YouTube",
+          "creator": "Wander The Bubble",
+          "sourceURL": "https://www.youtube.com/watch?v=kvc6yfRgCsc&t=50s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-deluxe-studio/tour-d23238d3b2f9.jpg",
+          "sourceName": "YouTube",
+          "creator": "Wander The Bubble",
+          "sourceURL": "https://www.youtube.com/watch?v=kvc6yfRgCsc&t=55s"
         }
       ]
     },
@@ -6317,7 +6731,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-one-bedroom-villa/tour-a2bf0afe063f.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-one-bedroom-villa/tour-31d7aee4203d.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-one-bedroom-villa/tour-c841baa1996c.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-one-bedroom-villa/tour-c841baa1996c.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-one-bedroom-villa/tour-7a72e1845812.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-one-bedroom-villa/tour-2b8af193c60b.jpg"
       ],
       "credits": [
         {
@@ -6337,6 +6753,18 @@
           "sourceName": "YouTube",
           "creator": "MickeyTravelsLLC",
           "sourceURL": "https://www.youtube.com/watch?v=d8AiWXKHmHY&t=47s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-one-bedroom-villa/tour-7a72e1845812.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=E5sh8bCiHQM&t=116s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-one-bedroom-villa/tour-2b8af193c60b.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=E5sh8bCiHQM&t=82s"
         }
       ]
     },
@@ -6346,7 +6774,10 @@
       "buildingID": null,
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-fe8f5a83a312.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-1819f0673412.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-1819f0673412.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-30d05ad12edc.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-dc26d38d1c54.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-b19bab9cb2e9.jpg"
       ],
       "credits": [
         {
@@ -6362,6 +6793,24 @@
           "creator": "Allison Lancaster | Loving Living Lancaster",
           "sourceURL": "https://www.youtube.com/watch?v=8F1olyP7z9M&t=28s",
           "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-30d05ad12edc.jpg",
+          "sourceName": "YouTube",
+          "creator": "EYNTK • Travel, Food, Lifestyle & After Hours",
+          "sourceURL": "https://www.youtube.com/watch?v=-yMkicLNxyM&t=20s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-dc26d38d1c54.jpg",
+          "sourceName": "YouTube",
+          "creator": "EYNTK • Travel, Food, Lifestyle & After Hours",
+          "sourceURL": "https://www.youtube.com/watch?v=-yMkicLNxyM&t=171s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-b19bab9cb2e9.jpg",
+          "sourceName": "YouTube",
+          "creator": "EYNTK • Travel, Food, Lifestyle & After Hours",
+          "sourceURL": "https://www.youtube.com/watch?v=-yMkicLNxyM&t=98s"
         }
       ]
     },
@@ -6373,7 +6822,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-two-bedroom-bungalow/tour-4f9f5ffd056a.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-two-bedroom-bungalow/tour-7c11d891b629.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-two-bedroom-bungalow/tour-95cc0fcfebba.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-two-bedroom-bungalow/tour-c3a5e2628116.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-two-bedroom-bungalow/tour-c3a5e2628116.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-two-bedroom-bungalow/tour-88194f370880.jpg"
       ],
       "credits": [
         {
@@ -6399,6 +6849,12 @@
           "sourceName": "YouTube",
           "creator": "Florida Parks After Dark",
           "sourceURL": "https://www.youtube.com/watch?v=-qJTM43ne7s&t=139s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-two-bedroom-bungalow/tour-88194f370880.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=c07y8XsIV9I&t=475s"
         }
       ]
     },
@@ -6410,7 +6866,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-deluxe-studio/tour-e4fe44cc24a3.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-deluxe-studio/tour-60a2d5c7918a.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-deluxe-studio/tour-6b477f7e4e06.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-deluxe-studio/tour-7bea4eadf96e.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-deluxe-studio/tour-7bea4eadf96e.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-deluxe-studio/tour-919bf3324dc5.jpg"
       ],
       "credits": [
         {
@@ -6436,6 +6893,12 @@
           "sourceName": "YouTube",
           "creator": "The Kingdom Insider",
           "sourceURL": "https://www.youtube.com/watch?v=MX9d_dRyDyk&t=27s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-deluxe-studio/tour-919bf3324dc5.jpg",
+          "sourceName": "YouTube",
+          "creator": "PharmDis95",
+          "sourceURL": "https://www.youtube.com/watch?v=a1IN8NtE2Oo&t=159s"
         }
       ]
     },
@@ -6446,7 +6909,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-one-bedroom-villa/tour-eb9d116b936f.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-one-bedroom-villa/tour-b9516aeedc40.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-one-bedroom-villa/tour-b3678f9b8e52.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-one-bedroom-villa/tour-b3678f9b8e52.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-one-bedroom-villa/tour-aca3261ac2c0.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-one-bedroom-villa/tour-5d0ea7ac8b43.jpg"
       ],
       "credits": [
         {
@@ -6466,6 +6931,18 @@
           "sourceName": "YouTube",
           "creator": "Rament Media",
           "sourceURL": "https://www.youtube.com/watch?v=4akN-_8dILo&t=190s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-one-bedroom-villa/tour-aca3261ac2c0.jpg",
+          "sourceName": "YouTube",
+          "creator": "Good Times with the Goodings",
+          "sourceURL": "https://www.youtube.com/watch?v=pgA-51QVsS0&t=186s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-one-bedroom-villa/tour-5d0ea7ac8b43.jpg",
+          "sourceName": "YouTube",
+          "creator": "Good Times with the Goodings",
+          "sourceURL": "https://www.youtube.com/watch?v=pgA-51QVsS0&t=264s"
         }
       ]
     },
@@ -6476,7 +6953,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-three-bedroom-treehouse-villa/tour-40feb66c88a7.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-three-bedroom-treehouse-villa/tour-deebcaa0f98a.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-three-bedroom-treehouse-villa/tour-66ba82c0448f.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-three-bedroom-treehouse-villa/tour-66ba82c0448f.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-three-bedroom-treehouse-villa/tour-54d572c986dc.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-three-bedroom-treehouse-villa/tour-44a5ea8a19d3.jpg"
       ],
       "credits": [
         {
@@ -6497,6 +6976,18 @@
           "creator": "Disney Travel Professionals",
           "sourceURL": "https://www.youtube.com/watch?v=eFp6y33br4c&t=143s",
           "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-three-bedroom-treehouse-villa/tour-54d572c986dc.jpg",
+          "sourceName": "YouTube",
+          "creator": "Vincenzo’s Vlogs",
+          "sourceURL": "https://www.youtube.com/watch?v=BTgLwAcfyA4&t=1545s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-three-bedroom-treehouse-villa/tour-44a5ea8a19d3.jpg",
+          "sourceName": "YouTube",
+          "creator": "Vincenzo’s Vlogs",
+          "sourceURL": "https://www.youtube.com/watch?v=BTgLwAcfyA4&t=48s"
         }
       ]
     },
@@ -6507,7 +6998,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-two-bedroom-villa/tour-d29dd653470b.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-two-bedroom-villa/tour-0440c8befe8b.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-two-bedroom-villa/tour-e43a563e528b.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-two-bedroom-villa/tour-e43a563e528b.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-two-bedroom-villa/tour-f1aa9b1c6d5c.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-two-bedroom-villa/tour-5d15831eeeed.jpg"
       ],
       "credits": [
         {
@@ -6527,6 +7020,18 @@
           "sourceName": "YouTube",
           "creator": "Our Pride Rock",
           "sourceURL": "https://www.youtube.com/watch?v=g0Z4RLTALqY&t=165s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-two-bedroom-villa/tour-f1aa9b1c6d5c.jpg",
+          "sourceName": "YouTube",
+          "creator": "The Mouselets",
+          "sourceURL": "https://www.youtube.com/watch?v=TL5QOxsuppE&t=10s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/SSR/room-two-bedroom-villa/tour-5d15831eeeed.jpg",
+          "sourceName": "YouTube",
+          "creator": "The Mouselets",
+          "sourceURL": "https://www.youtube.com/watch?v=TL5QOxsuppE&t=80s"
         }
       ]
     },
@@ -6538,7 +7043,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-one-bedroom-villa/tour-c6b2915aadfb.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-one-bedroom-villa/tour-169c6b05926d.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-one-bedroom-villa/tour-68161c05f075.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-one-bedroom-villa/tour-50df782214b4.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-one-bedroom-villa/tour-50df782214b4.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-one-bedroom-villa/tour-0e1a1e24ec5d.jpg"
       ],
       "credits": [
         {
@@ -6564,6 +7070,12 @@
           "sourceName": "YouTube",
           "creator": "Erin’s Travels and Beyond",
           "sourceURL": "https://www.youtube.com/watch?v=XKxNIAtWuoE&t=174s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-one-bedroom-villa/tour-0e1a1e24ec5d.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=d70YfXxs_50&t=188s"
         }
       ]
     },
@@ -6573,7 +7085,10 @@
       "buildingID": null,
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-three-bedroom-beach-cottage/tour-a5e01014c010.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-three-bedroom-beach-cottage/tour-df83ce9af104.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-three-bedroom-beach-cottage/tour-df83ce9af104.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-three-bedroom-beach-cottage/tour-c6f452d7fae3.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-three-bedroom-beach-cottage/tour-fe2add5a0711.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-three-bedroom-beach-cottage/tour-97fcf8d9cffa.jpg"
       ],
       "credits": [
         {
@@ -6587,6 +7102,24 @@
           "sourceName": "YouTube",
           "creator": "The Park Hoppers",
           "sourceURL": "https://www.youtube.com/watch?v=EHVzkNKbD_8&t=485s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-three-bedroom-beach-cottage/tour-c6f452d7fae3.jpg",
+          "sourceName": "YouTube",
+          "creator": "A Little More Adventure",
+          "sourceURL": "https://www.youtube.com/watch?v=Z0ene4lV7qM&t=527s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-three-bedroom-beach-cottage/tour-fe2add5a0711.jpg",
+          "sourceName": "YouTube",
+          "creator": "A Little More Adventure",
+          "sourceURL": "https://www.youtube.com/watch?v=Z0ene4lV7qM&t=533s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VB/room-three-bedroom-beach-cottage/tour-97fcf8d9cffa.jpg",
+          "sourceName": "YouTube",
+          "creator": "Monorail Central",
+          "sourceURL": "https://www.youtube.com/watch?v=8f9M5IMR_pQ&t=1535s"
         }
       ]
     },
@@ -6595,7 +7128,11 @@
       "roomTypeID": "room-duo-studio",
       "buildingID": null,
       "urls": [
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-duo-studio/tour-14f02cddff8f.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-duo-studio/tour-14f02cddff8f.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-duo-studio/tour-8ab8f15e54f6.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-duo-studio/tour-447d6782468e.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-duo-studio/tour-ea80a3a85b9c.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-duo-studio/tour-ae9d29d93d4a.jpg"
       ],
       "credits": [
         {
@@ -6603,6 +7140,30 @@
           "sourceName": "YouTube",
           "creator": "Louis and Nicole",
           "sourceURL": "https://www.youtube.com/watch?v=ogHiwZJvkjc&t=111s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-duo-studio/tour-8ab8f15e54f6.jpg",
+          "sourceName": "YouTube",
+          "creator": "Paul & Ashley ",
+          "sourceURL": "https://www.youtube.com/watch?v=nWhUl9MMiog&t=15s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-duo-studio/tour-447d6782468e.jpg",
+          "sourceName": "YouTube",
+          "creator": "Paul & Ashley ",
+          "sourceURL": "https://www.youtube.com/watch?v=nWhUl9MMiog&t=216s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-duo-studio/tour-ea80a3a85b9c.jpg",
+          "sourceName": "YouTube",
+          "creator": "Paul & Ashley ",
+          "sourceURL": "https://www.youtube.com/watch?v=nWhUl9MMiog&t=251s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-duo-studio/tour-ae9d29d93d4a.jpg",
+          "sourceName": "YouTube",
+          "creator": "A Little More Adventure",
+          "sourceURL": "https://www.youtube.com/watch?v=KF6jbMNkUr4&t=208s"
         }
       ]
     },
@@ -6614,7 +7175,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-deluxe-studio/tour-b7d7a1b1867b.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-deluxe-studio/tour-466dc218eb43.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-deluxe-studio/tour-876193858606.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-deluxe-studio/tour-0bc3cd7b593e.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-deluxe-studio/tour-0bc3cd7b593e.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-deluxe-studio/tour-cf00938cea3f.jpg"
       ],
       "credits": [
         {
@@ -6641,6 +7203,12 @@
           "creator": "Luvs 2 Travel",
           "sourceURL": "https://www.youtube.com/watch?v=pEdiJKBtnZk&t=265s",
           "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-deluxe-studio/tour-cf00938cea3f.jpg",
+          "sourceName": "YouTube",
+          "creator": "Luvs 2 Travel",
+          "sourceURL": "https://www.youtube.com/watch?v=pEdiJKBtnZk&t=550s"
         }
       ]
     },
@@ -6649,7 +7217,11 @@
       "roomTypeID": "room-garden-room-duo-studio",
       "buildingID": null,
       "urls": [
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-duo-studio/tour-55b18dd0e350.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-duo-studio/tour-55b18dd0e350.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-duo-studio/tour-901f2afccf3b.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-duo-studio/tour-72e9a98ecc39.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-duo-studio/tour-36720242f794.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-duo-studio/tour-e7244c16290f.jpg"
       ],
       "credits": [
         {
@@ -6657,6 +7229,30 @@
           "sourceName": "YouTube",
           "creator": "JessAndJoeTravels",
           "sourceURL": "https://www.youtube.com/watch?v=J-hTOpj9EyQ&t=145s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-duo-studio/tour-901f2afccf3b.jpg",
+          "sourceName": "YouTube",
+          "creator": "The Neverland Nurse",
+          "sourceURL": "https://www.youtube.com/watch?v=Bpiom8ns6co&t=44s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-duo-studio/tour-72e9a98ecc39.jpg",
+          "sourceName": "YouTube",
+          "creator": "The Neverland Nurse",
+          "sourceURL": "https://www.youtube.com/watch?v=Bpiom8ns6co&t=79s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-duo-studio/tour-36720242f794.jpg",
+          "sourceName": "YouTube",
+          "creator": "The Neverland Nurse",
+          "sourceURL": "https://www.youtube.com/watch?v=Bpiom8ns6co&t=84s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-garden-room-duo-studio/tour-e7244c16290f.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Clubhouse",
+          "sourceURL": "https://www.youtube.com/watch?v=K5ZJ1zppnBI&t=100s"
         }
       ]
     },
@@ -6730,7 +7326,11 @@
       "roomTypeID": "room-deluxe-studio",
       "buildingID": null,
       "urls": [
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-deluxe-studio/tour-e765bb3257d4.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-deluxe-studio/tour-e765bb3257d4.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-deluxe-studio/tour-efe3f14f34e3.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-deluxe-studio/tour-ab51a85b5bec.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-deluxe-studio/tour-a016c92f0792.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-deluxe-studio/tour-dc3127d01275.jpg"
       ],
       "credits": [
         {
@@ -6738,6 +7338,30 @@
           "sourceName": "YouTube",
           "creator": "Pixie Dust PhD",
           "sourceURL": "https://www.youtube.com/watch?v=VotGz4UrmJM&t=90s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-deluxe-studio/tour-efe3f14f34e3.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=skfFodhQ7O0&t=198s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-deluxe-studio/tour-ab51a85b5bec.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=skfFodhQ7O0&t=408s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-deluxe-studio/tour-a016c92f0792.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=YM4oM9AIUxQ&t=104s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-deluxe-studio/tour-dc3127d01275.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=YM4oM9AIUxQ&t=592s"
         }
       ]
     },
@@ -6790,7 +7414,11 @@
       "roomTypeID": "room-three-bedroom-grand-villa",
       "buildingID": null,
       "urls": [
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-three-bedroom-grand-villa/tour-278f6f4429b9.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-three-bedroom-grand-villa/tour-278f6f4429b9.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-three-bedroom-grand-villa/tour-0b7fa1084c7c.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-three-bedroom-grand-villa/tour-1ad062289ade.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-three-bedroom-grand-villa/tour-be1b48af80dd.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-three-bedroom-grand-villa/tour-9c6a340645b3.jpg"
       ],
       "credits": [
         {
@@ -6799,6 +7427,30 @@
           "creator": "RylJake",
           "sourceURL": "https://www.youtube.com/watch?v=ESKQNU8dXFA&t=38s",
           "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-three-bedroom-grand-villa/tour-0b7fa1084c7c.jpg",
+          "sourceName": "YouTube",
+          "creator": "Lisaland",
+          "sourceURL": "https://www.youtube.com/watch?v=om45W3qpivQ&t=978s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-three-bedroom-grand-villa/tour-1ad062289ade.jpg",
+          "sourceName": "YouTube",
+          "creator": "Lisaland",
+          "sourceURL": "https://www.youtube.com/watch?v=om45W3qpivQ&t=703s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-three-bedroom-grand-villa/tour-be1b48af80dd.jpg",
+          "sourceName": "YouTube",
+          "creator": "Lisaland",
+          "sourceURL": "https://www.youtube.com/watch?v=om45W3qpivQ&t=990s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-three-bedroom-grand-villa/tour-9c6a340645b3.jpg",
+          "sourceName": "YouTube",
+          "creator": "Lisaland",
+          "sourceURL": "https://www.youtube.com/watch?v=om45W3qpivQ&t=766s"
         }
       ]
     },
@@ -6807,7 +7459,11 @@
       "roomTypeID": "room-two-bedroom-villa",
       "buildingID": null,
       "urls": [
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-two-bedroom-villa/tour-2bece215c8ed.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-two-bedroom-villa/tour-2bece215c8ed.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-two-bedroom-villa/tour-5ffb46d9f75d.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-two-bedroom-villa/tour-72a556b70679.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-two-bedroom-villa/tour-1313ec069a16.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-two-bedroom-villa/tour-651af363a91b.jpg"
       ],
       "credits": [
         {
@@ -6815,6 +7471,32 @@
           "sourceName": "YouTube",
           "creator": "Empty Nesters Traveling",
           "sourceURL": "https://www.youtube.com/watch?v=eUbi38f-gKc&t=220s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-two-bedroom-villa/tour-5ffb46d9f75d.jpg",
+          "sourceName": "YouTube",
+          "creator": "Vacation Club Loans",
+          "sourceURL": "https://www.youtube.com/watch?v=EIC_Q1yEHAc&t=275s",
+          "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-two-bedroom-villa/tour-72a556b70679.jpg",
+          "sourceName": "YouTube",
+          "creator": "Vacation Club Loans",
+          "sourceURL": "https://www.youtube.com/watch?v=EIC_Q1yEHAc&t=260s",
+          "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-two-bedroom-villa/tour-1313ec069a16.jpg",
+          "sourceName": "YouTube",
+          "creator": "The Luna Family",
+          "sourceURL": "https://www.youtube.com/watch?v=K5VVBhERF54&t=228s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-two-bedroom-villa/tour-651af363a91b.jpg",
+          "sourceName": "YouTube",
+          "creator": "The Luna Family",
+          "sourceURL": "https://www.youtube.com/watch?v=K5VVBhERF54&t=311s"
         }
       ]
     },
@@ -6825,7 +7507,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-one-bedroom-villa/tour-fe8da9fe505e.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-one-bedroom-villa/tour-43dc16a545ec.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-one-bedroom-villa/tour-04942990ee8b.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-one-bedroom-villa/tour-04942990ee8b.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-one-bedroom-villa/tour-7bce096ba9cd.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-one-bedroom-villa/tour-44d84536510c.jpg"
       ],
       "credits": [
         {
@@ -6845,6 +7529,18 @@
           "sourceName": "YouTube",
           "creator": "Florida Parks After Dark",
           "sourceURL": "https://www.youtube.com/watch?v=otznu6kmxXk&t=34s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-one-bedroom-villa/tour-7bce096ba9cd.jpg",
+          "sourceName": "YouTube",
+          "creator": "626OhanaCA",
+          "sourceURL": "https://www.youtube.com/watch?v=oPuaq4laHts&t=229s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-one-bedroom-villa/tour-44d84536510c.jpg",
+          "sourceName": "YouTube",
+          "creator": "Monorail Central",
+          "sourceURL": "https://www.youtube.com/watch?v=HwAnQUvtqdE&t=1104s"
         }
       ]
     },
@@ -6902,7 +7598,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-deluxe-studio/tour-e63bde3199cb.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-deluxe-studio/tour-8781c1881f06.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-deluxe-studio/tour-c84c1d03a086.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-deluxe-studio/tour-407e3a0a289b.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-deluxe-studio/tour-407e3a0a289b.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-deluxe-studio/tour-013cf30863d0.jpg"
       ],
       "credits": [
         {
@@ -6928,6 +7625,12 @@
           "sourceName": "YouTube",
           "creator": "Our Z Roll",
           "sourceURL": "https://www.youtube.com/watch?v=sk0OXXfXkAE&t=137s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-deluxe-studio/tour-013cf30863d0.jpg",
+          "sourceName": "YouTube",
+          "creator": "L & R Dreaming",
+          "sourceURL": "https://www.youtube.com/watch?v=v5ErkuVL02Y&t=112s"
         }
       ]
     },
@@ -6939,7 +7642,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-one-bedroom-villa/tour-b42fd6fcc4fd.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-one-bedroom-villa/tour-c1993f885924.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-one-bedroom-villa/tour-fc18ae0c8257.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-one-bedroom-villa/tour-484eee00ac9b.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-one-bedroom-villa/tour-484eee00ac9b.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-one-bedroom-villa/tour-4cb64ec4e8d7.jpg"
       ],
       "credits": [
         {
@@ -6969,6 +7673,12 @@
           "creator": "TheMagicForLess",
           "sourceURL": "https://www.youtube.com/watch?v=LQwJGlzOX2E&t=77s",
           "modificationNote": "Cropped for display."
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BCV/room-one-bedroom-villa/tour-4cb64ec4e8d7.jpg",
+          "sourceName": "YouTube",
+          "creator": "Theme Park Vistas",
+          "sourceURL": "https://www.youtube.com/watch?v=ISQwHwi0Jug&t=16s"
         }
       ]
     },
@@ -6980,7 +7690,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-one-bedroom-villa/tour-6b52016651fe.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-one-bedroom-villa/tour-5750bb056bba.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-one-bedroom-villa/tour-71b1960cdbac.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-one-bedroom-villa/tour-08db4f135900.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-one-bedroom-villa/tour-08db4f135900.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-one-bedroom-villa/tour-140fe6ed33c8.jpg"
       ],
       "credits": [
         {
@@ -7006,6 +7717,13 @@
           "sourceName": "YouTube",
           "creator": "Theme Park Vistas",
           "sourceURL": "https://www.youtube.com/watch?v=4oUkhH6TbTk&t=65s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BRV/room-one-bedroom-villa/tour-140fe6ed33c8.jpg",
+          "sourceName": "YouTube",
+          "creator": "WDW Magazine",
+          "sourceURL": "https://www.youtube.com/watch?v=wGoYuzqcHvw&t=69s",
+          "modificationNote": "Cropped for display."
         }
       ]
     },
@@ -7016,7 +7734,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-deluxe-studio/tour-8e1a9db226aa.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-deluxe-studio/tour-f8678d99480a.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-deluxe-studio/tour-7c6edd9049b5.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-deluxe-studio/tour-7c6edd9049b5.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-deluxe-studio/tour-786bca30d9f4.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-deluxe-studio/tour-1462d5fb4c56.jpg"
       ],
       "credits": [
         {
@@ -7036,6 +7756,18 @@
           "sourceName": "YouTube",
           "creator": "Mouse Ears and Monorails",
           "sourceURL": "https://www.youtube.com/watch?v=scO6stslnJM&t=73s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-deluxe-studio/tour-786bca30d9f4.jpg",
+          "sourceName": "YouTube",
+          "creator": "Ryan \"Ryno\" Clavin",
+          "sourceURL": "https://www.youtube.com/watch?v=jW5ezLtPkrg&t=477s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/BWV/room-deluxe-studio/tour-1462d5fb4c56.jpg",
+          "sourceName": "YouTube",
+          "creator": "Magical Adventures Inc.",
+          "sourceURL": "https://www.youtube.com/watch?v=lJ_VHS-a2wA&t=257s"
         }
       ]
     },
@@ -7135,7 +7867,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-duo-studio/tour-cd8a257ca231.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-duo-studio/tour-7c2dafc737ff.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-duo-studio/tour-cd345b172a83.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-duo-studio/tour-6fa591b5c667.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-duo-studio/tour-6fa591b5c667.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-duo-studio/tour-6d34aefd76d3.jpg"
       ],
       "credits": [
         {
@@ -7161,6 +7894,12 @@
           "sourceName": "YouTube",
           "creator": "MouseSteps / JWL Media",
           "sourceURL": "https://www.youtube.com/watch?v=Z7__DBLmU5U&t=58s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-duo-studio/tour-6d34aefd76d3.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=FLtIFq27oPw&t=26s"
         }
       ]
     },
@@ -7365,7 +8104,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-deluxe-studio/tour-ab31a4439e1d.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-deluxe-studio/tour-1c3f32b18dec.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-deluxe-studio/tour-3395921f882d.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-deluxe-studio/tour-3395921f882d.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-deluxe-studio/tour-ecbe72d90015.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-deluxe-studio/tour-001a688fcabf.jpg"
       ],
       "credits": [
         {
@@ -7385,6 +8126,18 @@
           "sourceName": "YouTube",
           "creator": "Kaleidoscope Kristy",
           "sourceURL": "https://www.youtube.com/watch?v=mm5-4NgMTIY&t=405s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-deluxe-studio/tour-ecbe72d90015.jpg",
+          "sourceName": "YouTube",
+          "creator": "Danielle Warren Travel",
+          "sourceURL": "https://www.youtube.com/watch?v=pk74DxOrMn4&t=240s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-deluxe-studio/tour-001a688fcabf.jpg",
+          "sourceName": "YouTube",
+          "creator": "Danielle Warren Travel",
+          "sourceURL": "https://www.youtube.com/watch?v=pk74DxOrMn4&t=55s"
         }
       ]
     },
@@ -7490,7 +8243,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/jambo/tour-37c238cda8f0.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/jambo/tour-10e656856809.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/jambo/tour-a4a7b7c78e04.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/jambo/tour-a4a7b7c78e04.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/jambo/tour-4d13fce7c19b.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/jambo/tour-2284277a1c06.jpg"
       ],
       "credits": [
         {
@@ -7510,6 +8265,18 @@
           "sourceName": "YouTube",
           "creator": "DaddyDiz AKA Chris Scott",
           "sourceURL": "https://www.youtube.com/watch?v=64paaPO2fEg&t=142s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/jambo/tour-4d13fce7c19b.jpg",
+          "sourceName": "YouTube",
+          "creator": "TouringPlans",
+          "sourceURL": "https://www.youtube.com/watch?v=d-NlyAmDUDI&t=37s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AKV/room-one-bedroom-villa/jambo/tour-2284277a1c06.jpg",
+          "sourceName": "YouTube",
+          "creator": "TouringPlans",
+          "sourceURL": "https://www.youtube.com/watch?v=d-NlyAmDUDI&t=53s"
         }
       ]
     },
@@ -7747,7 +8514,9 @@
       "urls": [
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-deluxe-studio/tour-c8660b7c9461.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-deluxe-studio/tour-829a2e7e841c.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-deluxe-studio/tour-4e57f0ec2396.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-deluxe-studio/tour-4e57f0ec2396.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-deluxe-studio/tour-632032f6237b.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-deluxe-studio/tour-8c4023a77e8a.jpg"
       ],
       "credits": [
         {
@@ -7767,6 +8536,18 @@
           "sourceName": "YouTube",
           "creator": "xPeriencedTravel",
           "sourceURL": "https://www.youtube.com/watch?v=m7wvOZb5Nsg&t=44s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-deluxe-studio/tour-632032f6237b.jpg",
+          "sourceName": "YouTube",
+          "creator": "WDW News Today",
+          "sourceURL": "https://www.youtube.com/watch?v=1ZkxUP9I84M&t=26s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VDH/room-deluxe-studio/tour-8c4023a77e8a.jpg",
+          "sourceName": "YouTube",
+          "creator": "WDW News Today",
+          "sourceURL": "https://www.youtube.com/watch?v=1ZkxUP9I84M&t=35s"
         }
       ]
     },
@@ -7831,7 +8612,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-two-bedroom-villa/tour-c5230f17d224.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-two-bedroom-villa/tour-987afd79944f.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-two-bedroom-villa/tour-47a7d158ab22.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-two-bedroom-villa/tour-2f89e975f71a.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-two-bedroom-villa/tour-2f89e975f71a.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-two-bedroom-villa/tour-8e34948594ae.jpg"
       ],
       "credits": [
         {
@@ -7857,6 +8639,12 @@
           "sourceName": "YouTube",
           "creator": "The Mouselets",
           "sourceURL": "https://www.youtube.com/watch?v=4gcayxEaJqw&t=378s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGF/room-two-bedroom-villa/tour-8e34948594ae.jpg",
+          "sourceName": "YouTube",
+          "creator": "A Little More Adventure",
+          "sourceURL": "https://www.youtube.com/watch?v=8wPHvwvmjhk&t=836s"
         }
       ]
     },
@@ -7868,7 +8656,8 @@
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-one-bedroom-villa/tour-f3fbfa1d5406.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-one-bedroom-villa/tour-2aa2f49cf3cd.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-one-bedroom-villa/tour-bbc5aa31458c.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-one-bedroom-villa/tour-87398b1d17a8.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-one-bedroom-villa/tour-87398b1d17a8.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-one-bedroom-villa/tour-5ec3a0f3ebba.jpg"
       ],
       "credits": [
         {
@@ -7894,6 +8683,12 @@
           "sourceName": "YouTube",
           "creator": "Sunshine Squirrel",
           "sourceURL": "https://www.youtube.com/watch?v=wLMNKIxGvt8&t=5s"
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/AUL/room-one-bedroom-villa/tour-5ec3a0f3ebba.jpg",
+          "sourceName": "YouTube",
+          "creator": "DaHawaii Moms",
+          "sourceURL": "https://www.youtube.com/watch?v=pYnNRmtmdFw&t=266s"
         }
       ]
     },
