@@ -547,7 +547,7 @@
     "source": "https://wdwnt.com/2021/09/photos-video-new-mary-blair-and-tomorrowland-inspired-lobby-opens-disneys-contemporary-resort/",
     "sourceImageURL": "https://r2-media.wdwnt.com/2021/09/contemporary-resort-lobby-16-7879864-1200x900.jpg",
     "aspectRatio": 0.9392265193370166,
-    "artist": null,
+    "artist": "Joey Chou",
     "officialTitle": null,
     "artType": "mural",
     "characters": [],
@@ -562,7 +562,8 @@
     "locationVerified": true,
     "enabled": true,
     "referenceURLs": [
-      "https://wdwnt.com/2021/09/photos-video-new-mary-blair-and-tomorrowland-inspired-lobby-opens-disneys-contemporary-resort/"
+      "https://wdwnt.com/2021/09/photos-video-new-mary-blair-and-tomorrowland-inspired-lobby-opens-disneys-contemporary-resort/",
+      "https://sites.disney.com/lifeatdisney/employee-stories/2025/08/06/meet-joey-chou-the-artist-behind-the-art-inside-bay-lake-tower-at-disneys-contemporary-resort/"
     ]
   },
   {
@@ -1957,7 +1958,7 @@
     "image": "crab-in-the-current-afa8d68d81.jpg",
     "source": "https://www.youtube.com/watch?v=5ZMkkAmTJ7c&t=190s",
     "aspectRatio": 1.7777777777777777,
-    "artist": null,
+    "artist": "Maria Apelo Cruz",
     "officialTitle": null,
     "artType": "wall art",
     "characters": [
@@ -1976,7 +1977,11 @@
     "lookClosely": "Look for Tamatoa’s golden claws hidden in the swirling blue patterns.",
     "artisticInspiration": null,
     "artworkStory": null,
-    "roomTypeID": null
+    "roomTypeID": null,
+    "referenceURLs": [
+      "https://wdwnt.com/2024/12/tour-dvc-island-tower-lobby-gardens-polynesian/",
+      "https://wdwnt.com/2024/11/dvc-sweepstakes-series-polynesian-island-tower/"
+    ]
   },
   {
     "id": "PVB-island-navigator",
@@ -2046,7 +2051,7 @@
     "image": "patterns-above-the-lobby-03407497f7.jpg",
     "source": "https://www.youtube.com/watch?v=IZR-Ea18REw&t=19s",
     "aspectRatio": 1.9393939393939394,
-    "artist": null,
+    "artist": "Dalani Tanahy",
     "officialTitle": null,
     "artType": "architectural detail",
     "characters": [],
@@ -2063,7 +2068,11 @@
     "lookClosely": "Compare the repeating patterns in the triangles between the beams.",
     "artisticInspiration": null,
     "artworkStory": null,
-    "roomTypeID": null
+    "roomTypeID": null,
+    "referenceURLs": [
+      "https://www.forbes.com/sites/lauramanske/2019/07/11/aloha-hawaii-how-beautiful-aulani-disney-resort-can-make-you-smile/",
+      "https://aulanihawaii.com/aulani-showcases-one-of-the-worlds-largest-private-collections-of-contemporary-hawaiian-art/"
+    ]
   },
   {
     "id": "BRV-carved-figures",
@@ -2075,7 +2084,7 @@
     "image": "carved-figures-6c81d6e5d4.jpg",
     "source": "https://www.youtube.com/watch?v=OOM9bIsrrX0&t=55s",
     "aspectRatio": 1.0925925925925926,
-    "artist": null,
+    "artist": "Duane Pasco",
     "officialTitle": null,
     "artType": "carving",
     "characters": [],
@@ -2092,7 +2101,10 @@
     "lookClosely": "Follow the stack of carved faces toward the rafters.",
     "artisticInspiration": null,
     "artworkStory": null,
-    "roomTypeID": null
+    "roomTypeID": null,
+    "referenceURLs": [
+      "https://www.wildernesslodgesite.com/content/read-wilderness-lodge-totem-poles/"
+    ]
   },
   {
     "id": "RIV-a-dance-of-color",
@@ -2916,7 +2928,7 @@
     "image": "friends-at-the-mercantile-31d4f25c47.jpg",
     "source": "https://www.resortsgal.com/blog/mercantile-merchandise-2024/",
     "aspectRatio": 1.5,
-    "artist": null,
+    "artist": "William Robertson",
     "officialTitle": null,
     "artType": "carving",
     "characters": [
@@ -2940,7 +2952,9 @@
     "roomTypeID": null,
     "referenceURLs": [
       "https://www.resortsgal.com/blog/mercantile-merchandise-2024/",
-      "https://www.resortsgal.com/wp-content/uploads/disney-wilderness-lodge-mercantile-gift-shop.jpg"
+      "https://www.resortsgal.com/wp-content/uploads/disney-wilderness-lodge-mercantile-gift-shop.jpg",
+      "https://mouseplanet.com/the-wilderness-lodge-saga-part-two/6678/",
+      "https://yourfirstvisit.net/2015/08/07/a-friday-visit-with-jim-korkis-wilderness-lodge-sculptor-william-robertson/"
     ]
   },
   {
@@ -4171,7 +4185,7 @@
     "image": "the-ewa-arch-7dfb2fb883.jpg",
     "source": "https://disneydreamco.com/the-art-and-culture-of-aulani/",
     "aspectRatio": 0.7329670329670329,
-    "artist": null,
+    "artist": "Doug Tolentino",
     "officialTitle": null,
     "artType": "mural",
     "characters": [],
@@ -4191,7 +4205,9 @@
     "roomTypeID": null,
     "referenceURLs": [
       "https://disneydreamco.com/the-art-and-culture-of-aulani/",
-      "https://disneydreamco.com/wp-content/uploads/2019/07/IMG-2769.jpg"
+      "https://disneydreamco.com/wp-content/uploads/2019/07/IMG-2769.jpg",
+      "https://aulanihawaii.com/aulani-showcases-one-of-the-worlds-largest-private-collections-of-contemporary-hawaiian-art/",
+      "https://press-files.anu.edu.au/downloads/press/n2159/pdf/book.pdf#page=196"
     ]
   },
   {
@@ -4204,7 +4220,7 @@
     "image": "the-wai-anae-arch-cb94cfd06d.jpg",
     "source": "https://disneydreamco.com/the-art-and-culture-of-aulani/",
     "aspectRatio": 0.7329670329670329,
-    "artist": null,
+    "artist": "Doug Tolentino",
     "officialTitle": null,
     "artType": "mural",
     "characters": [],
@@ -4224,7 +4240,9 @@
     "roomTypeID": null,
     "referenceURLs": [
       "https://disneydreamco.com/the-art-and-culture-of-aulani/",
-      "https://disneydreamco.com/wp-content/uploads/2019/07/IMG-2767.jpg"
+      "https://disneydreamco.com/wp-content/uploads/2019/07/IMG-2767.jpg",
+      "https://aulanihawaii.com/aulani-showcases-one-of-the-worlds-largest-private-collections-of-contemporary-hawaiian-art/",
+      "https://press-files.anu.edu.au/downloads/press/n2159/pdf/book.pdf#page=196"
     ]
   },
   {
@@ -5897,7 +5915,7 @@
     "image": "dancing-bears-539cc57d18.jpg",
     "source": "https://www.skywaytowonderland.com/art-of-the-craft-tour-at-disneys-grand-californian-hotel-spa/",
     "aspectRatio": 1.4184397163120568,
-    "artist": null,
+    "artist": "Susan Dannenfelser",
     "officialTitle": null,
     "artType": "relief",
     "characters": [],
@@ -5917,7 +5935,8 @@
     "roomTypeID": null,
     "referenceURLs": [
       "https://www.skywaytowonderland.com/art-of-the-craft-tour-at-disneys-grand-californian-hotel-spa/",
-      "https://www.skywaytowonderland.com/wp-content/uploads/2018/05/GCH-Reception-1.jpg"
+      "https://www.skywaytowonderland.com/wp-content/uploads/2018/05/GCH-Reception-1.jpg",
+      "https://www.dwell.com/article/lobby-of-the-grand-californian-hotel-disneyland-arts-and-crafts-design-ad70be49-a3a182f6"
     ]
   },
   {
@@ -6825,7 +6844,7 @@
     "source": "https://www.resortsgal.com/disneys-wilderness-lodge/hidden-spots/",
     "sourceImageURL": "https://www.resortsgal.com/wp-content/uploads/wood-carvings-lobby-ceiling.jpg",
     "aspectRatio": 1.5,
-    "artist": null,
+    "artist": "William Robertson",
     "officialTitle": null,
     "artType": "wood carving",
     "characters": [],
@@ -6840,7 +6859,9 @@
     "enabled": true,
     "referenceURLs": [
       "https://www.resortsgal.com/disneys-wilderness-lodge/hidden-spots/",
-      "https://www.resortsgal.com/wp-content/uploads/wood-carvings-lobby-ceiling.jpg"
+      "https://www.resortsgal.com/wp-content/uploads/wood-carvings-lobby-ceiling.jpg",
+      "https://mouseplanet.com/the-wilderness-lodge-saga-part-two/6678/",
+      "https://yourfirstvisit.net/2015/08/07/a-friday-visit-with-jim-korkis-wilderness-lodge-sculptor-william-robertson/"
     ]
   },
   {
@@ -7610,7 +7631,7 @@
     "source": "https://www.resortsgal.com/disneys-wilderness-lodge/carolwood-pacific-railway-room/",
     "sourceImageURL": "https://www.resortsgal.com/wp-content/uploads/carolwood-railway-room-walt-disney-painting.jpg",
     "aspectRatio": 0.9065934065934066,
-    "artist": null,
+    "artist": "Bob Byerley",
     "officialTitle": null,
     "artType": "painting",
     "characters": [],
@@ -7625,7 +7646,9 @@
     "enabled": true,
     "referenceURLs": [
       "https://www.resortsgal.com/disneys-wilderness-lodge/carolwood-pacific-railway-room/",
-      "https://www.resortsgal.com/wp-content/uploads/carolwood-railway-room-walt-disney-painting.jpg"
+      "https://www.resortsgal.com/wp-content/uploads/carolwood-railway-room-walt-disney-painting.jpg",
+      "https://mouseplanet.com/iron-spike-room/451/",
+      "https://mouseplanet.com/the-wilderness-lodge-saga-part-two/6678/"
     ]
   },
   {
