@@ -1,0 +1,167 @@
+[
+  {
+    "id": "RIV-lanterns",
+    "resort": "Riviera Resort",
+    "title": "Floating Lanterns",
+    "location": "Skyliner walkway",
+    "directions": "From the resort, follow the signs for the Skyliner. Look up inside the arched walkway to see the lanterns overhead.",
+    "detail": "Follow the lanterns from the water to the castle. Small changes in the colors of the glass tiles make the light appear to ripple.",
+    "image": "lanterns-a1efa8c5bc.jpg",
+    "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=143s",
+    "aspectRatio": 1.7769002961500493
+  },
+  {
+    "id": "RIV-cafe",
+    "resort": "Riviera Resort",
+    "title": "Le Petit Café at Night",
+    "location": "Le Petit Café",
+    "directions": "Visit Le Petit Café just off the main lobby. Look for the nighttime street scene inside the café.",
+    "detail": "Look for the yellow glow of the café against the deep blue sky. Can you spot the little figures in the street?",
+    "image": "cafe-3cdba19dc4.jpg",
+    "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=42s",
+    "aspectRatio": 1.7769002961500493
+  },
+  {
+    "id": "RIV-castle",
+    "resort": "Riviera Resort",
+    "title": "Castle at Dusk",
+    "location": "Guest corridors",
+    "directions": "Look for the castle paintings along the guest room corridors during your stay.",
+    "detail": "Trace the outline of the towers against the pink clouds, then look for the tiny lights in the windows.",
+    "image": "castle-60b63d1f33.jpg",
+    "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=86s",
+    "aspectRatio": 1.7769002961500493
+  },
+  {
+    "id": "RIV-flight",
+    "resort": "Riviera Resort",
+    "title": "Flight to Never Land",
+    "location": "Skyliner walkway",
+    "directions": "On the path to the Skyliner, look high on the opposite side of the arch from the lantern mosaic.",
+    "detail": "Follow the golden ship across the blue glass. Stand back to see how the scene follows the curve of the arch.",
+    "image": "flight-19c6e8843a.jpg",
+    "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=150s",
+    "aspectRatio": 1.7769002961500493
+  },
+  {
+    "id": "RIV-garden",
+    "resort": "Riviera Resort",
+    "title": "Painting in Provence",
+    "location": "Topolino’s Terrace",
+    "directions": "Inside the rooftop restaurant, look for the landscape paintings near the dining area. Dining access may be required.",
+    "detail": "Look for Mickey painting outdoors among the rows of lavender. Notice the tiny landscape on his canvas.",
+    "image": "garden-2cc45b1120.jpg",
+    "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=125s",
+    "aspectRatio": 1.7769002961500493
+  },
+  {
+    "id": "RIV-pines",
+    "resort": "Riviera Resort",
+    "title": "Beyond the Pines",
+    "location": "Guest corridors",
+    "directions": "Look for the castle studies along the guest room hallways. Exact floor unconfirmed.",
+    "detail": "Look through the dark trees for the pale towers in the distance.",
+    "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=92s",
+    "image": "pines-fdbee4f269.jpg",
+    "aspectRatio": 1.7769002961500493
+  },
+  {
+    "id": "RIV-forest",
+    "resort": "Riviera Resort",
+    "title": "The Castle Bridge",
+    "location": "Guest corridors",
+    "directions": "Look for the castle studies along the guest room hallways. Exact floor unconfirmed.",
+    "detail": "Follow the bridge across the ravine toward the tall central tower.",
+    "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=97s",
+    "image": "forest-2667f2fd93.jpg",
+    "aspectRatio": 1.3949394939493949
+  },
+  {
+    "id": "RIV-clearing",
+    "resort": "Riviera Resort",
+    "title": "View Through the Clearing",
+    "location": "Guest corridors",
+    "directions": "Look for the castle studies along the guest room hallways. Exact floor unconfirmed.",
+    "detail": "Compare the golden sky with the cooler light in the other castle studies.",
+    "source": "https://www.youtube.com/watch?v=TvIEVAkfpdc&t=105s",
+    "image": "clearing-8be49d14e5.jpg",
+    "aspectRatio": 1.7769002961500493
+  },
+  {
+    "id": "RIV-portraits",
+    "resort": "Riviera Resort",
+    "title": "Coffee with Minnie",
+    "location": "Resort shop",
+    "directions": "Look beside the clothing display in the resort shop. Displays can change.",
+    "detail": "Look for the red bow and the tiny café table.",
+    "source": "https://www.youtube.com/watch?v=0rfInMPag5Y&t=13s",
+    "image": "portraits-4005df4a4f.jpg",
+    "aspectRatio": 0.8047138047138047
+  },
+  {
+    "id": "RIV-coast",
+    "resort": "Riviera Resort",
+    "title": "Village by the Sea",
+    "location": "Deluxe Studio",
+    "directions": "Above the sofa on the fold-down bed cabinet. Room layouts vary.",
+    "detail": "Look for the tiny buildings at the water’s edge.",
+    "source": "https://www.youtube.com/watch?v=0rfInMPag5Y&t=44s",
+    "image": "coast-011dcabf2f.jpg",
+    "aspectRatio": 1.25434439178515
+  },
+  {
+    "id": "RIV-sun",
+    "resort": "Riviera Resort",
+    "title": "Dinner at Sunset",
+    "location": "One-Bedroom Villa",
+    "directions": "Look beside the shower in the bathroom, above the toilet.",
+    "detail": "Follow the circles of color from the horizon to the top of the sky.",
+    "source": "https://www.youtube.com/watch?v=9JCsQyEWAJY&t=292s",
+    "image": "sun-11c4610cb0.jpg",
+    "aspectRatio": 1.7029360967184801
+  },
+  {
+    "id": "RIV-fruit",
+    "resort": "Riviera Resort",
+    "title": "Fruit Still Life",
+    "location": "Two-Bedroom Villa",
+    "directions": "Beside the dining nook, near the kitchen. Decor may vary.",
+    "detail": "Look for the different shapes and colors on the table.",
+    "source": "https://www.youtube.com/watch?v=JHUy3N5oODg&t=216s",
+    "image": "fruit-16e13e2752.jpg",
+    "aspectRatio": 1.3221476510067114
+  },
+  {
+    "id": "RIV-poster",
+    "resort": "Riviera Resort",
+    "title": "Concert Poster",
+    "location": "Two-Bedroom Villa",
+    "directions": "On the bedroom wall near the doorway. Decor may vary.",
+    "detail": "Look for the dark silhouette against the pale background.",
+    "source": "https://www.youtube.com/watch?v=JHUy3N5oODg&t=113s",
+    "image": "poster-47ae8a3799.jpg",
+    "aspectRatio": 1.011513157894737
+  },
+  {
+    "id": "RIV-clock",
+    "resort": "Riviera Resort",
+    "title": "A Clock and a Teapot",
+    "location": "Three-Bedroom Grand Villa",
+    "directions": "Above the headboard in the main bedroom. Decor may vary.",
+    "detail": "Look for the smiling faces on the clock and teapot.",
+    "source": "https://www.youtube.com/watch?v=Xdasxw2wKLA&t=115s",
+    "image": "clock-439cd74cf1.jpg",
+    "aspectRatio": 1.591792656587473
+  },
+  {
+    "id": "RIV-london",
+    "resort": "Riviera Resort",
+    "title": "Flying over London",
+    "location": "Tower Studio",
+    "directions": "Look behind the fold-down bed when it is open. Decor may vary.",
+    "detail": "Follow the figures above the rooftops.",
+    "source": "https://www.youtube.com/watch?v=_C1H_qMWT8w&t=329s",
+    "image": "london-b3d291e0e7.jpg",
+    "aspectRatio": 1.1593264248704662
+  }
+]
