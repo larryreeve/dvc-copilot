@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 16,
+  "dataVersion": 17,
   "updatedAt": "2026-12-22",
   "rooms": [
     {
@@ -3332,7 +3332,7 @@
         "kitchen": "Kitchenette with a small fridge and microwave",
         "laundry": "Shared laundry facilities at the resort",
         "maximumGuests": 4,
-        "layoutNote": "Value category at Jambo House. Confirm the reserved layout with Disney.",
+        "layoutNote": "Photos show a representative Jambo House room. Your Value room may have a different layout. Value category at Jambo House. Confirm the reserved layout with Disney.",
         "sources": [
           {
             "title": "Disney room information",
@@ -3376,7 +3376,7 @@
         "kitchen": "Full kitchen",
         "laundry": "Washer and dryer in the villa",
         "maximumGuests": 4,
-        "layoutNote": "Value category at Jambo House. Confirm the reserved layout with Disney.",
+        "layoutNote": "Photos show a representative Jambo House room. Your Value room may have a different layout. Value category at Jambo House. Confirm the reserved layout with Disney.",
         "sources": [
           {
             "title": "Disney room information",
@@ -3415,7 +3415,7 @@
         "kitchen": "Full kitchen",
         "laundry": "Washer and dryer in the villa",
         "maximumGuests": null,
-        "layoutNote": "Two-bedroom lock-off category. Check Disney’s current room details for beds, facilities and guest limits.",
+        "layoutNote": "Photos show a representative Jambo House room. Your Value room may have a different layout. Two-bedroom lock-off category. Check Disney’s current room details for beds, facilities and guest limits.",
         "sources": [
           {
             "title": "Disney room information",
@@ -4281,14 +4281,14 @@
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-T0-g01-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-T0-g02-16x9.jpg",
         "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/dam/disney-world/resorts/riviera-resort/rates-rooms/room-T0-g03-16x9.jpg",
-        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=14&crop=.10,.82,.45,.14"
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=14&crop=.09,.58,.46,.27"
       ],
       "artworkURLs": [
-        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=14&crop=.10,.82,.45,.14"
+        "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=14&crop=.09,.58,.46,.27"
       ],
       "credits": [
         {
-          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=14&crop=.10,.82,.45,.14",
+          "imageURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf#page=14&crop=.09,.58,.46,.27",
           "sourceName": "Disney",
           "sourceURL": "https://cdn1.parksmedia.wdprapps.disney.com/media/dvc/catalog/FY24_RivieraProductBrochure.pdf",
           "copyright": "Disney",
@@ -4607,36 +4607,68 @@
       "roomTypeID": "room-deluxe-studio",
       "buildingID": null,
       "urls": [
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/migration/grand-californian/dvcresorts-villasgrandcalifornian-rooms-points-story-deluxestudio.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-deluxe-studio/tour-dc3127d01275.jpg"
       ],
-      "artworkURLs": []
+      "artworkURLs": [],
+      "credits": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-deluxe-studio/tour-dc3127d01275.jpg",
+          "sourceName": "YouTube",
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=YM4oM9AIUxQ&t=592s"
+        }
+      ]
     },
     {
       "resortID": "VGC",
       "roomTypeID": "room-one-bedroom-villa",
       "buildingID": null,
       "urls": [
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/migration/grand-californian/dvcresorts-villasgrandcalifornian-roomspoints-story-2br-villa.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-one-bedroom-villa/tour-5ccba3f8d0ea.jpg"
       ],
-      "artworkURLs": []
+      "artworkURLs": [],
+      "credits": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-one-bedroom-villa/tour-5ccba3f8d0ea.jpg",
+          "sourceName": "YouTube",
+          "creator": "We Don’t Wear Ears",
+          "sourceURL": "https://www.youtube.com/watch?v=QheNaZmLaKo&t=187s"
+        }
+      ]
     },
     {
       "resortID": "VGC",
       "roomTypeID": "room-three-bedroom-grand-villa",
       "buildingID": null,
       "urls": [
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/migration/grand-californian/dvcresorts-villasgrandcalifornian-roomspoints-story-3br-grand-villa.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-three-bedroom-grand-villa/tour-be1b48af80dd.jpg"
       ],
-      "artworkURLs": []
+      "artworkURLs": [],
+      "credits": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-three-bedroom-grand-villa/tour-be1b48af80dd.jpg",
+          "sourceName": "YouTube",
+          "creator": "Lisaland",
+          "sourceURL": "https://www.youtube.com/watch?v=om45W3qpivQ&t=990s"
+        }
+      ]
     },
     {
       "resortID": "VGC",
       "roomTypeID": "room-two-bedroom-villa",
       "buildingID": null,
       "urls": [
-        "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1200/675/75/vision-dam/digital/parks-platform/parks-standard-assets/disney-vacation-club/migration/grand-californian/dvcresorts-villasgrandcalifornian-roomspoints-story-2br-villa.jpg"
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-two-bedroom-villa/tour-1313ec069a16.jpg"
       ],
-      "artworkURLs": []
+      "artworkURLs": [],
+      "credits": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/VGC/room-two-bedroom-villa/tour-1313ec069a16.jpg",
+          "sourceName": "YouTube",
+          "creator": "The Luna Family",
+          "sourceURL": "https://www.youtube.com/watch?v=K5VVBhERF54&t=228s"
+        }
+      ]
     },
     {
       "resortID": "VGF",
@@ -6773,26 +6805,24 @@
       "roomTypeID": "room-island-tower-two-bedroom-penthouse-villa",
       "buildingID": null,
       "urls": [
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-fe8f5a83a312.jpg",
-        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-1819f0673412.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-b17e24151474.jpg",
+        "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-86216a149c41.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-30d05ad12edc.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-dc26d38d1c54.jpg",
         "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-b19bab9cb2e9.jpg"
       ],
       "credits": [
         {
-          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-fe8f5a83a312.jpg",
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-b17e24151474.jpg",
           "sourceName": "YouTube",
-          "creator": "Allison Lancaster | Loving Living Lancaster",
-          "sourceURL": "https://www.youtube.com/watch?v=8F1olyP7z9M&t=45s",
-          "modificationNote": "Cropped for display."
+          "creator": "EYNTK • Travel, Food, Lifestyle & After Hours",
+          "sourceURL": "https://www.youtube.com/watch?v=-yMkicLNxyM&t=130s"
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-1819f0673412.jpg",
+          "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-86216a149c41.jpg",
           "sourceName": "YouTube",
-          "creator": "Allison Lancaster | Loving Living Lancaster",
-          "sourceURL": "https://www.youtube.com/watch?v=8F1olyP7z9M&t=28s",
-          "modificationNote": "Cropped for display."
+          "creator": "DVC Fan",
+          "sourceURL": "https://www.youtube.com/watch?v=Q3zdRKcDnsU&t=110s"
         },
         {
           "imageURL": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/room-images/PVB/room-island-tower-two-bedroom-penthouse-villa/tour-30d05ad12edc.jpg",
