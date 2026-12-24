@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "version": 4,
+  "topics": [
+    {
+      "id": "start",
+      "title": "Getting started",
+      "icon": "sparkles",
+      "items": [
+        {
+          "id": "first",
+          "question": "How do I plan my first stay?",
+          "answer": "Open Find a stay. Choose dates if you know when you want to travel, or points if you have a budget. Select a result to review the room and nightly costs.",
+          "keywords": "begin new"
+        },
+        {
+          "id": "account",
+          "question": "Do I need a Disney account?",
+          "answer": "No. You can explore stays before buying points. DVC Copilot doesn’t connect to your Disney account, check live availability or book rooms.",
+          "keywords": "member sign in reservation"
+        },
+        {
+          "id": "data",
+          "question": "What can I save in My DVC?",
+          "answer": "Keep favorite rooms, reminders and home resorts together. Your plans are stored locally. Before switching devices, review Privacy & data and keep a separate record of important details.",
+          "keywords": "backup sync transfer"
+        }
+      ]
+    },
+    {
+      "id": "searchGuide",
+      "title": "Find a stay",
+      "icon": "magnifyingglass",
+      "items": [
+        {
+          "id": "splitSearch",
+          "question": "What is a split stay?",
+          "answer": "A split stay divides one trip between two resorts. Turn on Include split stays to see options that require changing resorts during your trip.",
+          "keywords": "move hotels two resorts"
+        },
+        {
+          "id": "mode",
+          "question": "Should I search by dates or points?",
+          "answer": "Dates compares costs for a trip length. Points shows how many nights fit your budget. If your annual allotment appears, replace it with what you actually have available.",
+          "keywords": "budget balance"
+        },
+        {
+          "id": "flex",
+          "question": "How do flexible dates work?",
+          "answer": "The window applies to check-in only. Compare up to 30 nights with published costs for each night. Spring is March–May, summer June–August, fall September–November and winter December–February. Winter starts in the year you select.",
+          "keywords": "season spring fall"
+        },
+        {
+          "id": "filter",
+          "question": "How do I narrow the results?",
+          "answer": "Open Resorts and choose a destination to select its resorts. Adjust individual resorts or choose Any resort to include them all. Check guests and rooms if a result is missing.",
+          "keywords": "filters area occupancy"
+        },
+        {
+          "id": "favorite",
+          "question": "Why does a favorite cost more?",
+          "answer": "A favorite room matches that room type. The resort’s lowest price may be a studio while your favorite is a villa. Favorite the whole resort to include all room types.",
+          "keywords": "favorites cheapest"
+        },
+        {
+          "id": "rank",
+          "question": "What determines the top result?",
+          "answer": "Dates highlights the lowest total. Points favors more nights, then fewer points and a closer check-in. Results use published charts. Confirm availability with Disney.",
+          "keywords": "ranking availability"
+        }
+      ]
+    },
+    {
+      "id": "calendarGuide",
+      "title": "Points calendar",
+      "icon": "calendar",
+      "items": [
+        {
+          "id": "night",
+          "question": "How do I read a day?",
+          "answer": "The large number is the date. The smaller number marked pts is the nightly cost. Shaded dates mark the lowest nightly cost this month.",
+          "keywords": "nightly chart"
+        },
+        {
+          "id": "select",
+          "question": "How do I select or change dates?",
+          "answer": "Choose a resort and room. Tap check-in, then checkout. The checkout night costs nothing. Use Clear to start over or Review stay to see the breakdown.",
+          "keywords": "reset change"
+        },
+        {
+          "id": "lower",
+          "question": "Can I find cheaper dates?",
+          "answer": "Find lower-point dates checks nearby arrivals within seven days for the same room and length. A saving must reach both 3 points and 5%. Search all resorts to compare other rooms on your dates.",
+          "keywords": "savings flexible"
+        }
+      ]
+    },
+    {
+      "id": "saved",
+      "title": "Save and compare stays",
+      "icon": "bookmark",
+      "items": [
+        {
+          "id": "save",
+          "question": "Does saving book a room?",
+          "answer": "No. Saving keeps a plan on this device. Confirm availability and complete your reservation with Disney.",
+          "keywords": "booking reservations"
+        },
+        {
+          "id": "compare",
+          "question": "How do I compare two stays?",
+          "answer": "Open Saved stays and choose Compare stays. Select two plans. Use Replace to change one side. Check night counts and room sizes before choosing the lower total.",
+          "keywords": "replace similar"
+        },
+        {
+          "id": "overlap",
+          "question": "Why are my planned points so high?",
+          "answer": "Overlapping trips can count toward the total together. Compare alternatives and archive the unused plan. Keep both if you need both reservations.",
+          "keywords": "duplicate totals"
+        },
+        {
+          "id": "archive",
+          "question": "Where did my stay go?",
+          "answer": "Check Past for completed trips and Archived for plans you put aside. Restore an archived stay to return it to the date-based list.",
+          "keywords": "missing upcoming"
+        }
+      ]
+    },
+    {
+      "id": "ownership",
+      "title": "Home resorts and ownership",
+      "icon": "house",
+      "items": [
+        {
+          "id": "home",
+          "question": "How do I add a home resort?",
+          "answer": "Open My home resorts and add the resort, annual points and use-year month from your contract. Enter separate contracts separately. Check the deed end year against your documents.",
+          "keywords": "contract expiration"
+        },
+        {
+          "id": "year",
+          "question": "Which use year applies?",
+          "answer": "Select the home resort for the points you intend to use. If your contracts have different use years, check each separately. Annual points are an allotment, not a live balance.",
+          "keywords": "multiple contracts"
+        },
+        {
+          "id": "deadlines",
+          "question": "Where are my banking and expiration dates?",
+          "answer": "Open Point deadlines and select a home resort or use-year month. Review both deadlines and confirm them with Disney before acting.",
+          "keywords": "expire expiry"
+        },
+        {
+          "id": "bank",
+          "question": "How many points could I bank?",
+          "answer": "In Banking calculator, enter the eligible balance and select stays you plan to fund. Check which stays are already deducted to avoid counting them twice. Complete banking with Disney.",
+          "keywords": "banked banking rollover"
+        },
+        {
+          "id": "borrow",
+          "question": "Will I need to borrow points?",
+          "answer": "In Borrowing calculator, choose your stay and enter usable points. Review the shortfall and next year’s estimate. Confirm eligibility with Disney before borrowing.",
+          "keywords": "borrowed borrowing"
+        },
+        {
+          "id": "dues",
+          "question": "How are annual dues calculated?",
+          "answer": "Each resort’s points are multiplied by its published rate. The combined change compares annual totals for the same holdings. Actual bills can include adjustments.",
+          "keywords": "fees trends history"
+        },
+        {
+          "id": "addon",
+          "question": "What does an add-on cost?",
+          "answer": "Select a resort and extra points in Add-on dues calculator. The estimate covers additional dues only. Purchase price and closing costs are separate.",
+          "keywords": "fees purchase"
+        }
+      ]
+    },
+    {
+      "id": "reminders",
+      "title": "Reminders and notifications",
+      "icon": "bell",
+      "items": [
+        {
+          "id": "stay",
+          "question": "How do I change one stay’s alerts?",
+          "answer": "In My reminders, select the stay. Use the switch to turn an alert off or back on. Tap the reminder to edit its timing. Tap the trash icon to delete a reminder from this stay only. To remove a default across trips, open Default stay reminders.",
+          "keywords": "pause edit remove delete trash"
+        },
+        {
+          "id": "received",
+          "question": "What happens when I tap an alert?",
+          "answer": "Tap a notification to see Reminder details. Mark it done or choose Remind me later. Snooze uses local time. Stay reminders can be snoozed through check-in day in Eastern time. In My reminders, open Completed to undo a completion before clearing history.",
+          "keywords": "snooze received notification completed undo"
+        },
+        {
+          "id": "default",
+          "question": "Can I reuse reminders?",
+          "answer": "Set up default stay reminders for recurring tasks. Check existing alerts before adding another. If a duplicate is flagged, compare the names, dates and times.",
+          "keywords": "duplicates every stay"
+        },
+        {
+          "id": "owner",
+          "question": "How do I set ownership reminders?",
+          "answer": "Open Point deadlines, choose a use year and select banking or point expiration. Check the dates and alert times before saving.",
+          "keywords": "banking expiration"
+        },
+        {
+          "id": "permission",
+          "question": "Why didn’t I get a notification?",
+          "answer": "Check that the reminder is scheduled and its date is still ahead. Allow notifications in Settings and check Focus. Reopen My reminders and verify the scheduled time.",
+          "keywords": "missing denied permissions alerts"
+        }
+      ]
+    },
+    {
+      "id": "suggestions",
+      "title": "Personalized suggestions",
+      "icon": "lightbulb",
+      "items": [
+        {
+          "id": "why",
+          "question": "Why am I seeing this?",
+          "answer": "Suggestions use details such as your dates, room, points and saved plans. Open the suggestion’s menu and choose Why am I seeing this? for its specific reason.",
+          "keywords": "recommendations"
+        },
+        {
+          "id": "hide",
+          "question": "How do I hide or restore a suggestion?",
+          "answer": "Use the suggestion’s menu to hide it. Open Manage suggestions to restore one or all hidden items. This leaves your saved plans intact.",
+          "keywords": "unhide undo reset"
+        },
+        {
+          "id": "fixed",
+          "question": "What if my dates are fixed?",
+          "answer": "Use Manage suggestions to adjust date flexibility or turn off suggestions. You can change these choices later.",
+          "keywords": "disable recommendations"
+        }
+      ]
+    },
+    {
+      "id": "widgetGuide",
+      "title": "Home Screen widgets",
+      "icon": "rectangle.on.rectangle",
+      "items": [
+        {
+          "id": "widget",
+          "question": "How do I add a widget?",
+          "answer": "Touch and hold the Home Screen. Tap Edit, then Add Widget (or + on older versions). Search for DVC Copilot, swipe to choose a widget and tap Add Widget, then Done.",
+          "keywords": "setup"
+        },
+        {
+          "id": "widgetLinks",
+          "question": "What happens when I tap a widget?",
+          "answer": "Tap the countdown for stay details. A bell opens a scheduled reminder. A calendar opens a planning date. Tap an ownership deadline to edit its alerts or the heading to review ownership reminders. A deadline stays visible through its due date after the last alert.",
+          "keywords": "alerts countdown banking expiration widgets"
+        },
+        {
+          "id": "pin",
+          "question": "How do I show a specific stay?",
+          "answer": "Open Saved stays, select an upcoming stay and choose More → Pin this stay to widget. Save an upcoming trip if the countdown is empty.",
+          "keywords": "countdown"
+        },
+        {
+          "id": "stack",
+          "question": "How do I show ownership alerts?",
+          "answer": "Schedule alerts in Point deadlines and add Ownership reminders. To stack the two widgets, drag one onto the other.",
+          "keywords": "stack banking"
+        },
+        {
+          "id": "refresh",
+          "question": "Why hasn’t my widget updated?",
+          "answer": "Open the app to check your upcoming stay or scheduled alerts. iOS controls refresh timing, so changes can take time to appear.",
+          "keywords": "empty missing stale"
+        }
+      ]
+    }
+  ]
+}
