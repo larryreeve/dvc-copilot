@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 20,
+  "dataVersion": 21,
   "updatedAt": "2026-12-24",
   "resortProfiles": {
     "AKV": {
@@ -51,8 +51,7 @@
           "source": "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/dining/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     },
     "BCV": {
       "area": "EPCOT",
@@ -108,8 +107,7 @@
           "source": "https://disneyworld.disney.go.com/resorts/beach-club-resort/dining/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     },
     "BLT": {
       "area": "Magic Kingdom",
@@ -162,8 +160,7 @@
           "source": "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/dining/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     },
     "BRV": {
       "area": "Magic Kingdom",
@@ -225,8 +222,7 @@
           "source": "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     },
     "BWV": {
       "area": "EPCOT",
@@ -275,17 +271,7 @@
           "source": "https://disneyworld.disney.go.com/resorts/boardwalk-villas/dining/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": [
-        {
-          "priority": "pools",
-          "start": "2027-01-11",
-          "end": "2027-04-30",
-          "message": "Luna Park Pool closed Jan 11 through April 2027. Two leisure pools remain. Confirm reopening with Disney.",
-          "source": "https://disneyworld.disney.go.com/recreation/board-walk-inn/pools-board-walk-inn/",
-          "checkedOn": "2026-12-24"
-        }
-      ]
+      }
     },
     "CCV": {
       "area": "Magic Kingdom",
@@ -347,8 +333,7 @@
           "source": "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     },
     "CFW": {
       "area": "Magic Kingdom",
@@ -405,8 +390,7 @@
           "source": "https://disneyworld.disney.go.com/resorts/dvc-cabins-at-fort-wilderness-resort/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     },
     "OKW": {
       "area": "Disney Springs",
@@ -462,8 +446,7 @@
           "source": "https://disneyworld.disney.go.com/resorts/old-key-west-resort/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     },
     "PVB": {
       "area": "Magic Kingdom",
@@ -519,8 +502,7 @@
           "source": "https://disneyworld.disney.go.com/resorts/polynesian-resort/dining/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     },
     "RIV": {
       "area": "EPCOT",
@@ -576,17 +558,7 @@
           "source": "https://disneyworld.disney.go.com/resorts/riviera-resort/dining/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": [
-        {
-          "priority": "travel",
-          "start": "2027-01-24",
-          "end": "2027-01-30",
-          "message": "Skyliner closed Jan 24–30, 2027. Use Disney buses.",
-          "source": "https://disneyworld.disney.go.com/skyliner/",
-          "checkedOn": "2026-12-24"
-        }
-      ]
+      }
     },
     "SSR": {
       "area": "Disney Springs",
@@ -642,8 +614,7 @@
           "source": "https://disneyworld.disney.go.com/resorts/saratoga-springs-resort-and-spa/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     },
     "VGF": {
       "area": "Magic Kingdom",
@@ -697,8 +668,7 @@
           "source": "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/dining/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     },
     "VGC": {
       "area": "Disneyland",
@@ -753,8 +723,7 @@
           "source": "https://disneyland.disney.go.com/hotels/grand-californian-hotel/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     },
     "VDH": {
       "area": "Disneyland",
@@ -810,8 +779,7 @@
           "source": "https://disneyland.disney.go.com/hotels/disneyland-hotel/dining/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     },
     "AUL": {
       "area": "Ko Olina, Hawai‘i",
@@ -864,8 +832,7 @@
           "source": "https://www.disneyaulani.com/jp/sdcdn1/sdparksmedia/sdwdprapps/ddisney/media/aulani-resort/pdf/menus/makahiki-restaurant/disneyaulani-makahiki-3-course-breakfast-menu.pdf#page=1",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     },
     "HHI": {
       "area": "South Carolina",
@@ -914,8 +881,7 @@
           "source": "https://hiltonhead.disney.go.com/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     },
     "VB": {
       "area": "Florida coast",
@@ -970,8 +936,7 @@
           "source": "https://verobeach.disney.go.com/",
           "checkedOn": "2026-12-24"
         }
-      },
-      "notices": []
+      }
     }
   },
   "rooms": [
