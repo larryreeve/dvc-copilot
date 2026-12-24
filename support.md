@@ -1,6 +1,6 @@
 # DVC Copilot Support
 
-For help, tap the **ⓘ** button on Home, then choose **Send feedback**. Include your app version, what you tried and what happened. The feedback form does not collect a reply address. For a public conversation, [open a GitHub issue](https://github.com/larryreeve/dvc-copilot/issues). Keep personal information, membership numbers and reservation details out of public reports.
+For help, tap the **ⓘ** button on Home, then choose **Send feedback**. Include your app version, what you tried and what happened. The feedback form does not collect a reply address. Keep personal information, membership numbers and reservation details out of reports.
 
 ## Explore resorts
 
