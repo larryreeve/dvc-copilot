@@ -1,12 +1,12 @@
 # DVC Copilot Privacy Policy
 
-Effective December 13, 2026
+Effective December 23, 2026
 
 DVC Copilot is an independently developed planning app. You can use it without creating an account. It includes no advertising, tracking, or third-party analytics SDKs.
 
 ## Information stored on your device
 
-DVC Copilot stores your saved stays, notes, search details and reminder settings on your device. Ownership tools within the app can also save your use-year month, resort selections, annual point amounts, dues rate choices and add-on estimates. My dues and the Add-on dues calculator reuse the same resort entries. You can edit or remove them in either tool.
+DVC Copilot stores your saved stays, notes, search details and reminder settings on your device. Ownership tools within the app can also save your use-year month, resort selections, annual point amounts, dues rate choices and add-on estimates. My dues and the Add-on dues calculator reuse the same resort entries. You can edit or remove those entries in My home resorts.
 
 You do not need to provide Disney credentials, membership numbers or contract documents. The app does not sign in to Disney or retrieve your account balances. Your personal planning entries are not automatically sent to the developer.
 
@@ -16,7 +16,7 @@ Your device’s backup settings may include this information. Deleting the app r
 
 The app shares information with its widgets through storage on your device. This includes stay identifiers, resort names, arrival dates, planning milestones, reminder labels, deadlines and alert times. If you add a widget, anyone who can see your Home Screen may see those details. Removing a widget leaves your saved stays and reminders in the app.
 
-Reminders use local notifications. You can change or remove reminders in the app and control notification permissions and previews in device Settings. Turning off notifications does not delete your saved information.
+Reminders use local notifications. Reminder history, completion and snooze choices, and artwork favorites are stored on your device. Clearing completed reminders hides them from history. Completion records may be retained locally to prevent repeat alerts. You can change or remove reminders in the app and control notification permissions and previews in device Settings. Turning off notifications does not delete your saved information.
 
 ## Optional feedback
 
@@ -26,7 +26,7 @@ The feedback form does not ask for your name or email address. Saved stays, note
 
 ## Connections to other services
 
-DVC Copilot checks remote servers for configuration and updates to planning information, including point schedules, room details and published dues rates. The app can also request room images, Disney documents and other public resources from their hosts. The requested address may identify the resort, room or year you are viewing. These requests do not include your saved stays, notes, personal point amounts or reminder settings.
+DVC Copilot checks remote servers for configuration and updates to planning information, including point schedules, room details and published dues rates. The app can also request room images, resort artwork, Disney documents and other public resources from their hosts. Images may be cached on the device to reduce repeat downloads. The requested address may identify the resort, room or year you are viewing. These requests do not include your saved stays, notes, personal point amounts or reminder settings.
 
 When room tours are enabled, the app requests video thumbnails from YouTube. YouTube receives your IP address and the video ID. Tapping a tour loads the embedded YouTube player, which receives the app identifier and may process playback activity. You can also open the video in YouTube. See [Google’s privacy policy](https://policies.google.com/privacy).
 

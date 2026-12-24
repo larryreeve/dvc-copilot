@@ -2,31 +2,43 @@
 
 For help, tap the **ⓘ** button on Home, then choose **Send feedback**. Include your app version, what you tried and what happened. The feedback form does not collect a reply address. For a public conversation, [open a GitHub issue](https://github.com/larryreeve/dvc-copilot/issues). Keep personal information, membership numbers and reservation details out of public reports.
 
+## Explore resorts
+
+From Home, open **Find my resort** and choose up to three priorities. Open **Compare resorts** to see two resorts side by side. Choose **Help me decide** to see which one better fits your priorities.
+
 ## Plan a stay
 
-On Home, choose **Find a stay by date** to compare the same dates across resorts or **Find a stay by points** to see how many nights your budget could cover. In **Points calendar**, select check-in and checkout to see nightly costs and the stay total.
+On Home, choose **Find a stay by dates** to compare the same dates across resorts or **Find a stay by points** to see how many nights your budget could cover. In **Points calendar**, select check-in and checkout to see nightly costs and the stay total.
 
 Point totals are estimates from published charts. Confirm availability, eligibility and final costs with Disney. DVC Copilot cannot book rooms or move points.
 
 ### How do I compare stays?
 
-Open a stay and tap **Add to comparison**. In **Saved stays → Manage comparison list**, choose **Find another stay** to reuse the first stay’s dates and guest count. Add a second option and choose **Compare now**. Tap **Save stay** to keep a plan and set reminders.
+Save two stays, then open **Saved stays → Compare stays**. Select the two stays to compare point totals, dates and room details. You can also start a comparison from a stay’s details.
 
 ### How do I find a room again?
 
 Open **Explore rooms**. The heart beside the resort saves the resort. The heart beside the room type saves that room at that resort. Select a favorite to revisit it, or use **Search my favorites** in Find a stay. Room photos and video tours vary by room type.
 
-## Manage reminders in version 1.2.0
+## Explore room photos and Art of DVC
 
-Go to **Saved stays → Upcoming → Manage reminders** for a future stay. Turn on a booking window or trip milestone, or choose **Explore suggested reminders**. If you already have custom tasks, choose **Add reminder**.
+In **Explore rooms**, tap the sides of a photo or swipe to move between images. Tap the center to pause or resume automatic playback. Expand the photo to zoom. Photos are representative and layouts may vary.
+
+Open **Art of DVC** from Home. Filter by resort, tap a heart to save artwork, or open a piece for location and access information. Guest rooms and some dining locations have limited access.
+
+## Manage reminders
+
+Open **Saved stays → Upcoming** and tap the bell on a stay. Turn on a booking or trip reminder, or choose **Add reminder** for a custom task.
 
 - **Every stay** reuses the same timing for current and future stays. If the alert date has passed for this trip, the reminder still applies to later trips.
 - **This stay only** lets you choose a lead time or a specific date on or before check-in.
-- To skip a shared reminder for one trip, turn off its switch on that stay. Editing its name or timing changes it for every stay.
+- To skip a shared reminder for one trip, turn off its switch on that stay. Tap the name to edit this stay or the shared default. Tap the trash icon to delete the reminder for this stay only. To delete a shared default across stays, open **My reminders → Default stay reminders**.
 
-Stay reminders use Eastern time. Once check-in day arrives, open a future stay to add pre-arrival reminders. Home shows upcoming booking, trip, custom and ownership reminders. Tap a stay reminder to open the stay.
+Tap an alert to open **Reminder details**. Choose **Mark as done** or **Remind me later**. Completing an ownership deadline stops its remaining alerts. Open **Completed** in My reminders to undo completion before clearing history.
 
-## Use Ownership in version 1.2.0
+Stay reminder setup uses Eastern time. Snooze times use your device’s local time. Choose a future time through the end of check-in day in Eastern time. Home shows reminders needing attention first, followed by upcoming alerts and stays.
+
+## Use Ownership
 
 No Disney sign-in or contract number is required. Saving a stay never deducts points.
 
@@ -50,7 +62,7 @@ Open **Ownership → Annual dues & trends → My dues**. Add your first resort a
 
 Open **Ownership → Add-on dues calculator**. Choose a resort and enter the additional annual points you are considering. Tap **Compare all resorts** to compare annual dues for the same number of points. Estimates exclude the purchase price and closing costs.
 
-**My dues** and **Add-on dues calculator** share your existing resort entries on this device. Tap a resort to edit it or use the minus button to remove it from both tools. Trying an add-on leaves your existing resorts unchanged.
+**My dues** and **Add-on dues calculator** share your existing resort entries on this device. To edit or remove a resort, open **My DVC → My home resorts** and swipe left on the resort. Trying an add-on leaves your existing resorts unchanged.
 
 ### Using an earlier version?
 
