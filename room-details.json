@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 21,
+  "dataVersion": 22,
   "updatedAt": "2026-12-24",
   "resortProfiles": {
     "AKV": {
@@ -25,7 +25,7 @@
       "family": "Hakuna Matata Playground",
       "activity": "Pumbaa’s arcade · fitness center",
       "setting": "Savanna overlooks by the lodge",
-      "poolDetail": "Jambo House pool with waterslide",
+      "poolDetail": "Uzima Springs at Jambo House and Samawati Springs with Uwanja Camp at Kidani",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/AKV/ijele-mask-5188a675b6.jpg",
       "photo": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/560/316/75/dam/wdpro-assets/places-to-stay/jambo-animal-kingdom/animal-kingdom-villas-jambo-03.jpg",
       "parking": "Overnight self-parking for hotel guests",
@@ -37,9 +37,10 @@
           "checkedOn": "2026-12-24"
         },
         "poolDetail": {
-          "value": "Jambo House pool with waterslide",
-          "source": "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/",
-          "checkedOn": "2026-12-24"
+          "value": "Uzima Springs at Jambo House and Samawati Springs with Uwanja Camp at Kidani",
+          "source": "https://disneyworld.disney.go.com/recreation/animal-kingdom-lodge/pools-animal-kingdom-lodge/",
+          "checkedOn": "2026-12-24",
+          "feature": "waterPlay"
         },
         "quickService": {
           "value": "The Mara",
@@ -76,7 +77,7 @@
       "family": "Lafferty Place Arcade",
       "activity": "Fishing · volleyball · tennis",
       "setting": "Lakeside paths by the BoardWalk",
-      "poolDetail": "Stormalong Bay water complex",
+      "poolDetail": "Stormalong Bay · lazy river and waterslide",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BCV/shells-at-sunset-aaff9f998b.jpg",
       "photo": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/560/316/75/dam/wdpro-assets/places-to-stay/beach-club-villas/beach-club-villas-01.jpg",
       "parking": "Overnight self-parking for hotel guests",
@@ -88,9 +89,10 @@
           "checkedOn": "2026-12-24"
         },
         "poolDetail": {
-          "value": "Stormalong Bay water complex",
-          "source": "https://disneyworld.disney.go.com/resorts/beach-club-villas/",
-          "checkedOn": "2026-12-24"
+          "value": "Stormalong Bay · lazy river and waterslide",
+          "source": "https://disneyworld.disney.go.com/en_CA/recreation/beach-club-resort/pools-beach-club-resort/",
+          "checkedOn": "2026-12-24",
+          "feature": "river"
         },
         "characterDining": {
           "value": "Cape May Cafe breakfast",
@@ -130,7 +132,7 @@
       "family": "The Game Station arcade",
       "activity": "Basketball · boat rentals",
       "setting": "Contemporary access near the monorail",
-      "poolDetail": "Bay Cove Pool waterslide",
+      "poolDetail": "Bay Cove Pool · waterslide and children’s water play area",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BLT/grand-canyon-bd4e69d912.jpg",
       "photo": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/560/316/75/dam/wdpro-assets/places-to-stay/bay-lake/bay-lake-tower-at-contemporary-03.jpg",
       "parking": "Overnight self-parking for hotel guests",
@@ -141,9 +143,10 @@
           "checkedOn": "2026-12-24"
         },
         "poolDetail": {
-          "value": "Bay Cove Pool waterslide",
+          "value": "Bay Cove Pool · waterslide and children’s water play area",
           "source": "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "waterPlay"
         },
         "characterDining": {
           "value": "Chef Mickey’s",
@@ -185,7 +188,7 @@
       "family": "Wilderness Lodge campfire",
       "activity": "Fishing · fitness center",
       "setting": "Wooded lakeshore at Wilderness Lodge",
-      "poolDetail": "Copper Creek Springs and Boulder Ridge Cove pools",
+      "poolDetail": "Copper Creek Springs waterslide and Boulder Ridge Cove Pool",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BRV/carved-figures-6c81d6e5d4.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BRV/carved-figures-6c81d6e5d4.jpg",
       "parking": "Overnight self-parking for hotel guests",
@@ -195,12 +198,14 @@
         "family": {
           "value": "Wilderness Lodge campfire",
           "source": "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/recreation/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "groupActivity"
         },
         "poolDetail": {
-          "value": "Copper Creek Springs and Boulder Ridge Cove pools",
+          "value": "Copper Creek Springs waterslide and Boulder Ridge Cove Pool",
           "source": "https://disneyworld.disney.go.com/en_CA/recreation/wilderness-lodge-resort/pools-wilderness-lodge-resort/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "slide"
         },
         "characterDining": {
           "value": "Story Book Dining at Artist Point",
@@ -246,7 +251,7 @@
       "family": "Community Hall games",
       "activity": "Surrey bikes · tennis",
       "setting": "Busy waterfront promenade",
-      "poolDetail": "Luna Park Pool and two leisure pools",
+      "poolDetail": "Luna Park Pool waterslide and two leisure pools",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BWV/the-lobby-chandelier-c15d967765.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BWV/the-lobby-chandelier-c15d967765.jpg",
       "parking": "Overnight self-parking for hotel guests",
@@ -254,12 +259,14 @@
         "family": {
           "value": "Community Hall games",
           "source": "https://disneyworld.disney.go.com/resorts/boardwalk-villas/recreation/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "activityRoom"
         },
         "poolDetail": {
-          "value": "Luna Park Pool and two leisure pools",
+          "value": "Luna Park Pool waterslide and two leisure pools",
           "source": "https://disneyworld.disney.go.com/recreation/board-walk-inn/pools-board-walk-inn/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "slide"
         },
         "quickService": {
           "value": "BoardWalk Deli · Pizza Window",
@@ -296,7 +303,7 @@
       "family": "Wilderness Lodge campfire",
       "activity": "Fishing · jogging trails",
       "setting": "Wooded lakeshore at Wilderness Lodge",
-      "poolDetail": "Copper Creek Springs and Boulder Ridge Cove pools",
+      "poolDetail": "Copper Creek Springs waterslide and Boulder Ridge Cove Pool",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/CCV/wildlife-in-silhouette-1029053587.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/CCV/wildlife-in-silhouette-1029053587.jpg",
       "parking": "Overnight self-parking for hotel guests",
@@ -306,12 +313,14 @@
         "family": {
           "value": "Wilderness Lodge campfire",
           "source": "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/recreation/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "groupActivity"
         },
         "poolDetail": {
-          "value": "Copper Creek Springs and Boulder Ridge Cove pools",
+          "value": "Copper Creek Springs waterslide and Boulder Ridge Cove Pool",
           "source": "https://disneyworld.disney.go.com/en_CA/recreation/wilderness-lodge-resort/pools-wilderness-lodge-resort/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "slide"
         },
         "characterDining": {
           "value": "Story Book Dining at Artist Point",
@@ -356,24 +365,26 @@
       "verified": "2026-12-24",
       "quickService": "Trail’s End",
       "tableService": "Hoop-Dee-Doo dinner show",
-      "family": "Chip ’n’ Dale campfire sing-along",
+      "family": "Pony rides for children · restrictions and fees apply",
       "activity": "Pony rides · archery",
       "setting": "Cabins spread among trees",
-      "poolDetail": "Meadow Swimmin’ Pool slide",
+      "poolDetail": "Meadow Swimmin’ Pool · slide and fort-themed water play",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/CFW/the-dragon-calliope-in-miniature-7a27aec7c9.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/CFW/the-dragon-calliope-in-miniature-7a27aec7c9.jpg",
       "parking": "Overnight self-parking for hotel guests",
       "services": "Wi-Fi · laundry services",
       "evidence": {
         "family": {
-          "value": "Chip ’n’ Dale campfire sing-along",
-          "source": "https://disneyworld.disney.go.com/resorts/dvc-cabins-at-fort-wilderness-resort/recreation/",
-          "checkedOn": "2026-12-24"
+          "value": "Pony rides for children · restrictions and fees apply",
+          "source": "https://disneyworld.disney.go.com/en_CA/recreation/campsites-at-fort-wilderness-resort/pony-rides/",
+          "checkedOn": "2026-12-24",
+          "feature": "children"
         },
         "poolDetail": {
-          "value": "Meadow Swimmin’ Pool slide",
+          "value": "Meadow Swimmin’ Pool · slide and fort-themed water play",
           "source": "https://disneyworld.disney.go.com/resorts/dvc-cabins-at-fort-wilderness-resort/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "waterPlay"
         },
         "quickService": {
           "value": "Trail’s End",
@@ -415,7 +426,7 @@
       "family": "Conch Flats Community Hall",
       "activity": "Bike rentals · fitness center",
       "setting": "Low-rise villas along waterways",
-      "poolDetail": "Sandcastle Pool slide",
+      "poolDetail": "Sandcastle waterslide and adjacent kiddie pool",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/OKW/the-lavender-door-cfad54ea9d.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/OKW/the-lavender-door-cfad54ea9d.jpg",
       "parking": "Overnight self-parking for hotel guests",
@@ -424,12 +435,14 @@
         "family": {
           "value": "Conch Flats Community Hall",
           "source": "https://disneyworld.disney.go.com/resorts/old-key-west-resort/recreation/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "activityRoom"
         },
         "poolDetail": {
-          "value": "Sandcastle Pool slide",
+          "value": "Sandcastle waterslide and adjacent kiddie pool",
           "source": "https://disneyworld.disney.go.com/resorts/old-key-west-resort/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "slide"
         },
         "quickService": {
           "value": "Good’s Food To Go",
@@ -471,7 +484,7 @@
       "family": "Polynesian Village campfire",
       "activity": "Volleyball · fishing",
       "setting": "Lagoon shore near the monorail",
-      "poolDetail": "Lava, Cove and Oasis pools",
+      "poolDetail": "Lava Pool slide and Moana’s Voyage splash area",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/PVB/swimming-overhead-2fcb5b45fd.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/PVB/swimming-overhead-2fcb5b45fd.jpg",
       "parking": "Overnight self-parking for hotel guests",
@@ -480,12 +493,14 @@
         "family": {
           "value": "Polynesian Village campfire",
           "source": "https://disneyworld.disney.go.com/resorts/polynesian-resort/recreation/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "groupActivity"
         },
         "poolDetail": {
-          "value": "Lava, Cove and Oasis pools",
+          "value": "Lava Pool slide and Moana’s Voyage splash area",
           "source": "https://disneyworld.disney.go.com/en_CA/recreation/polynesian-resort/pools-polynesian-resort/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "waterPlay"
         },
         "characterDining": {
           "value": "‘Ohana breakfast",
@@ -527,7 +542,7 @@
       "family": "Riviera Resort campfire",
       "activity": "Mosaic workshop · fitness center",
       "setting": "Separate leisure pool for relaxing",
-      "poolDetail": "Family pool with slide and a separate leisure pool",
+      "poolDetail": "Riviera Pool slide and S’il Vous Play water playground",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/RIV/lanterns-a1efa8c5bc.jpg",
       "photo": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/560/316/75/dam/disney-world/resorts/riviera-resort/riviera-promenade-16x9.jpg",
       "parking": "Overnight self-parking for hotel guests",
@@ -536,12 +551,14 @@
         "family": {
           "value": "Riviera Resort campfire",
           "source": "https://disneyworld.disney.go.com/resorts/riviera-resort/recreation/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "groupActivity"
         },
         "poolDetail": {
-          "value": "Family pool with slide and a separate leisure pool",
+          "value": "Riviera Pool slide and S’il Vous Play water playground",
           "source": "https://disneyworld.disney.go.com/en_CA/recreation/riviera-resort/pools-riviera-resort/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "waterPlay"
         },
         "characterDining": {
           "value": "Topolino’s Terrace breakfast",
@@ -583,7 +600,7 @@
       "family": "Community Hall activities",
       "activity": "Bike rentals · golf",
       "setting": "Spread-out villas and wooded areas",
-      "poolDetail": "Two feature pools with waterslides",
+      "poolDetail": "Two feature pools with slides and water play areas",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/SSR/white-horse-at-the-castle-6e3393ea22.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/SSR/white-horse-at-the-castle-6e3393ea22.jpg",
       "parking": "Overnight self-parking for hotel guests",
@@ -592,12 +609,14 @@
         "family": {
           "value": "Community Hall activities",
           "source": "https://disneyworld.disney.go.com/resorts/saratoga-springs-resort-and-spa/recreation/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "activityRoom"
         },
         "poolDetail": {
-          "value": "Two feature pools with waterslides",
+          "value": "Two feature pools with slides and water play areas",
           "source": "https://disneyworld.disney.go.com/resorts/saratoga-springs-resort-and-spa/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "waterPlay"
         },
         "quickService": {
           "value": "The Artist’s Palette",
@@ -638,7 +657,7 @@
       "family": "Arcadia Games arcade",
       "activity": "Spa · boat rentals",
       "setting": "Lagoon views near the monorail",
-      "poolDetail": "Beach Pool waterslide",
+      "poolDetail": "Beach Pool waterslide and children’s water play area",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VGF/penguins-at-the-fountain-14388d5425.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VGF/penguins-at-the-fountain-14388d5425.jpg",
       "parking": "Overnight self-parking for hotel guests",
@@ -649,9 +668,10 @@
           "checkedOn": "2026-12-24"
         },
         "poolDetail": {
-          "value": "Beach Pool waterslide",
+          "value": "Beach Pool waterslide and children’s water play area",
           "source": "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "waterPlay"
         },
         "characterDining": {
           "value": "1900 Park Fare",
@@ -692,7 +712,7 @@
       "family": "Disneyland Resort hotel movie nights · check schedule",
       "activity": "Fitness center · cabanas",
       "setting": "Direct California Adventure entrance",
-      "poolDetail": "Redwood and Mariposa pools",
+      "poolDetail": "Redwood Pool waterslide, Fountain and Mariposa pools",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VGC/forest-in-glass-43ea4d22f3.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VGC/forest-in-glass-43ea4d22f3.jpg",
       "parking": "Hotel self-parking · confirm member terms",
@@ -701,12 +721,14 @@
         "family": {
           "value": "Disneyland Resort hotel movie nights · check schedule",
           "source": "https://disneyland.disney.go.com/en-ca/recreation/hotel-activities/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "groupActivity"
         },
         "poolDetail": {
-          "value": "Redwood and Mariposa pools",
-          "source": "https://disneyland.disney.go.com/hotels/grand-californian-hotel/recreation/",
-          "checkedOn": "2026-12-24"
+          "value": "Redwood Pool waterslide, Fountain and Mariposa pools",
+          "source": "https://disneyland.disney.go.com/recreation/grand-californian-hotel/pools-grand-californian-hotel/",
+          "checkedOn": "2026-12-24",
+          "feature": "slide"
         },
         "characterDining": {
           "value": "Storytellers Cafe",
@@ -748,7 +770,7 @@
       "family": "Disneyland Resort hotel movie nights · check schedule",
       "activity": "Fitness center · cabanas",
       "setting": "Walk through Downtown Disney",
-      "poolDetail": "Palette Pool and monorail waterslides",
+      "poolDetail": "Monorail waterslides and Steamboat Willie splash pad",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VDH/stories-in-color-d5b9dc824c.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VDH/stories-in-color-d5b9dc824c.jpg",
       "parking": "Hotel self-parking · confirm member terms",
@@ -757,12 +779,14 @@
         "family": {
           "value": "Disneyland Resort hotel movie nights · check schedule",
           "source": "https://disneyland.disney.go.com/en-ca/recreation/hotel-activities/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "groupActivity"
         },
         "poolDetail": {
-          "value": "Palette Pool and monorail waterslides",
+          "value": "Monorail waterslides and Steamboat Willie splash pad",
           "source": "https://disneyland.disney.go.com/en-ca/recreation/disneyland-hotel/pools-disneyland-hotel/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "waterPlay"
         },
         "characterDining": {
           "value": "Goofy’s Kitchen",
@@ -803,19 +827,21 @@
       "family": "Pau Hana Room activities",
       "activity": "Pau Hana Room · adventure trail",
       "setting": "Oceanfront lagoon and leisure pool",
-      "poolDetail": "Menehune Bridge water play",
+      "poolDetail": "Waikolohe Stream · lazy river and tube slides",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/AUL/life-in-hawaii-c9078c189f.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/AUL/life-in-hawaii-c9078c189f.jpg",
       "evidence": {
         "family": {
           "value": "Pau Hana Room activities",
           "source": "https://www.disneyaulani.com/activities/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "activityRoom"
         },
         "poolDetail": {
-          "value": "Menehune Bridge water play",
-          "source": "https://www.disneyaulani.com/activities/",
-          "checkedOn": "2026-12-24"
+          "value": "Waikolohe Stream · lazy river and tube slides",
+          "source": "https://www.disneyaulani.com/activities/pools/waikolohe-stream/",
+          "checkedOn": "2026-12-24",
+          "feature": "river"
         },
         "characterDining": {
           "value": "Makahiki breakfast",
@@ -854,22 +880,24 @@
       ],
       "verified": "2026-12-24",
       "quickService": "Tide Me Over",
-      "family": "Games and activities for kids and teens",
+      "family": "Crafts, games and nature activities for children and teens",
       "activity": "Island bike paths",
       "setting": "Island paths and a separate Beach House",
-      "poolDetail": "Big Dipper and Little Dipper pools",
+      "poolDetail": "Big Dipper water tower slide and Little Dipper pool",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/HHI/goofy-goes-fishing-ef70ce2855.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/HHI/goofy-goes-fishing-ef70ce2855.jpg",
       "evidence": {
         "family": {
-          "value": "Games and activities for kids and teens",
+          "value": "Crafts, games and nature activities for children and teens",
           "source": "https://hiltonhead.disney.go.com/recreation/activities-teens-kids/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "children"
         },
         "poolDetail": {
-          "value": "Big Dipper and Little Dipper pools",
+          "value": "Big Dipper water tower slide and Little Dipper pool",
           "source": "https://hiltonhead.disney.go.com/recreation/swim-pools/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "slide"
         },
         "quickService": {
           "value": "Tide Me Over",
@@ -906,7 +934,7 @@
       "family": "Bike rentals at Eb & Flo’s",
       "activity": "Atlantic beach",
       "setting": "Oceanfront setting away from theme parks",
-      "poolDetail": "Pirate’s Plunge and Tiger Lily wet play area",
+      "poolDetail": "Pirate’s Plunge waterslide and pirate-themed wet play area",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VB/tick-tock-at-the-inn-6faa679fa6.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VB/tick-tock-at-the-inn-6faa679fa6.jpg",
       "tableService": "Wind & Waves Grill",
@@ -917,9 +945,10 @@
           "checkedOn": "2026-12-24"
         },
         "poolDetail": {
-          "value": "Pirate’s Plunge and Tiger Lily wet play area",
+          "value": "Pirate’s Plunge waterslide and pirate-themed wet play area",
           "source": "https://verobeach.disney.go.com/recreation/swimming-pools/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-24",
+          "feature": "waterPlay"
         },
         "quickService": {
           "value": "Wind & Waves Market",
@@ -5753,8 +5782,9 @@
           "evidence": [
             {
               "value": "Walk",
-              "source": "https://plandisney.disney.go.com/question/fastest-beaches-cream-hollywood-studios-dinner-570287/",
-              "checkedOn": "2026-12-24"
+              "source": "https://plandisney.disney.go.com/question/hihow-long-walk-beach-club-international-gateway-401797/",
+              "checkedOn": "2026-12-24",
+              "feature": "short"
             },
             {
               "value": "boat",
@@ -5769,8 +5799,9 @@
           "evidence": [
             {
               "value": "Walk",
-              "source": "https://plandisney.disney.go.com/question/fastest-beaches-cream-hollywood-studios-dinner-570287/",
-              "checkedOn": "2026-12-24"
+              "source": "https://plandisney.disney.go.com/question/long-walk-beach-club-hollywood-studios-121738/",
+              "checkedOn": "2026-12-24",
+              "feature": "long"
             },
             {
               "value": "boat",
@@ -5812,8 +5843,9 @@
           "evidence": [
             {
               "value": "Walk",
-              "source": "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/",
-              "checkedOn": "2026-12-24"
+              "source": "https://plandisney.disney.go.com/question/easy-walk-blt-mk-421257/",
+              "checkedOn": "2026-12-24",
+              "feature": "short"
             },
             {
               "value": "monorail",
@@ -5949,8 +5981,9 @@
           "evidence": [
             {
               "value": "Walk",
-              "source": "https://plandisney.disney.go.com/question/fastest-beaches-cream-hollywood-studios-dinner-570287/",
-              "checkedOn": "2026-12-24"
+              "source": "https://plandisney.disney.go.com/question/hellowe-considering-staying-boardwalk-villas-during-420841/",
+              "checkedOn": "2026-12-24",
+              "feature": "moderate"
             },
             {
               "value": "boat",
@@ -5965,8 +5998,9 @@
           "evidence": [
             {
               "value": "Walk",
-              "source": "https://plandisney.disney.go.com/question/fastest-beaches-cream-hollywood-studios-dinner-570287/",
-              "checkedOn": "2026-12-24"
+              "source": "https://plandisney.disney.go.com/question/water-taxi-hollywood-studios-boardwalk-420861/",
+              "checkedOn": "2026-12-24",
+              "feature": "moderate"
             },
             {
               "value": "boat",
@@ -6195,7 +6229,8 @@
               "value": "Walk",
               "source": "https://plandisney.disney.go.com/question/long-walk-polynesian-resort-magic-kingdom-610947/",
               "checkedOn": "2026-12-24",
-              "note": "long walk via Grand Floridian"
+              "note": "long walk via Grand Floridian",
+              "feature": "long"
             },
             {
               "value": "monorail",
@@ -6391,8 +6426,9 @@
           "evidence": [
             {
               "value": "Walk",
-              "source": "https://plandisney.disney.go.com/question/best-walking-paths-disney-property-632432/",
-              "checkedOn": "2026-12-24"
+              "source": "https://plandisney.disney.go.com/question/long-walk-floridian-magic-kingdom-620490/",
+              "checkedOn": "2026-12-24",
+              "feature": "moderate"
             },
             {
               "value": "monorail",
@@ -6462,8 +6498,9 @@
           "evidence": [
             {
               "value": "Walk",
-              "source": "https://disneyland.disney.go.com/hotels/grand-californian-hotel/",
-              "checkedOn": "2026-12-24"
+              "source": "https://plandisney.disney.go.com/question/disneyland-grand-california-hotel-646036/",
+              "checkedOn": "2026-12-24",
+              "feature": "short"
             }
           ]
         },
@@ -6473,8 +6510,9 @@
           "evidence": [
             {
               "value": "Walk",
-              "source": "https://disneyland.disney.go.com/hotels/grand-californian-hotel/",
-              "checkedOn": "2026-12-24"
+              "source": "https://plandisney.disney.go.com/question/im-staying-grand-california-long-walk-gate-disneyland-634472/",
+              "checkedOn": "2026-12-24",
+              "feature": "short"
             }
           ]
         }
@@ -6489,8 +6527,9 @@
           "evidence": [
             {
               "value": "Walk via Downtown Disney",
-              "source": "https://disneyland.disney.go.com/en-CA/hotels/disneyland-hotel/",
-              "checkedOn": "2026-12-24"
+              "source": "https://plandisney.disney.go.com/question/staying-disneyland-hotel-far-child-years-walk-disney-336080/",
+              "checkedOn": "2026-12-24",
+              "feature": "short"
             }
           ]
         },
@@ -6500,8 +6539,9 @@
           "evidence": [
             {
               "value": "Walk via Downtown Disney",
-              "source": "https://disneyland.disney.go.com/en-CA/hotels/disneyland-hotel/",
-              "checkedOn": "2026-12-24"
+              "source": "https://plandisney.disney.go.com/question/staying-disneyland-hotel-far-child-years-walk-disney-336080/",
+              "checkedOn": "2026-12-24",
+              "feature": "short"
             }
           ]
         }
