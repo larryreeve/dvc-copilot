@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 19,
-  "updatedAt": "2026-12-23",
+  "dataVersion": 20,
+  "updatedAt": "2026-12-24",
   "resortProfiles": {
     "AKV": {
       "area": "Animal Kingdom",
@@ -9,8 +9,9 @@
       "recreation": "Uzima Pool slide",
       "amenity": "Savanna overlooks",
       "interests": [
-        "dining",
-        "kids"
+        "kids",
+        "pools",
+        "dining"
       ],
       "sources": [
         "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/",
@@ -18,17 +19,40 @@
         "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/recreation/",
         "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/amenities/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "The Mara",
       "tableService": "Boma buffet · Jiko",
       "family": "Hakuna Matata Playground",
       "activity": "Pumbaa’s arcade · fitness center",
       "setting": "Savanna overlooks by the lodge",
-      "poolDetail": "Uzima Springs waterslide",
+      "poolDetail": "Jambo House pool with waterslide",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/AKV/ijele-mask-5188a675b6.jpg",
       "photo": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/560/316/75/dam/wdpro-assets/places-to-stay/jambo-animal-kingdom/animal-kingdom-villas-jambo-03.jpg",
       "parking": "Overnight self-parking for hotel guests",
-      "services": "Wi-Fi · laundry services"
+      "services": "Wi-Fi · laundry services",
+      "evidence": {
+        "family": {
+          "value": "Hakuna Matata Playground",
+          "source": "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/recreation/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Jambo House pool with waterslide",
+          "source": "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "The Mara",
+          "source": "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "Boma buffet · Jiko",
+          "source": "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/dining/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     },
     "BCV": {
       "area": "EPCOT",
@@ -47,17 +71,45 @@
         "https://disneyworld.disney.go.com/resorts/beach-club-resort/dining/",
         "https://disneyworld.disney.go.com/resorts/beach-club-villas/amenities/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "Beach Club Marketplace",
       "tableService": "Cape May Cafe · Beaches & Cream",
-      "family": "Shipwreck slide",
+      "family": "Lafferty Place Arcade",
       "activity": "Fishing · volleyball · tennis",
       "setting": "Lakeside paths by the BoardWalk",
       "poolDetail": "Stormalong Bay water complex",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BCV/shells-at-sunset-aaff9f998b.jpg",
       "photo": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/560/316/75/dam/wdpro-assets/places-to-stay/beach-club-villas/beach-club-villas-01.jpg",
       "parking": "Overnight self-parking for hotel guests",
-      "services": "Wi-Fi · laundry services"
+      "services": "Wi-Fi · laundry services",
+      "evidence": {
+        "family": {
+          "value": "Lafferty Place Arcade",
+          "source": "https://disneyworld.disney.go.com/resorts/beach-club-villas/recreation/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Stormalong Bay water complex",
+          "source": "https://disneyworld.disney.go.com/resorts/beach-club-villas/",
+          "checkedOn": "2026-12-24"
+        },
+        "characterDining": {
+          "value": "Cape May Cafe breakfast",
+          "source": "https://disneyworld.disney.go.com/dining/beach-club-resort/cape-may-cafe/menus/breakfast/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "Beach Club Marketplace",
+          "source": "https://disneyworld.disney.go.com/resorts/beach-club-resort/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "Cape May Cafe · Beaches & Cream",
+          "source": "https://disneyworld.disney.go.com/resorts/beach-club-resort/dining/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     },
     "BLT": {
       "area": "Magic Kingdom",
@@ -65,16 +117,16 @@
       "recreation": "Bay Cove Pool slide",
       "amenity": "Contemporary access",
       "interests": [
-        "dining",
-        "kids"
+        "kids",
+        "pools",
+        "dining"
       ],
       "sources": [
         "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/",
         "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/dining/",
-        "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/recreation/",
-        "https://disneyworld.disney.go.com/resorts/riviera-resort/amenities/"
+        "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/recreation/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "Contempo Café",
       "tableService": "California Grill · Chef Mickey’s character meals",
       "family": "The Game Station arcade",
@@ -83,7 +135,35 @@
       "poolDetail": "Bay Cove Pool waterslide",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BLT/grand-canyon-bd4e69d912.jpg",
       "photo": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/560/316/75/dam/wdpro-assets/places-to-stay/bay-lake/bay-lake-tower-at-contemporary-03.jpg",
-      "parking": "Overnight self-parking for hotel guests"
+      "parking": "Overnight self-parking for hotel guests",
+      "evidence": {
+        "family": {
+          "value": "The Game Station arcade",
+          "source": "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/recreation/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Bay Cove Pool waterslide",
+          "source": "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/",
+          "checkedOn": "2026-12-24"
+        },
+        "characterDining": {
+          "value": "Chef Mickey’s",
+          "source": "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "Contempo Café",
+          "source": "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "California Grill · Chef Mickey’s character meals",
+          "source": "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/dining/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     },
     "BRV": {
       "area": "Magic Kingdom",
@@ -91,9 +171,10 @@
       "recreation": "Copper Creek Springs Pool",
       "amenity": "Wooded lakeshore",
       "interests": [
-        "quiet",
         "kids",
-        "dining"
+        "pools",
+        "dining",
+        "quiet"
       ],
       "sources": [
         "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/",
@@ -101,17 +182,51 @@
         "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/recreation/",
         "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/amenities/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "Roaring Fork",
-      "tableService": "Whispering Canyon Café · Storybook Dining",
-      "family": "Buttons and Bells Arcade",
+      "tableService": "Whispering Canyon Café · Story Book Dining",
+      "family": "Wilderness Lodge campfire",
       "activity": "Fishing · fitness center",
-      "setting": "Wooded lakeside paths away from the parks",
-      "poolDetail": "Copper Creek Springs slide",
+      "setting": "Wooded lakeshore at Wilderness Lodge",
+      "poolDetail": "Copper Creek Springs and Boulder Ridge Cove pools",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BRV/carved-figures-6c81d6e5d4.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BRV/carved-figures-6c81d6e5d4.jpg",
       "parking": "Overnight self-parking for hotel guests",
-      "services": "Wi-Fi · laundry services"
+      "services": "Wi-Fi · laundry services",
+      "sharedProperty": "Wilderness Lodge",
+      "evidence": {
+        "family": {
+          "value": "Wilderness Lodge campfire",
+          "source": "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/recreation/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Copper Creek Springs and Boulder Ridge Cove pools",
+          "source": "https://disneyworld.disney.go.com/en_CA/recreation/wilderness-lodge-resort/pools-wilderness-lodge-resort/",
+          "checkedOn": "2026-12-24"
+        },
+        "characterDining": {
+          "value": "Story Book Dining at Artist Point",
+          "source": "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "Roaring Fork",
+          "source": "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "Whispering Canyon Café · Story Book Dining",
+          "source": "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "quiet": {
+          "value": "Wooded lakeshore at Wilderness Lodge",
+          "source": "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     },
     "BWV": {
       "area": "EPCOT",
@@ -119,26 +234,58 @@
       "recreation": "Luna Park Pool",
       "amenity": "BoardWalk promenade",
       "interests": [
-        "dining",
-        "kids"
+        "kids",
+        "pools",
+        "dining"
       ],
       "sources": [
         "https://disneyworld.disney.go.com/resorts/boardwalk-villas/",
         "https://disneyworld.disney.go.com/resorts/boardwalk-villas/dining/",
         "https://disneyworld.disney.go.com/recreation/board-walk-inn/pools-board-walk-inn/",
-        "https://disneyworld.disney.go.com/resorts/boardwalk-villas/recreation/",
-        "https://disneyworld.disney.go.com/resorts/riviera-resort/amenities/"
+        "https://disneyworld.disney.go.com/resorts/boardwalk-villas/recreation/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "BoardWalk Deli · Pizza Window",
       "tableService": "Flying Fish · Trattoria al Forno",
       "family": "Community Hall games",
       "activity": "Surrey bikes · tennis",
       "setting": "Busy waterfront promenade",
-      "poolDetail": "Luna Park Pool slide",
+      "poolDetail": "Luna Park Pool and two leisure pools",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BWV/the-lobby-chandelier-c15d967765.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BWV/the-lobby-chandelier-c15d967765.jpg",
-      "parking": "Overnight self-parking for hotel guests"
+      "parking": "Overnight self-parking for hotel guests",
+      "evidence": {
+        "family": {
+          "value": "Community Hall games",
+          "source": "https://disneyworld.disney.go.com/resorts/boardwalk-villas/recreation/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Luna Park Pool and two leisure pools",
+          "source": "https://disneyworld.disney.go.com/recreation/board-walk-inn/pools-board-walk-inn/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "BoardWalk Deli · Pizza Window",
+          "source": "https://disneyworld.disney.go.com/resorts/boardwalk-villas/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "Flying Fish · Trattoria al Forno",
+          "source": "https://disneyworld.disney.go.com/resorts/boardwalk-villas/dining/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": [
+        {
+          "priority": "pools",
+          "start": "2027-01-11",
+          "end": "2027-04-30",
+          "message": "Luna Park Pool closed Jan 11 through April 2027. Two leisure pools remain. Confirm reopening with Disney.",
+          "source": "https://disneyworld.disney.go.com/recreation/board-walk-inn/pools-board-walk-inn/",
+          "checkedOn": "2026-12-24"
+        }
+      ]
     },
     "CCV": {
       "area": "Magic Kingdom",
@@ -146,10 +293,10 @@
       "recreation": "Boulder Ridge Cove Pool",
       "amenity": "Woodland lodge",
       "interests": [
-        "quiet",
-        "pools",
         "kids",
-        "dining"
+        "pools",
+        "dining",
+        "quiet"
       ],
       "sources": [
         "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/",
@@ -157,17 +304,51 @@
         "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/recreation/",
         "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/amenities/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "Roaring Fork",
-      "tableService": "Geyser Point · Storybook Dining",
+      "tableService": "Whispering Canyon Café · Story Book Dining",
       "family": "Wilderness Lodge campfire",
       "activity": "Fishing · jogging trails",
-      "setting": "Wooded trails along Bay Lake",
-      "poolDetail": "Boulder Ridge Cove leisure pool",
+      "setting": "Wooded lakeshore at Wilderness Lodge",
+      "poolDetail": "Copper Creek Springs and Boulder Ridge Cove pools",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/CCV/wildlife-in-silhouette-1029053587.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/CCV/wildlife-in-silhouette-1029053587.jpg",
       "parking": "Overnight self-parking for hotel guests",
-      "services": "Wi-Fi · laundry services"
+      "services": "Wi-Fi · laundry services",
+      "sharedProperty": "Wilderness Lodge",
+      "evidence": {
+        "family": {
+          "value": "Wilderness Lodge campfire",
+          "source": "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/recreation/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Copper Creek Springs and Boulder Ridge Cove pools",
+          "source": "https://disneyworld.disney.go.com/en_CA/recreation/wilderness-lodge-resort/pools-wilderness-lodge-resort/",
+          "checkedOn": "2026-12-24"
+        },
+        "characterDining": {
+          "value": "Story Book Dining at Artist Point",
+          "source": "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "Roaring Fork",
+          "source": "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "Whispering Canyon Café · Story Book Dining",
+          "source": "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "quiet": {
+          "value": "Wooded lakeshore at Wilderness Lodge",
+          "source": "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     },
     "CFW": {
       "area": "Magic Kingdom",
@@ -176,6 +357,8 @@
       "amenity": "Campground trails",
       "interests": [
         "kids",
+        "pools",
+        "dining",
         "quiet"
       ],
       "sources": [
@@ -185,17 +368,45 @@
         "https://disneyworld.disney.go.com/dining/fort-wilderness-resort/hoop-dee-doo-musical-revue/",
         "https://disneyworld.disney.go.com/resorts/dvc-cabins-at-fort-wilderness-resort/amenities/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "Trail’s End",
       "tableService": "Hoop-Dee-Doo dinner show",
-      "family": "Chip ’n’ Dale campfire",
+      "family": "Chip ’n’ Dale campfire sing-along",
       "activity": "Pony rides · archery",
       "setting": "Cabins spread among trees",
       "poolDetail": "Meadow Swimmin’ Pool slide",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/CFW/the-dragon-calliope-in-miniature-7a27aec7c9.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/CFW/the-dragon-calliope-in-miniature-7a27aec7c9.jpg",
       "parking": "Overnight self-parking for hotel guests",
-      "services": "Wi-Fi · laundry services"
+      "services": "Wi-Fi · laundry services",
+      "evidence": {
+        "family": {
+          "value": "Chip ’n’ Dale campfire sing-along",
+          "source": "https://disneyworld.disney.go.com/resorts/dvc-cabins-at-fort-wilderness-resort/recreation/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Meadow Swimmin’ Pool slide",
+          "source": "https://disneyworld.disney.go.com/resorts/dvc-cabins-at-fort-wilderness-resort/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "Trail’s End",
+          "source": "https://disneyworld.disney.go.com/dining/cabins-at-fort-wilderness-resort/trails-end-restaurant/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "Hoop-Dee-Doo dinner show",
+          "source": "https://disneyworld.disney.go.com/dining/fort-wilderness-resort/hoop-dee-doo-musical-revue/",
+          "checkedOn": "2026-12-24"
+        },
+        "quiet": {
+          "value": "Cabins spread among trees",
+          "source": "https://disneyworld.disney.go.com/resorts/dvc-cabins-at-fort-wilderness-resort/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     },
     "OKW": {
       "area": "Disney Springs",
@@ -203,8 +414,10 @@
       "recreation": "Sandcastle Pool",
       "amenity": "Waterways and golf views",
       "interests": [
-        "quiet",
-        "kids"
+        "kids",
+        "pools",
+        "dining",
+        "quiet"
       ],
       "sources": [
         "https://disneyworld.disney.go.com/resorts/old-key-west-resort/",
@@ -212,7 +425,7 @@
         "https://disneyworld.disney.go.com/resorts/old-key-west-resort/recreation/",
         "https://disneyworld.disney.go.com/resorts/old-key-west-resort/amenities/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "Good’s Food To Go",
       "tableService": "Olivia’s Café",
       "family": "Conch Flats Community Hall",
@@ -222,7 +435,35 @@
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/OKW/the-lavender-door-cfad54ea9d.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/OKW/the-lavender-door-cfad54ea9d.jpg",
       "parking": "Overnight self-parking for hotel guests",
-      "services": "Wi-Fi · laundry services"
+      "services": "Wi-Fi · laundry services",
+      "evidence": {
+        "family": {
+          "value": "Conch Flats Community Hall",
+          "source": "https://disneyworld.disney.go.com/resorts/old-key-west-resort/recreation/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Sandcastle Pool slide",
+          "source": "https://disneyworld.disney.go.com/resorts/old-key-west-resort/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "Good’s Food To Go",
+          "source": "https://disneyworld.disney.go.com/resorts/old-key-west-resort/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "Olivia’s Café",
+          "source": "https://disneyworld.disney.go.com/resorts/old-key-west-resort/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "quiet": {
+          "value": "Low-rise villas along waterways",
+          "source": "https://disneyworld.disney.go.com/resorts/old-key-west-resort/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     },
     "PVB": {
       "area": "Magic Kingdom",
@@ -230,8 +471,8 @@
       "recreation": "Lava Pool",
       "amenity": "Lagoon shoreline",
       "interests": [
-        "pools",
         "kids",
+        "pools",
         "dining"
       ],
       "sources": [
@@ -241,17 +482,45 @@
         "https://disneyworld.disney.go.com/resorts/polynesian-resort/recreation/",
         "https://disneyworld.disney.go.com/resorts/polynesian-resort/amenities/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "Capt. Cook’s",
       "tableService": "‘Ohana · Kona Café",
-      "family": "Electrical Water Pageant",
+      "family": "Polynesian Village campfire",
       "activity": "Volleyball · fishing",
       "setting": "Lagoon shore near the monorail",
-      "poolDetail": "Lava Pool slide · Oasis Pool",
+      "poolDetail": "Lava, Cove and Oasis pools",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/PVB/swimming-overhead-2fcb5b45fd.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/PVB/swimming-overhead-2fcb5b45fd.jpg",
       "parking": "Overnight self-parking for hotel guests",
-      "services": "Wi-Fi · laundry services"
+      "services": "Wi-Fi · laundry services",
+      "evidence": {
+        "family": {
+          "value": "Polynesian Village campfire",
+          "source": "https://disneyworld.disney.go.com/resorts/polynesian-resort/recreation/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Lava, Cove and Oasis pools",
+          "source": "https://disneyworld.disney.go.com/en_CA/recreation/polynesian-resort/pools-polynesian-resort/",
+          "checkedOn": "2026-12-24"
+        },
+        "characterDining": {
+          "value": "‘Ohana breakfast",
+          "source": "https://disneyworld.disney.go.com/dining/polynesian-resort/ohana/menus/breakfast/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "Capt. Cook’s",
+          "source": "https://disneyworld.disney.go.com/resorts/polynesian-resort/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "‘Ohana · Kona Café",
+          "source": "https://disneyworld.disney.go.com/resorts/polynesian-resort/dining/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     },
     "RIV": {
       "area": "EPCOT",
@@ -259,10 +528,9 @@
       "recreation": "Riviera Pool",
       "amenity": "Skyliner station",
       "interests": [
-        "dining",
         "kids",
         "pools",
-        "quiet"
+        "dining"
       ],
       "sources": [
         "https://disneyworld.disney.go.com/resorts/riviera-resort/",
@@ -271,17 +539,54 @@
         "https://disneyworld.disney.go.com/resorts/riviera-resort/recreation/",
         "https://disneyworld.disney.go.com/resorts/riviera-resort/amenities/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "Primo Piatto · Le Petit Café",
       "tableService": "Topolino’s Terrace character breakfast",
-      "family": "S’il Vous Play splash area",
+      "family": "Riviera Resort campfire",
       "activity": "Mosaic workshop · fitness center",
       "setting": "Separate leisure pool for relaxing",
-      "poolDetail": "Riviera slide · leisure pool",
+      "poolDetail": "Family pool with slide and a separate leisure pool",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/RIV/lanterns-a1efa8c5bc.jpg",
       "photo": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/560/316/75/dam/disney-world/resorts/riviera-resort/riviera-promenade-16x9.jpg",
       "parking": "Overnight self-parking for hotel guests",
-      "services": "Wi-Fi"
+      "services": "Wi-Fi",
+      "evidence": {
+        "family": {
+          "value": "Riviera Resort campfire",
+          "source": "https://disneyworld.disney.go.com/resorts/riviera-resort/recreation/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Family pool with slide and a separate leisure pool",
+          "source": "https://disneyworld.disney.go.com/en_CA/recreation/riviera-resort/pools-riviera-resort/",
+          "checkedOn": "2026-12-24"
+        },
+        "characterDining": {
+          "value": "Topolino’s Terrace breakfast",
+          "source": "https://disneyworld.disney.go.com/resorts/riviera-resort/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "Primo Piatto · Le Petit Café",
+          "source": "https://disneyworld.disney.go.com/resorts/riviera-resort/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "Topolino’s Terrace character breakfast",
+          "source": "https://disneyworld.disney.go.com/resorts/riviera-resort/dining/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": [
+        {
+          "priority": "travel",
+          "start": "2027-01-24",
+          "end": "2027-01-30",
+          "message": "Skyliner closed Jan 24–30, 2027. Use Disney buses.",
+          "source": "https://disneyworld.disney.go.com/skyliner/",
+          "checkedOn": "2026-12-24"
+        }
+      ]
     },
     "SSR": {
       "area": "Disney Springs",
@@ -289,9 +594,10 @@
       "recreation": "Paddock Pool",
       "amenity": "Treehouse villas",
       "interests": [
-        "quiet",
+        "kids",
         "pools",
-        "kids"
+        "dining",
+        "quiet"
       ],
       "sources": [
         "https://disneyworld.disney.go.com/resorts/saratoga-springs-resort-and-spa/",
@@ -299,17 +605,45 @@
         "https://disneyworld.disney.go.com/resorts/saratoga-springs-resort-and-spa/recreation/",
         "https://disneyworld.disney.go.com/resorts/saratoga-springs-resort-and-spa/amenities/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "The Artist’s Palette",
       "tableService": "The Turf Club",
       "family": "Community Hall activities",
       "activity": "Bike rentals · golf",
       "setting": "Spread-out villas and wooded areas",
-      "poolDetail": "Paddock and High Rock Spring pools",
+      "poolDetail": "Two feature pools with waterslides",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/SSR/white-horse-at-the-castle-6e3393ea22.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/SSR/white-horse-at-the-castle-6e3393ea22.jpg",
       "parking": "Overnight self-parking for hotel guests",
-      "services": "Wi-Fi · laundry services"
+      "services": "Wi-Fi · laundry services",
+      "evidence": {
+        "family": {
+          "value": "Community Hall activities",
+          "source": "https://disneyworld.disney.go.com/resorts/saratoga-springs-resort-and-spa/recreation/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Two feature pools with waterslides",
+          "source": "https://disneyworld.disney.go.com/resorts/saratoga-springs-resort-and-spa/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "The Artist’s Palette",
+          "source": "https://disneyworld.disney.go.com/resorts/saratoga-springs-resort-and-spa/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "The Turf Club",
+          "source": "https://disneyworld.disney.go.com/resorts/saratoga-springs-resort-and-spa/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "quiet": {
+          "value": "Spread-out villas and wooded areas",
+          "source": "https://disneyworld.disney.go.com/resorts/saratoga-springs-resort-and-spa/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     },
     "VGF": {
       "area": "Magic Kingdom",
@@ -317,26 +651,54 @@
       "recreation": "Beach Pool",
       "amenity": "Lagoon views",
       "interests": [
-        "dining",
-        "pools"
+        "kids",
+        "pools",
+        "dining"
       ],
       "sources": [
         "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/",
         "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/dining/",
         "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/recreation/",
-        "https://disneyworld.disney.go.com/en_CA/resorts/grand-floridian-resort-and-spa/",
-        "https://disneyworld.disney.go.com/resorts/riviera-resort/amenities/"
+        "https://disneyworld.disney.go.com/en_CA/resorts/grand-floridian-resort-and-spa/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "Gasparilla Island Grill",
       "tableService": "Cítricos · 1900 Park Fare",
       "family": "Arcadia Games arcade",
       "activity": "Spa · boat rentals",
       "setting": "Lagoon views near the monorail",
-      "poolDetail": "Beach and Courtyard pools",
+      "poolDetail": "Beach Pool waterslide",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VGF/penguins-at-the-fountain-14388d5425.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VGF/penguins-at-the-fountain-14388d5425.jpg",
-      "parking": "Overnight self-parking for hotel guests"
+      "parking": "Overnight self-parking for hotel guests",
+      "evidence": {
+        "family": {
+          "value": "Arcadia Games arcade",
+          "source": "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/recreation/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Beach Pool waterslide",
+          "source": "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/",
+          "checkedOn": "2026-12-24"
+        },
+        "characterDining": {
+          "value": "1900 Park Fare",
+          "source": "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "Gasparilla Island Grill",
+          "source": "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "Cítricos · 1900 Park Fare",
+          "source": "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/dining/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     },
     "VGC": {
       "area": "Disneyland",
@@ -344,9 +706,9 @@
       "recreation": "Redwood Pool",
       "amenity": "California Adventure entrance",
       "interests": [
-        "dining",
         "kids",
-        "pools"
+        "pools",
+        "dining"
       ],
       "sources": [
         "https://disneyland.disney.go.com/hotels/grand-californian-hotel/",
@@ -354,17 +716,45 @@
         "https://disneyland.disney.go.com/hotels/grand-californian-hotel/recreation/",
         "https://disneyland.disney.go.com/hotels/grand-californian-hotel/services-amenities/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "GCH Craftsman Grill",
-      "tableService": "Napa Rose · Storytellers Cafe",
-      "family": "Disney Princess Breakfast Adventures",
+      "tableService": "Storytellers Cafe",
+      "family": "Disneyland Resort hotel movie nights · check schedule",
       "activity": "Fitness center · cabanas",
       "setting": "Direct California Adventure entrance",
       "poolDetail": "Redwood and Mariposa pools",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VGC/forest-in-glass-43ea4d22f3.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VGC/forest-in-glass-43ea4d22f3.jpg",
       "parking": "Hotel self-parking · confirm member terms",
-      "services": "Fitness center · ATM"
+      "services": "Fitness center · ATM",
+      "evidence": {
+        "family": {
+          "value": "Disneyland Resort hotel movie nights · check schedule",
+          "source": "https://disneyland.disney.go.com/en-ca/recreation/hotel-activities/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Redwood and Mariposa pools",
+          "source": "https://disneyland.disney.go.com/hotels/grand-californian-hotel/recreation/",
+          "checkedOn": "2026-12-24"
+        },
+        "characterDining": {
+          "value": "Storytellers Cafe",
+          "source": "https://disneyland.disney.go.com/hotels/grand-californian-hotel/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "GCH Craftsman Grill",
+          "source": "https://disneyland.disney.go.com/hotels/grand-californian-hotel/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "Storytellers Cafe",
+          "source": "https://disneyland.disney.go.com/hotels/grand-californian-hotel/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     },
     "VDH": {
       "area": "Disneyland",
@@ -373,7 +763,8 @@
       "amenity": "Disneyland Hotel gardens",
       "interests": [
         "kids",
-        "pools"
+        "pools",
+        "dining"
       ],
       "sources": [
         "https://disneyland.disney.go.com/villas-at-disneyland-hotel/",
@@ -382,17 +773,45 @@
         "https://disneyland.disney.go.com/hotels/disneyland-hotel/recreation/",
         "https://disneyland.disney.go.com/hotels/disneyland-hotel/services-amenities/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "Tangaroa Terrace",
       "tableService": "Goofy’s Kitchen character meals",
-      "family": "Monorail-themed slides",
+      "family": "Disneyland Resort hotel movie nights · check schedule",
       "activity": "Fitness center · cabanas",
       "setting": "Walk through Downtown Disney",
-      "poolDetail": "Palette Pool · hotel pools",
+      "poolDetail": "Palette Pool and monorail waterslides",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VDH/stories-in-color-d5b9dc824c.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VDH/stories-in-color-d5b9dc824c.jpg",
       "parking": "Hotel self-parking · confirm member terms",
-      "services": "Fitness center · ATM"
+      "services": "Fitness center · ATM",
+      "evidence": {
+        "family": {
+          "value": "Disneyland Resort hotel movie nights · check schedule",
+          "source": "https://disneyland.disney.go.com/en-ca/recreation/hotel-activities/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Palette Pool and monorail waterslides",
+          "source": "https://disneyland.disney.go.com/en-ca/recreation/disneyland-hotel/pools-disneyland-hotel/",
+          "checkedOn": "2026-12-24"
+        },
+        "characterDining": {
+          "value": "Goofy’s Kitchen",
+          "source": "https://disneyland.disney.go.com/hotels/disneyland-hotel/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "Tangaroa Terrace",
+          "source": "https://disneyland.disney.go.com/hotels/disneyland-hotel/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "Goofy’s Kitchen character meals",
+          "source": "https://disneyland.disney.go.com/hotels/disneyland-hotel/dining/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     },
     "AUL": {
       "area": "Ko Olina, Hawai‘i",
@@ -400,10 +819,9 @@
       "recreation": "Wailana Pool",
       "amenity": "Oceanfront lagoon",
       "interests": [
-        "pools",
         "kids",
-        "dining",
-        "quiet"
+        "pools",
+        "dining"
       ],
       "sources": [
         "https://www.disneyaulani.com/",
@@ -411,15 +829,43 @@
         "https://www.disneyaulani.com/activities/",
         "https://www.disneyaulani.com/jp/sdcdn1/sdparksmedia/sdwdprapps/ddisney/media/aulani-resort/pdf/menus/makahiki-restaurant/disneyaulani-makahiki-3-course-breakfast-menu.pdf#page=1"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "Ulu Cafe",
       "tableService": "Makahiki character breakfast",
-      "family": "Keiki Cove splash zone",
+      "family": "Pau Hana Room activities",
       "activity": "Pau Hana Room · adventure trail",
       "setting": "Oceanfront lagoon and leisure pool",
       "poolDetail": "Menehune Bridge water play",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/AUL/life-in-hawaii-c9078c189f.jpg",
-      "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/AUL/life-in-hawaii-c9078c189f.jpg"
+      "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/AUL/life-in-hawaii-c9078c189f.jpg",
+      "evidence": {
+        "family": {
+          "value": "Pau Hana Room activities",
+          "source": "https://www.disneyaulani.com/activities/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Menehune Bridge water play",
+          "source": "https://www.disneyaulani.com/activities/",
+          "checkedOn": "2026-12-24"
+        },
+        "characterDining": {
+          "value": "Makahiki breakfast",
+          "source": "https://www.disneyaulani.com/jp/sdcdn1/sdparksmedia/sdwdprapps/ddisney/media/aulani-resort/pdf/menus/makahiki-restaurant/disneyaulani-makahiki-3-course-breakfast-menu.pdf#page=1",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "Ulu Cafe",
+          "source": "https://www.disneyaulani.com/dining/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "Makahiki character breakfast",
+          "source": "https://www.disneyaulani.com/jp/sdcdn1/sdparksmedia/sdwdprapps/ddisney/media/aulani-resort/pdf/menus/makahiki-restaurant/disneyaulani-makahiki-3-course-breakfast-menu.pdf#page=1",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     },
     "HHI": {
       "area": "South Carolina",
@@ -427,8 +873,10 @@
       "recreation": "Beach House",
       "amenity": "Island bike paths",
       "interests": [
-        "quiet",
-        "kids"
+        "kids",
+        "pools",
+        "dining",
+        "quiet"
       ],
       "sources": [
         "https://hiltonhead.disney.go.com/",
@@ -437,14 +885,37 @@
         "https://hiltonhead.disney.go.com/recreation/swim-pools/",
         "https://hiltonhead.disney.go.com/dining/signals/"
       ],
-      "verified": "2026-12-23",
-      "quickService": "Tide Me Over · seasonal Signals",
-      "family": "Water Tower Slide",
+      "verified": "2026-12-24",
+      "quickService": "Tide Me Over",
+      "family": "Games and activities for kids and teens",
       "activity": "Island bike paths",
       "setting": "Island paths and a separate Beach House",
-      "poolDetail": "Big Dipper pool and spa",
+      "poolDetail": "Big Dipper and Little Dipper pools",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/HHI/goofy-goes-fishing-ef70ce2855.jpg",
-      "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/HHI/goofy-goes-fishing-ef70ce2855.jpg"
+      "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/HHI/goofy-goes-fishing-ef70ce2855.jpg",
+      "evidence": {
+        "family": {
+          "value": "Games and activities for kids and teens",
+          "source": "https://hiltonhead.disney.go.com/recreation/activities-teens-kids/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Big Dipper and Little Dipper pools",
+          "source": "https://hiltonhead.disney.go.com/recreation/swim-pools/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "Tide Me Over",
+          "source": "https://hiltonhead.disney.go.com/dining/tide-me-over/",
+          "checkedOn": "2026-12-24"
+        },
+        "quiet": {
+          "value": "Island paths and a separate Beach House",
+          "source": "https://hiltonhead.disney.go.com/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     },
     "VB": {
       "area": "Florida coast",
@@ -452,8 +923,10 @@
       "recreation": "Atlantic beach",
       "amenity": "Oceanfront resort",
       "interests": [
-        "quiet",
-        "kids"
+        "kids",
+        "pools",
+        "dining",
+        "quiet"
       ],
       "sources": [
         "https://verobeach.disney.go.com/",
@@ -462,14 +935,43 @@
         "https://verobeach.disney.go.com/recreation/swimming-pools/",
         "https://verobeach.disney.go.com/dining/wind-and-waves-market/"
       ],
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "quickService": "Wind & Waves Market",
-      "family": "Pirate-themed splash area",
+      "family": "Bike rentals at Eb & Flo’s",
       "activity": "Atlantic beach",
       "setting": "Oceanfront setting away from theme parks",
-      "poolDetail": "Pool with waterslide",
+      "poolDetail": "Pirate’s Plunge and Tiger Lily wet play area",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VB/tick-tock-at-the-inn-6faa679fa6.jpg",
-      "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VB/tick-tock-at-the-inn-6faa679fa6.jpg"
+      "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VB/tick-tock-at-the-inn-6faa679fa6.jpg",
+      "tableService": "Wind & Waves Grill",
+      "evidence": {
+        "family": {
+          "value": "Bike rentals at Eb & Flo’s",
+          "source": "https://verobeach.disney.go.com/recreation/eb-flo-rentals/",
+          "checkedOn": "2026-12-24"
+        },
+        "poolDetail": {
+          "value": "Pirate’s Plunge and Tiger Lily wet play area",
+          "source": "https://verobeach.disney.go.com/recreation/swimming-pools/",
+          "checkedOn": "2026-12-24"
+        },
+        "quickService": {
+          "value": "Wind & Waves Market",
+          "source": "https://verobeach.disney.go.com/dining/wind-and-waves-market/",
+          "checkedOn": "2026-12-24"
+        },
+        "tableService": {
+          "value": "Wind & Waves Grill",
+          "source": "https://verobeach.disney.go.com/dining/wind-and-waves/",
+          "checkedOn": "2026-12-24"
+        },
+        "quiet": {
+          "value": "Oceanfront setting away from theme parks",
+          "source": "https://verobeach.disney.go.com/",
+          "checkedOn": "2026-12-24"
+        }
+      },
+      "notices": []
     }
   },
   "rooms": [
@@ -5211,23 +5713,58 @@
       "routes": [
         {
           "destination": "Magic Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "EPCOT",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Hollywood Studios",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Animal Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Disney Springs",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
@@ -5236,23 +5773,68 @@
       "routes": [
         {
           "destination": "Magic Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "EPCOT",
-          "mode": "Walk or boat"
+          "mode": "Walk or boat",
+          "evidence": [
+            {
+              "value": "Walk",
+              "source": "https://plandisney.disney.go.com/question/fastest-beaches-cream-hollywood-studios-dinner-570287/",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "value": "boat",
+              "source": "https://disneyworld.disney.go.com/guest-services/water-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Hollywood Studios",
-          "mode": "Walk or boat"
+          "mode": "Walk or boat",
+          "evidence": [
+            {
+              "value": "Walk",
+              "source": "https://plandisney.disney.go.com/question/fastest-beaches-cream-hollywood-studios-dinner-570287/",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "value": "boat",
+              "source": "https://disneyworld.disney.go.com/guest-services/water-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Animal Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Disney Springs",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
@@ -5261,23 +5843,64 @@
       "routes": [
         {
           "destination": "Magic Kingdom",
-          "mode": "Walk or monorail"
+          "mode": "Walk or monorail",
+          "evidence": [
+            {
+              "value": "Walk",
+              "source": "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "value": "monorail",
+              "source": "https://disneyworld.disney.go.com/guest-services/monorail-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "EPCOT",
-          "mode": "Monorail via TTC"
+          "mode": "Monorail via TTC",
+          "evidence": [
+            {
+              "value": "Monorail via TTC",
+              "source": "https://disneyworld.disney.go.com/guest-services/monorail-transportation/",
+              "checkedOn": "2026-12-24",
+              "transfer": "Transportation and Ticket Center"
+            }
+          ]
         },
         {
           "destination": "Hollywood Studios",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Animal Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Disney Springs",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
@@ -5286,23 +5909,58 @@
       "routes": [
         {
           "destination": "Magic Kingdom",
-          "mode": "Boat from the marina"
+          "mode": "Boat from the marina",
+          "evidence": [
+            {
+              "value": "Boat from the marina",
+              "source": "https://disneyworld.disney.go.com/guest-services/water-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "EPCOT",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Hollywood Studios",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Animal Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Disney Springs",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
@@ -5311,23 +5969,68 @@
       "routes": [
         {
           "destination": "Magic Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "EPCOT",
-          "mode": "Walk or boat"
+          "mode": "Walk or boat",
+          "evidence": [
+            {
+              "value": "Walk",
+              "source": "https://plandisney.disney.go.com/question/fastest-beaches-cream-hollywood-studios-dinner-570287/",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "value": "boat",
+              "source": "https://disneyworld.disney.go.com/guest-services/water-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Hollywood Studios",
-          "mode": "Walk or boat"
+          "mode": "Walk or boat",
+          "evidence": [
+            {
+              "value": "Walk",
+              "source": "https://plandisney.disney.go.com/question/fastest-beaches-cream-hollywood-studios-dinner-570287/",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "value": "boat",
+              "source": "https://disneyworld.disney.go.com/guest-services/water-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Animal Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Disney Springs",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
@@ -5336,23 +6039,58 @@
       "routes": [
         {
           "destination": "Magic Kingdom",
-          "mode": "Boat from the marina"
+          "mode": "Boat from the marina",
+          "evidence": [
+            {
+              "value": "Boat from the marina",
+              "source": "https://disneyworld.disney.go.com/guest-services/water-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "EPCOT",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Hollywood Studios",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Animal Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Disney Springs",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
@@ -5361,23 +6099,58 @@
       "routes": [
         {
           "destination": "Magic Kingdom",
-          "mode": "Boat from the marina"
+          "mode": "Boat from the marina",
+          "evidence": [
+            {
+              "value": "Boat from the marina",
+              "source": "https://disneyworld.disney.go.com/guest-services/water-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "EPCOT",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Hollywood Studios",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Animal Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Disney Springs",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
@@ -5386,23 +6159,63 @@
       "routes": [
         {
           "destination": "Magic Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "EPCOT",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Hollywood Studios",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Animal Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Disney Springs",
-          "mode": "Boat or bus"
+          "mode": "Boat or bus",
+          "evidence": [
+            {
+              "value": "Boat",
+              "source": "https://disneyworld.disney.go.com/guest-services/water-transportation/",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "value": "bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
@@ -5411,23 +6224,70 @@
       "routes": [
         {
           "destination": "Magic Kingdom",
-          "mode": "Monorail or boat"
+          "mode": "Walk or monorail or boat",
+          "evidence": [
+            {
+              "value": "Walk",
+              "source": "https://plandisney.disney.go.com/question/long-walk-polynesian-resort-magic-kingdom-610947/",
+              "checkedOn": "2026-12-24",
+              "note": "long walk via Grand Floridian"
+            },
+            {
+              "value": "monorail",
+              "source": "https://disneyworld.disney.go.com/guest-services/monorail-transportation/",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "value": "boat",
+              "source": "https://disneyworld.disney.go.com/guest-services/water-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "EPCOT",
-          "mode": "Monorail via TTC"
+          "mode": "Monorail via TTC",
+          "evidence": [
+            {
+              "value": "Monorail via TTC",
+              "source": "https://disneyworld.disney.go.com/guest-services/monorail-transportation/",
+              "checkedOn": "2026-12-24",
+              "transfer": "Transportation and Ticket Center"
+            }
+          ]
         },
         {
           "destination": "Hollywood Studios",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Animal Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Disney Springs",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
@@ -5436,23 +6296,59 @@
       "routes": [
         {
           "destination": "Magic Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "EPCOT",
-          "mode": "Skyliner"
+          "mode": "Skyliner",
+          "evidence": [
+            {
+              "value": "Skyliner",
+              "source": "https://disneyworld.disney.go.com/skyliner/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Hollywood Studios",
-          "mode": "Skyliner via Caribbean Beach"
+          "mode": "Skyliner via Caribbean Beach",
+          "evidence": [
+            {
+              "value": "Skyliner via Caribbean Beach",
+              "source": "https://plandisney.disney.go.com/question/route-skyline-fron-pop-century-epcot-hollywood-studios-645216/",
+              "checkedOn": "2026-12-24",
+              "transfer": "Caribbean Beach"
+            }
+          ]
         },
         {
           "destination": "Animal Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Disney Springs",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
@@ -5461,23 +6357,63 @@
       "routes": [
         {
           "destination": "Magic Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "EPCOT",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Hollywood Studios",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Animal Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Disney Springs",
-          "mode": "Boat or bus"
+          "mode": "Boat or bus",
+          "evidence": [
+            {
+              "value": "Boat",
+              "source": "https://disneyworld.disney.go.com/guest-services/water-transportation/",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "value": "bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
@@ -5486,23 +6422,69 @@
       "routes": [
         {
           "destination": "Magic Kingdom",
-          "mode": "Monorail or boat"
+          "mode": "Walk or monorail or boat",
+          "evidence": [
+            {
+              "value": "Walk",
+              "source": "https://plandisney.disney.go.com/question/best-walking-paths-disney-property-632432/",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "value": "monorail",
+              "source": "https://disneyworld.disney.go.com/guest-services/monorail-transportation/",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "value": "boat",
+              "source": "https://disneyworld.disney.go.com/guest-services/water-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "EPCOT",
-          "mode": "Monorail via TTC"
+          "mode": "Monorail via TTC",
+          "evidence": [
+            {
+              "value": "Monorail via TTC",
+              "source": "https://disneyworld.disney.go.com/guest-services/monorail-transportation/",
+              "checkedOn": "2026-12-24",
+              "transfer": "Transportation and Ticket Center"
+            }
+          ]
         },
         {
           "destination": "Hollywood Studios",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Animal Kingdom",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "Disney Springs",
-          "mode": "Bus"
+          "mode": "Bus",
+          "evidence": [
+            {
+              "value": "Bus",
+              "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://disneyworld.disney.go.com/guest-services/resort-transportation/"
@@ -5511,11 +6493,25 @@
       "routes": [
         {
           "destination": "Disneyland Park",
-          "mode": "Walk via Downtown Disney"
+          "mode": "Walk",
+          "evidence": [
+            {
+              "value": "Walk",
+              "source": "https://disneyland.disney.go.com/hotels/grand-californian-hotel/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         },
         {
           "destination": "California Adventure",
-          "mode": "Walk to hotel entrance"
+          "mode": "Walk",
+          "evidence": [
+            {
+              "value": "Walk",
+              "source": "https://disneyland.disney.go.com/hotels/grand-californian-hotel/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://disneyland.disney.go.com/hotels/grand-californian-hotel/services-amenities/"
@@ -5523,8 +6519,26 @@
     "VDH": {
       "routes": [
         {
-          "destination": "Both theme parks",
-          "mode": "Walk via Downtown Disney"
+          "destination": "Disneyland Park",
+          "mode": "Walk via Downtown Disney",
+          "evidence": [
+            {
+              "value": "Walk via Downtown Disney",
+              "source": "https://disneyland.disney.go.com/en-CA/hotels/disneyland-hotel/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "destination": "California Adventure",
+          "mode": "Walk via Downtown Disney",
+          "evidence": [
+            {
+              "value": "Walk via Downtown Disney",
+              "source": "https://disneyland.disney.go.com/en-CA/hotels/disneyland-hotel/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://disneyland.disney.go.com/hotels-overview/"
@@ -5533,7 +6547,19 @@
       "routes": [
         {
           "destination": "Honolulu airport",
-          "mode": "Reserve a paid shuttle or rent a car"
+          "mode": "Reserve a paid shuttle or rent a car",
+          "evidence": [
+            {
+              "value": "Reserve a paid shuttle",
+              "source": "https://www.disneyaulani.com/about-aulani/parking-transportation/",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "value": "rent a car",
+              "source": "https://www.disneyaulani.com/about-aulani/parking-transportation/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://www.disneyaulani.com/about-aulani/parking-transportation/"
@@ -5542,7 +6568,19 @@
       "routes": [
         {
           "destination": "Disney’s Beach House",
-          "mode": "Shuttle or bike path"
+          "mode": "Shuttle or bike path",
+          "evidence": [
+            {
+              "value": "Shuttle",
+              "source": "https://hiltonhead.disney.go.com/recreation/disney-beach-house/",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "value": "bike path",
+              "source": "https://hiltonhead.disney.go.com/recreation/disney-beach-house/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://hiltonhead.disney.go.com/recreation/disney-beach-house/"
@@ -5551,7 +6589,14 @@
       "routes": [
         {
           "destination": "Melbourne or Orlando airport",
-          "mode": "Rental car"
+          "mode": "Rental car",
+          "evidence": [
+            {
+              "value": "Rental car",
+              "source": "https://verobeach.disney.go.com/amenities/transportation-parking/",
+              "checkedOn": "2026-12-24"
+            }
+          ]
         }
       ],
       "source": "https://verobeach.disney.go.com/amenities/transportation-parking/"
