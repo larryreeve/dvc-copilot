@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": 4,
+  "version": 7,
   "topics": [
     {
       "id": "start",
-      "title": "Getting started",
+      "title": "Planning basics",
       "icon": "sparkles",
       "items": [
         {
@@ -49,6 +49,18 @@
           "question": "How do flexible dates work?",
           "answer": "The window applies to check-in only. Compare up to 30 nights with published costs for each night. Spring is March–May, summer June–August, fall September–November and winter December–February. Winter starts in the year you select.",
           "keywords": "season spring fall"
+        },
+        {
+          "id": "arrangements",
+          "question": "How do I compare room arrangements?",
+          "answer": "In Find by dates, open Guests & rooms and turn on Compare room counts. Each selected room type is checked at both room counts. Multiple rooms share a type and view. Each resort shows the lowest total for each arrangement that fits your party. Check the dates and room names before comparing totals. Connecting rooms are not guaranteed.",
+          "keywords": "studio villa capacity guests party group two rooms"
+        },
+        {
+          "id": "comparisons",
+          "question": "Which comparison should I use?",
+          "answer": "Compare resorts looks at amenities, transportation and costs. Compare stays puts two trip options side by side. Compare points across years checks how a stay’s point cost changes by year. To compare room arrangements for one party, use Guests & rooms in Find by dates.",
+          "keywords": "resort comparison historical points planning"
         },
         {
           "id": "filter",
@@ -109,7 +121,7 @@
         {
           "id": "compare",
           "question": "How do I compare two stays?",
-          "answer": "Open Saved stays and choose Compare stays. Select two plans. Use Replace to change one side. Check night counts and room sizes before choosing the lower total.",
+          "answer": "Open Saved stays and choose Compare stays. Select two plans. Select a different stay to change one side. Check night counts and room sizes before choosing the lower total.",
           "keywords": "replace similar"
         },
         {
@@ -166,6 +178,12 @@
           "question": "How are annual dues calculated?",
           "answer": "Each resort’s points are multiplied by its published rate. The combined change compares annual totals for the same holdings. Actual bills can include adjustments.",
           "keywords": "fees trends history"
+        },
+        {
+          "id": "breakEven",
+          "question": "When could owning cost less?",
+          "answer": "Open Ownership → Break-even calculator. Choose a saved home resort or try a purchase without saving. Enter a rental rate, an annual cash cost or a second purchase. Review the first year cumulative costs meet or cross and check the yearly breakdown for later changes. Historical usage is assumed. Financing, resale proceeds and opportunity cost are excluded. Verify rates and contract terms before buying.",
+          "keywords": "purchase rent cash payback comparison break even"
         },
         {
           "id": "addon",
