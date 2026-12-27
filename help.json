@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 7,
+  "version": 8,
   "topics": [
     {
       "id": "start",
@@ -178,12 +178,6 @@
           "question": "How are annual dues calculated?",
           "answer": "Each resort’s points are multiplied by its published rate. The combined change compares annual totals for the same holdings. Actual bills can include adjustments.",
           "keywords": "fees trends history"
-        },
-        {
-          "id": "breakEven",
-          "question": "When could owning cost less?",
-          "answer": "Open Ownership → Break-even calculator. Choose a saved home resort or try a purchase without saving. Enter a rental rate, an annual cash cost or a second purchase. Review the first year cumulative costs meet or cross and check the yearly breakdown for later changes. Historical usage is assumed. Financing, resale proceeds and opportunity cost are excluded. Verify rates and contract terms before buying.",
-          "keywords": "purchase rent cash payback comparison break even"
         },
         {
           "id": "addon",
