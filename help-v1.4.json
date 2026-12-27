@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 8,
+  "version": 9,
   "topics": [
     {
       "id": "start",
@@ -182,7 +182,7 @@
         {
           "id": "breakEven",
           "question": "When could owning cost less?",
-          "answer": "Open Ownership → Break-even calculator. Choose a saved home resort or try a purchase without saving. Enter a rental rate, an annual cash cost or a second purchase. Review the first year cumulative costs meet or cross and check the yearly breakdown for later changes. Historical usage is assumed. Financing, resale proceeds and opportunity cost are excluded. Verify rates and contract terms before buying.",
+          "answer": "Open Ownership → Break-even calculator. Select a home resort or try a new purchase. Compare the total purchase price, closing costs and estimated dues with renting, paying cash or another contract. Set the year of your quote. An annual price increase works forward and backward from that year. The first year-end tie or change in which option costs less is the break-even year. Check What if costs change? for temporary savings. Costs assume full years and exclude financing, resale proceeds and opportunity cost. Verify prices, dues and terms before buying.",
           "keywords": "purchase rent cash payback comparison break even"
         },
         {
