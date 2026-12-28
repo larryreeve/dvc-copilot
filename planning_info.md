@@ -28,7 +28,7 @@ Search results compare point costs. They do not confirm whether your contracts o
 
 Purchase prices, projected dues and break-even results are planning examples. They are not appraisals or financial, investment, legal, tax or real estate advice. No purchase, savings or break-even outcome is guaranteed.
 
-Where shown, 4% dues growth and 3% growth in rental or cash prices are editable examples, not forecasts. Actual dues, point requirements, restrictions and travel habits may change. A temporary cost advantage can reverse.
+Financial comparisons use your inputs and published data. They do not recommend buying, selling, financing or choosing a particular contract. Any future growth rates shown are assumptions, not forecasts. Actual dues, point requirements, restrictions and travel habits may change. A temporary cost advantage can reverse.
 
 Check the comparison period, travel dates and costs included. Financing, resale proceeds, taxes and the opportunity cost of money may be excluded. Verify the actual offer and contract with the seller and Disney Vacation Club. Consider independent professional advice before committing.
 
