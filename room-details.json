@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 22,
-  "updatedAt": "2026-12-24",
+  "dataVersion": 23,
+  "updatedAt": "2026-12-30",
   "resortProfiles": {
     "AKV": {
       "area": "Animal Kingdom",
@@ -11,20 +11,23 @@
       "interests": [
         "kids",
         "pools",
-        "dining"
+        "dining",
+        "quiet"
       ],
       "sources": [
         "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/",
         "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/dining/",
         "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/recreation/",
-        "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/amenities/"
+        "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/amenities/",
+        "https://disneyworld.disney.go.com/dining/animal-kingdom-villas-kidani/sanaa/",
+        "https://disneyworld.disney.go.com/en_CA/resorts/animal-kingdom-villas-kidani/recreation/"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-30",
       "quickService": "The Mara",
       "tableService": "Boma buffet · Jiko",
-      "family": "Hakuna Matata Playground",
+      "family": "Community Hall games and activities at Kidani Village",
       "activity": "Pumbaa’s arcade · fitness center",
-      "setting": "Savanna overlooks by the lodge",
+      "setting": "Watch wildlife from the Sunset Savanna overlook at Kidani Village",
       "poolDetail": "Uzima Springs at Jambo House and Samawati Springs with Uwanja Camp at Kidani",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/AKV/ijele-mask-5188a675b6.jpg",
       "photo": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/560/316/75/dam/wdpro-assets/places-to-stay/jambo-animal-kingdom/animal-kingdom-villas-jambo-03.jpg",
@@ -32,9 +35,10 @@
       "services": "Wi-Fi · laundry services",
       "evidence": {
         "family": {
-          "value": "Hakuna Matata Playground",
-          "source": "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/recreation/",
-          "checkedOn": "2026-12-24"
+          "value": "Community Hall games and activities at Kidani Village",
+          "source": "https://disneyworld.disney.go.com/en_CA/resorts/animal-kingdom-villas-kidani/recreation/",
+          "checkedOn": "2026-12-30",
+          "feature": "activityRoom"
         },
         "poolDetail": {
           "value": "Uzima Springs at Jambo House and Samawati Springs with Uwanja Camp at Kidani",
@@ -51,6 +55,11 @@
           "value": "Boma buffet · Jiko",
           "source": "https://disneyworld.disney.go.com/resorts/animal-kingdom-villas-jambo/dining/",
           "checkedOn": "2026-12-24"
+        },
+        "quiet": {
+          "value": "Watch wildlife from the Sunset Savanna overlook at Kidani Village",
+          "source": "https://disneyworld.disney.go.com/dining/animal-kingdom-villas-kidani/sanaa/",
+          "checkedOn": "2026-12-30"
         }
       }
     },
@@ -62,21 +71,24 @@
       "interests": [
         "kids",
         "pools",
-        "dining"
+        "dining",
+        "quiet"
       ],
       "sources": [
         "https://disneyworld.disney.go.com/resorts/beach-club-villas/",
         "https://disneyworld.disney.go.com/dining/beach-club-resort/beaches-and-cream-soda-shop/",
         "https://disneyworld.disney.go.com/resorts/beach-club-villas/recreation/",
         "https://disneyworld.disney.go.com/resorts/beach-club-resort/dining/",
-        "https://disneyworld.disney.go.com/resorts/beach-club-villas/amenities/"
+        "https://disneyworld.disney.go.com/resorts/beach-club-villas/amenities/",
+        "https://disneyworld.disney.go.com/recreation/beach-club-villas/pools-beach-club-villas/",
+        "https://disneyworld.disney.go.com/en_CA/recreation/campfires/"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-30",
       "quickService": "Beach Club Marketplace",
       "tableService": "Cape May Cafe · Beaches & Cream",
-      "family": "Lafferty Place Arcade",
+      "family": "Beach Club campfire · check schedule",
       "activity": "Fishing · volleyball · tennis",
-      "setting": "Lakeside paths by the BoardWalk",
+      "setting": "Dunes Cove Pool is tucked away from Stormalong Bay",
       "poolDetail": "Stormalong Bay · lazy river and waterslide",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BCV/shells-at-sunset-aaff9f998b.jpg",
       "photo": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/560/316/75/dam/wdpro-assets/places-to-stay/beach-club-villas/beach-club-villas-01.jpg",
@@ -84,9 +96,10 @@
       "services": "Wi-Fi · laundry services",
       "evidence": {
         "family": {
-          "value": "Lafferty Place Arcade",
-          "source": "https://disneyworld.disney.go.com/resorts/beach-club-villas/recreation/",
-          "checkedOn": "2026-12-24"
+          "value": "Beach Club campfire · check schedule",
+          "source": "https://disneyworld.disney.go.com/en_CA/recreation/campfires/",
+          "checkedOn": "2026-12-30",
+          "feature": "groupActivity"
         },
         "poolDetail": {
           "value": "Stormalong Bay · lazy river and waterslide",
@@ -108,6 +121,11 @@
           "value": "Cape May Cafe · Beaches & Cream",
           "source": "https://disneyworld.disney.go.com/resorts/beach-club-resort/dining/",
           "checkedOn": "2026-12-24"
+        },
+        "quiet": {
+          "value": "Dunes Cove Pool is tucked away from Stormalong Bay",
+          "source": "https://disneyworld.disney.go.com/recreation/beach-club-villas/pools-beach-club-villas/",
+          "checkedOn": "2026-12-30"
         }
       }
     },
@@ -124,12 +142,13 @@
       "sources": [
         "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/",
         "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/dining/",
-        "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/recreation/"
+        "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/recreation/",
+        "https://disneyworld.disney.go.com/en_CA/resorts/bay-lake-tower-at-contemporary/recreation/"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-30",
       "quickService": "Contempo Café",
       "tableService": "California Grill · Chef Mickey’s character meals",
-      "family": "The Game Station arcade",
+      "family": "Community Hall games and activities at Bay Lake Tower",
       "activity": "Basketball · boat rentals",
       "setting": "Contemporary access near the monorail",
       "poolDetail": "Bay Cove Pool · waterslide and children’s water play area",
@@ -138,9 +157,10 @@
       "parking": "Overnight self-parking for hotel guests",
       "evidence": {
         "family": {
-          "value": "The Game Station arcade",
-          "source": "https://disneyworld.disney.go.com/resorts/bay-lake-tower-at-contemporary/recreation/",
-          "checkedOn": "2026-12-24"
+          "value": "Community Hall games and activities at Bay Lake Tower",
+          "source": "https://disneyworld.disney.go.com/en_CA/resorts/bay-lake-tower-at-contemporary/recreation/",
+          "checkedOn": "2026-12-30",
+          "feature": "activityRoom"
         },
         "poolDetail": {
           "value": "Bay Cove Pool · waterslide and children’s water play area",
@@ -180,15 +200,16 @@
         "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/",
         "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/dining/",
         "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/recreation/",
-        "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/amenities/"
+        "https://disneyworld.disney.go.com/resorts/boulder-ridge-villas-at-wilderness-lodge/amenities/",
+        "https://disneyworld.disney.go.com/en_CA/resorts/copper-creek-villas-and-cabins/"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-30",
       "quickService": "Roaring Fork",
       "tableService": "Whispering Canyon Café · Story Book Dining",
       "family": "Wilderness Lodge campfire",
       "activity": "Fishing · fitness center",
       "setting": "Wooded lakeshore at Wilderness Lodge",
-      "poolDetail": "Copper Creek Springs waterslide and Boulder Ridge Cove Pool",
+      "poolDetail": "Copper Creek Springs waterslide and aquatic play area, plus Boulder Ridge Cove Pool",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BRV/carved-figures-6c81d6e5d4.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/BRV/carved-figures-6c81d6e5d4.jpg",
       "parking": "Overnight self-parking for hotel guests",
@@ -202,10 +223,10 @@
           "feature": "groupActivity"
         },
         "poolDetail": {
-          "value": "Copper Creek Springs waterslide and Boulder Ridge Cove Pool",
-          "source": "https://disneyworld.disney.go.com/en_CA/recreation/wilderness-lodge-resort/pools-wilderness-lodge-resort/",
-          "checkedOn": "2026-12-24",
-          "feature": "slide"
+          "value": "Copper Creek Springs waterslide and aquatic play area, plus Boulder Ridge Cove Pool",
+          "source": "https://disneyworld.disney.go.com/en_CA/resorts/copper-creek-villas-and-cabins/",
+          "checkedOn": "2026-12-30",
+          "feature": "waterPlay"
         },
         "characterDining": {
           "value": "Story Book Dining at Artist Point",
@@ -295,15 +316,16 @@
         "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/",
         "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/dining/",
         "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/recreation/",
-        "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/amenities/"
+        "https://disneyworld.disney.go.com/resorts/copper-creek-villas-and-cabins/amenities/",
+        "https://disneyworld.disney.go.com/en_CA/resorts/copper-creek-villas-and-cabins/"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-30",
       "quickService": "Roaring Fork",
       "tableService": "Whispering Canyon Café · Story Book Dining",
       "family": "Wilderness Lodge campfire",
       "activity": "Fishing · jogging trails",
       "setting": "Wooded lakeshore at Wilderness Lodge",
-      "poolDetail": "Copper Creek Springs waterslide and Boulder Ridge Cove Pool",
+      "poolDetail": "Copper Creek Springs waterslide and aquatic play area, plus Boulder Ridge Cove Pool",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/CCV/wildlife-in-silhouette-1029053587.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/CCV/wildlife-in-silhouette-1029053587.jpg",
       "parking": "Overnight self-parking for hotel guests",
@@ -317,10 +339,10 @@
           "feature": "groupActivity"
         },
         "poolDetail": {
-          "value": "Copper Creek Springs waterslide and Boulder Ridge Cove Pool",
-          "source": "https://disneyworld.disney.go.com/en_CA/recreation/wilderness-lodge-resort/pools-wilderness-lodge-resort/",
-          "checkedOn": "2026-12-24",
-          "feature": "slide"
+          "value": "Copper Creek Springs waterslide and aquatic play area, plus Boulder Ridge Cove Pool",
+          "source": "https://disneyworld.disney.go.com/en_CA/resorts/copper-creek-villas-and-cabins/",
+          "checkedOn": "2026-12-30",
+          "feature": "waterPlay"
         },
         "characterDining": {
           "value": "Story Book Dining at Artist Point",
@@ -469,7 +491,8 @@
       "interests": [
         "kids",
         "pools",
-        "dining"
+        "dining",
+        "quiet"
       ],
       "sources": [
         "https://disneyworld.disney.go.com/resorts/polynesian-resort/",
@@ -478,12 +501,12 @@
         "https://disneyworld.disney.go.com/resorts/polynesian-resort/recreation/",
         "https://disneyworld.disney.go.com/resorts/polynesian-resort/amenities/"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-30",
       "quickService": "Capt. Cook’s",
       "tableService": "‘Ohana · Kona Café",
       "family": "Polynesian Village campfire",
       "activity": "Volleyball · fishing",
-      "setting": "Lagoon shore near the monorail",
+      "setting": "Oasis Pool offers a peaceful alternative to the Lava Pool",
       "poolDetail": "Lava Pool slide and Moana’s Voyage splash area",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/PVB/swimming-overhead-2fcb5b45fd.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/PVB/swimming-overhead-2fcb5b45fd.jpg",
@@ -516,6 +539,11 @@
           "value": "‘Ohana · Kona Café",
           "source": "https://disneyworld.disney.go.com/resorts/polynesian-resort/dining/",
           "checkedOn": "2026-12-24"
+        },
+        "quiet": {
+          "value": "Oasis Pool offers a peaceful alternative to the Lava Pool",
+          "source": "https://disneyworld.disney.go.com/en_CA/recreation/polynesian-resort/pools-polynesian-resort/",
+          "checkedOn": "2026-12-30"
         }
       }
     },
@@ -527,7 +555,8 @@
       "interests": [
         "kids",
         "pools",
-        "dining"
+        "dining",
+        "quiet"
       ],
       "sources": [
         "https://disneyworld.disney.go.com/resorts/riviera-resort/",
@@ -536,12 +565,12 @@
         "https://disneyworld.disney.go.com/resorts/riviera-resort/recreation/",
         "https://disneyworld.disney.go.com/resorts/riviera-resort/amenities/"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-30",
       "quickService": "Primo Piatto · Le Petit Café",
       "tableService": "Topolino’s Terrace character breakfast",
       "family": "Riviera Resort campfire",
       "activity": "Mosaic workshop · fitness center",
-      "setting": "Separate leisure pool for relaxing",
+      "setting": "Beau Soleil Pool offers a quieter place to swim",
       "poolDetail": "Riviera Pool slide and S’il Vous Play water playground",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/RIV/lanterns-a1efa8c5bc.jpg",
       "photo": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/560/316/75/dam/disney-world/resorts/riviera-resort/riviera-promenade-16x9.jpg",
@@ -574,6 +603,11 @@
           "value": "Topolino’s Terrace character breakfast",
           "source": "https://disneyworld.disney.go.com/resorts/riviera-resort/dining/",
           "checkedOn": "2026-12-24"
+        },
+        "quiet": {
+          "value": "Beau Soleil Pool offers a quieter place to swim",
+          "source": "https://disneyworld.disney.go.com/en_CA/recreation/riviera-resort/pools-riviera-resort/",
+          "checkedOn": "2026-12-30"
         }
       }
     },
@@ -643,29 +677,33 @@
       "interests": [
         "kids",
         "pools",
-        "dining"
+        "dining",
+        "quiet"
       ],
       "sources": [
         "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/",
         "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/dining/",
         "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/recreation/",
-        "https://disneyworld.disney.go.com/en_CA/resorts/grand-floridian-resort-and-spa/"
+        "https://disneyworld.disney.go.com/en_CA/resorts/grand-floridian-resort-and-spa/",
+        "https://disneyworld.disney.go.com/recreation/grand-floridian-resort-and-spa/pools-grand-floridian-resort-and-spa/",
+        "https://disneyworld.disney.go.com/en_CA/recreation/campfires/"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-30",
       "quickService": "Gasparilla Island Grill",
       "tableService": "Cítricos · 1900 Park Fare",
-      "family": "Arcadia Games arcade",
+      "family": "Grand Floridian campfire · check schedule",
       "activity": "Spa · boat rentals",
-      "setting": "Lagoon views near the monorail",
+      "setting": "Courtyard Pool offers a calmer swim away from the Beach Pool",
       "poolDetail": "Beach Pool waterslide and children’s water play area",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VGF/penguins-at-the-fountain-14388d5425.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/VGF/penguins-at-the-fountain-14388d5425.jpg",
       "parking": "Overnight self-parking for hotel guests",
       "evidence": {
         "family": {
-          "value": "Arcadia Games arcade",
-          "source": "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/recreation/",
-          "checkedOn": "2026-12-24"
+          "value": "Grand Floridian campfire · check schedule",
+          "source": "https://disneyworld.disney.go.com/en_CA/recreation/campfires/",
+          "checkedOn": "2026-12-30",
+          "feature": "groupActivity"
         },
         "poolDetail": {
           "value": "Beach Pool waterslide and children’s water play area",
@@ -687,6 +725,11 @@
           "value": "Cítricos · 1900 Park Fare",
           "source": "https://disneyworld.disney.go.com/resorts/villas-at-grand-floridian-resort-and-spa/dining/",
           "checkedOn": "2026-12-24"
+        },
+        "quiet": {
+          "value": "Courtyard Pool offers a calmer swim away from the Beach Pool",
+          "source": "https://disneyworld.disney.go.com/recreation/grand-floridian-resort-and-spa/pools-grand-floridian-resort-and-spa/",
+          "checkedOn": "2026-12-30"
         }
       }
     },
@@ -813,20 +856,22 @@
       "interests": [
         "kids",
         "pools",
-        "dining"
+        "dining",
+        "quiet"
       ],
       "sources": [
         "https://www.disneyaulani.com/",
         "https://www.disneyaulani.com/dining/",
         "https://www.disneyaulani.com/activities/",
-        "https://www.disneyaulani.com/jp/sdcdn1/sdparksmedia/sdwdprapps/ddisney/media/aulani-resort/pdf/menus/makahiki-restaurant/disneyaulani-makahiki-3-course-breakfast-menu.pdf#page=1"
+        "https://www.disneyaulani.com/jp/sdcdn1/sdparksmedia/sdwdprapps/ddisney/media/aulani-resort/pdf/menus/makahiki-restaurant/disneyaulani-makahiki-3-course-breakfast-menu.pdf#page=1",
+        "https://www.disneyaulani.com/dining/lounges-bars/wailana-pool-bar/"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-30",
       "quickService": "Ulu Cafe",
       "tableService": "Makahiki character breakfast",
       "family": "Pau Hana Room activities",
       "activity": "Pau Hana Room · adventure trail",
-      "setting": "Oceanfront lagoon and leisure pool",
+      "setting": "Wailana Pool is tucked away from the main pool area",
       "poolDetail": "Waikolohe Stream · lazy river and tube slides",
       "alternatePhoto": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/AUL/life-in-hawaii-c9078c189f.jpg",
       "photo": "https://raw.githubusercontent.com/larryreeve/dvc-copilot/main/resort-art/AUL/life-in-hawaii-c9078c189f.jpg",
@@ -857,6 +902,11 @@
           "value": "Makahiki character breakfast",
           "source": "https://www.disneyaulani.com/jp/sdcdn1/sdparksmedia/sdwdprapps/ddisney/media/aulani-resort/pdf/menus/makahiki-restaurant/disneyaulani-makahiki-3-course-breakfast-menu.pdf#page=1",
           "checkedOn": "2026-12-24"
+        },
+        "quiet": {
+          "value": "Wailana Pool is tucked away from the main pool area",
+          "source": "https://www.disneyaulani.com/dining/lounges-bars/wailana-pool-bar/",
+          "checkedOn": "2026-12-30"
         }
       }
     },
@@ -927,11 +977,12 @@
         "https://verobeach.disney.go.com/dining/wind-and-waves-bar/",
         "https://verobeach.disney.go.com/recreation/",
         "https://verobeach.disney.go.com/recreation/swimming-pools/",
-        "https://verobeach.disney.go.com/dining/wind-and-waves-market/"
+        "https://verobeach.disney.go.com/dining/wind-and-waves-market/",
+        "https://plandisney.disney.go.com/extras/plandisney-trip-report-disneys-vero-beach-resort-98"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-30",
       "quickService": "Wind & Waves Market",
-      "family": "Bike rentals at Eb & Flo’s",
+      "family": "Family campfire sing-along · check schedule",
       "activity": "Atlantic beach",
       "setting": "Oceanfront setting away from theme parks",
       "poolDetail": "Pirate’s Plunge waterslide and pirate-themed wet play area",
@@ -940,9 +991,10 @@
       "tableService": "Wind & Waves Grill",
       "evidence": {
         "family": {
-          "value": "Bike rentals at Eb & Flo’s",
-          "source": "https://verobeach.disney.go.com/recreation/eb-flo-rentals/",
-          "checkedOn": "2026-12-24"
+          "value": "Family campfire sing-along · check schedule",
+          "source": "https://plandisney.disney.go.com/extras/plandisney-trip-report-disneys-vero-beach-resort-98",
+          "checkedOn": "2026-12-30",
+          "feature": "groupActivity"
         },
         "poolDetail": {
           "value": "Pirate’s Plunge waterslide and pirate-themed wet play area",
