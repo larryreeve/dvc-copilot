@@ -1,10 +1,10 @@
 # DVC Copilot Terms of Use
 
-Financial tools version 1
+Financial tools version 2
 
 ## Agreement and scope
 
-By choosing “Agree and continue,” you agree to these terms for the financial planning tools in DVC Copilot. If you decline, you can still use other features. These terms supplement the applicable App Store license. The applicable license controls any conflict about the app license. See [Apple’s standard license agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) where applicable.
+Please review these terms before using the financial planning tools in DVC Copilot. These terms supplement the applicable App Store license. The applicable license controls any conflict about the app license. See [Apple’s standard license agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) where applicable.
 
 ## Independent planning tool
 
@@ -40,7 +40,7 @@ Applicable law and any governing-law provisions of the applicable app license go
 
 ## Changes and records
 
-Tools and data may be updated or discontinued. Material changes to these terms will require a new acknowledgment before continued use of the financial tools. The accepted version and date are stored locally on your device. See [Privacy & data](https://github.com/larryreeve/dvc-copilot/blob/main/privacy.md).
+Tools and data may be updated or discontinued. You can review the current terms at any time in Help & About. See [Privacy & data](https://github.com/larryreeve/dvc-copilot/blob/main/privacy.md).
 
 ## Contact
 
