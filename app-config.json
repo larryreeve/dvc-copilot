@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "dataVersion": 17,
+  "dataVersion": 18,
   "featureFlags": {
     "bookingOutlookEnabled": false,
     "resortRoomViewerEnabled": true,
@@ -17,6 +17,7 @@
     "ownershipDuesEnabled": true,
     "ownershipAddOnEnabled": true,
     "ownershipBreakEvenEnabled": true,
+    "ownershipValueEnabled": true,
     "contractImportEnabled": false
   },
   "upgradePolicy": {
