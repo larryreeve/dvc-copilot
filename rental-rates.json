@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": 1,
+  "standardOwner": 18,
+  "groups": [
+    {
+      "resorts": [
+        "BCV",
+        "PVB",
+        "CFW"
+      ],
+      "advanceGuest": 29,
+      "advanceOwner": 23
+    },
+    {
+      "resorts": [
+        "BWV",
+        "VGF",
+        "VGC",
+        "VDH",
+        "AUL"
+      ],
+      "guest": 24,
+      "advanceGuest": 26,
+      "advanceOwner": 20
+    },
+    {
+      "resorts": [
+        "BLT",
+        "BRV",
+        "AKV",
+        "CCV",
+        "RIV"
+      ],
+      "guest": 24
+    },
+    {
+      "resorts": [
+        "SSR",
+        "OKW",
+        "HHI",
+        "VB"
+      ],
+      "guest": 22
+    }
+  ]
+}
