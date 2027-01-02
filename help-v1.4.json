@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 15,
+  "version": 18,
   "topics": [
     {
       "id": "start",
@@ -87,6 +87,12 @@
       "title": "Points calendar",
       "icon": "calendar",
       "items": [
+        {
+          "id": "annualPoints",
+          "question": "How do I find the lowest-point dates?",
+          "answer": "Year shows points per night for one room. Each square is one night. Lighter shades cost fewer points for this room and year. Stars mark months with the lowest nightly rate, including past dates. Find lowest-point dates searches upcoming check-ins and totals every night for all selected rooms. For example, five nights at 14 points and two at 17 total 104 points for one room. Expand a date range to choose a stay. Other low-point options shows the cheapest stays in the remaining months and the extra points required. Stays may cross into January. Only complete published rates are included. Availability isn’t checked. Compare years shows the change in total points for each check-in. Same weekdays matches the same occurrence in the month, such as the first Sunday. Same dates matches month and day. Outlines mark missing matches or incomplete charts. Tap a month to inspect stays.",
+          "keywords": "annual heatmap lowest year monthly range compare years weekdays dates"
+        },
         {
           "id": "night",
           "question": "How do I read a day?",
@@ -182,7 +188,7 @@
         {
           "id": "breakEven",
           "question": "When could owning cost less?",
-          "answer": "Open Ownership → Purchase & break-even calculator (called Break-even calculator in earlier builds). If you see a mode selector, choose Break-even time to estimate when costs meet, or Break-even price for the highest whole-cent price per point that meets your goal at year-end. The asking price is optional in Break-even price. This is a personal cost comparison, not a market valuation. Choose a saved purchase or try a new one. Compare with renting, cash stays or another purchase. Adjust assumptions lets you change the quote year (initially this year) and price increases. Equal cumulative costs mean a tie. Savings start only when one total is lower. The first-year difference excludes the purchase price. Break-even and cumulative totals include it. Costs over time shows each year and any changes in which option costs less. A shorter comparison may omit later changes. Choose growth rates in Adjust assumptions. Enter zero for flat prices. What if costs change? compares the dues rate you enter with your original estimate. Financial tools compare costs only. They do not recommend buying or choosing a specific contract. For a saved stay, choose an annual equivalent or enter actual annual expenses. Compare two purchases from the later purchase year or select a shared start. A current-year comparison uses the entered price until you edit it. Open How reliable is this estimate? for substitute dues rates and projections. Earlier years modeled from a newer quote are estimates. Reset keeps the selected resort. Full-year estimates exclude financing, opportunity cost and resale unless your build offers those fields and you enter them under Adjust assumptions. Financing charges count upfront. The annual discount rate applies to future payments and any net proceeds at the end of the selected period. Sale proceeds are uncertain and cannot be applied at expiration.",
+          "answer": "In Considering DVC ownership, select Your vacations or How many points would I need? to choose saved stays or enter points manually. Every-other-year stays count at half their points. The combined estimate rounds up. Remove and re-add a stay to refresh its copy. Choose a home resort in Ownership costs to estimate dues. Buying vs. renting uses the travel resorts for suggested rates. Open Comparison assumptions or Edit assumptions and expand Advanced options to compare your usual lodging spending. Save each change to return to the overview. Choose Save estimate to keep a named copy. Where available, Save changes updates that estimate and Save as new estimate keeps both. Swipe left on a recent estimate to open, duplicate or delete it. The menu also offers Rename. Compare saved estimates shows two plans with their own dates and assumptions. Use Update using latest rates to refresh a saved estimate, then save to keep the change. Estimates from earlier builds may use current rates. Earlier versions use the three-dot menu to save or start over. My ownership insights shows recorded stays and costs. To model a purchase, open Ownership → Purchase & break-even calculator. If you see a mode selector, choose Break-even time to estimate when costs meet, or Break-even price for the highest whole-cent price per point that meets your goal at year-end. The asking price is optional in Break-even price. This is a personal cost comparison, not a market valuation. Choose a saved purchase or try a new one. Compare with renting, cash stays or another purchase. Adjust assumptions lets you change the quote year (initially this year) and price increases. Equal cumulative costs mean a tie. Savings start only when one total is lower. The first-year difference excludes the purchase price. Break-even and cumulative totals include it. Costs over time shows each year and any changes in which option costs less. A shorter comparison may omit later changes. Check growth rates in the inputs or Adjust assumptions, depending on your build. Enter zero for flat prices. Expand the scenario section to compare assumptions. Financial tools compare costs only. They do not recommend buying or choosing a specific contract. For a saved stay, choose an annual equivalent or enter actual annual expenses. Compare two purchases from the later purchase year or select a shared start. For renting or cash, change the purchase year to model a different start. Check the price for that year. Where available, Restore suggested assumptions leaves your purchase information intact. Rental income estimate is a separate tool for owner payouts and does not affect break-even. Check the assumptions for substitute dues rates and projections. Earlier years modeled from a newer quote are estimates. Reset keeps the selected resort. If Annual opportunity cost is shown, check the rate before comparing. Newer builds start at 4%, an editable illustration. The comparison without opportunity cost keeps the same charges and proceeds. Enter 0% to compare projected payments directly. Enter financing interest and fees only once, excluding principal and any fees already counted. Resale proceeds default to zero. Financing charges count upfront. The annual discount rate applies to future payments and any net proceeds at the end of the selected period. Sale proceeds are uncertain and cannot be applied at expiration.",
           "keywords": "purchase rent cash payback comparison break even reliability history sensitivity growth assumptions break-even price asking price resale opportunity cost financing"
         },
         {
@@ -289,6 +295,97 @@
           "question": "Why hasn’t my widget updated?",
           "answer": "Open the app to check your upcoming stay or scheduled alerts. iOS controls refresh timing, so changes can take time to appear.",
           "keywords": "empty missing stale"
+        }
+      ]
+    },
+    {
+      "id": "glossary",
+      "title": "DVC glossary",
+      "icon": "book",
+      "items": [
+        {
+          "id": "term0",
+          "question": "Use Year",
+          "answer": "The month your annual points cycle starts. Your stay dates determine which Use Year applies, even if you book earlier.",
+          "keywords": "glossary Use Year"
+        },
+        {
+          "id": "term1",
+          "question": "Banking and the banking deadline",
+          "answer": "Banking moves eligible points into the next Use Year. The standard deadline is the end of month eight. Check Point deadlines for your month.",
+          "keywords": "glossary Banking and the banking deadline"
+        },
+        {
+          "id": "term2",
+          "question": "Borrowing",
+          "answer": "Moving eligible points from the next Use Year into the current one. Cancelling a stay does not automatically move them back.",
+          "keywords": "glossary Borrowing"
+        },
+        {
+          "id": "term3",
+          "question": "Holding Account",
+          "answer": "Points subject to booking restrictions, often after a late cancellation. They cannot be banked. Check the actual balance with Disney.",
+          "keywords": "glossary Holding Account"
+        },
+        {
+          "id": "term4",
+          "question": "Home resort priority",
+          "answer": "Eligible home resort points generally have an 11-month booking window. Other eligible resorts generally open at seven months. Neither window guarantees a room.",
+          "keywords": "glossary Home resort priority"
+        },
+        {
+          "id": "term5",
+          "question": "Split stay",
+          "answer": "A trip with separate reservations. Check the dates, points and cancellation terms for each part.",
+          "keywords": "glossary Split stay"
+        },
+        {
+          "id": "term6",
+          "question": "Waitlist",
+          "answer": "A request for a room if it opens up. Saving a backup in DVC Copilot does not create a waitlist request.",
+          "keywords": "glossary Waitlist"
+        },
+        {
+          "id": "term7",
+          "question": "Direct and resale",
+          "answer": "Direct purchases come from Disney. Resale purchases come from existing owners. Resort access and benefits may vary by contract.",
+          "keywords": "glossary Direct and resale"
+        },
+        {
+          "id": "term8",
+          "question": "Loaded and stripped contracts",
+          "answer": "Informal descriptions of extra points or missing points in early years. Verify balances and expiration dates for each Use Year.",
+          "keywords": "glossary Loaded and stripped contracts"
+        },
+        {
+          "id": "term9",
+          "question": "Deed expiration",
+          "answer": "The end date of the ownership interest. This is different from the annual deadline to use points.",
+          "keywords": "glossary Deed expiration"
+        },
+        {
+          "id": "term10",
+          "question": "Resort abbreviations",
+          "answer": "AKV · Animal Kingdom Villas\nBLT · Bay Lake Tower\nBCV · Beach Club Villas\nBWV · BoardWalk Villas\nBRV · Boulder Ridge Villas\nCCV · Copper Creek Villas\nOKW · Old Key West\nPVB · Polynesian Villas & Bungalows\nRIV · Riviera Resort\nSSR · Saratoga Springs\nVGF · Grand Floridian Villas\nVGC · Grand Californian Villas\nVDH · Disneyland Hotel Villas\nAUL · Aulani\nHHI · Hilton Head Island\nVB · Vero Beach",
+          "keywords": "glossary Resort abbreviations"
+        },
+        {
+          "id": "term11",
+          "question": "Preferred and backup stays",
+          "answer": "In Saved stays, open backup stays to compare plans or change the preferred stay. Only the preferred stay counts toward planned points. Set booking reminders separately. The app does not reserve rooms.",
+          "keywords": "glossary Preferred and backup stays"
+        },
+        {
+          "id": "term12",
+          "question": "Cancellation estimate",
+          "answer": "Open a saved stay, expand Plan your trip and choose What if I cancel? Use the funding from your actual reservation. Confirm the result with Disney.",
+          "keywords": "glossary Cancellation estimate"
+        },
+        {
+          "id": "term13",
+          "question": "What if my plans change?",
+          "answer": "Compare annual points and dues. Expand the purchase estimate to model a different contract size with the same price per point and closing costs. A different resort requires its own quote.",
+          "keywords": "glossary What if my plans change?"
         }
       ]
     }
